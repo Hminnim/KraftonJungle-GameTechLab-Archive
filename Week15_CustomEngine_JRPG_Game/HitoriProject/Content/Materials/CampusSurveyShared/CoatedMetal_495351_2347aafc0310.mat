@@ -1,0 +1,17 @@
+{
+  "MaterialClass": "MaterialInstanceConstant",
+  "Parent": "Content/Models/CampusSurvey/Finishes/CoatedMetal_495351.mat",
+  "ScalarParameterValues": [],
+  "TextureParameterValues": [],
+  "VectorParameterValues": [
+    {
+      "Name": "BaseColor",
+      "Value": {
+        "W": 1.0,
+        "X": 0.1765,
+        "Y": 0.2157,
+        "Z": 0.2157
+      }
+    }
+  ]
+}

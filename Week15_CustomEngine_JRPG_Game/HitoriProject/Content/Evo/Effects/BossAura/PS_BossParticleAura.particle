@@ -1,0 +1,921 @@
+{
+    "Properties":  {
+
+                   },
+    "Emitters":  [
+                     {
+                         "LODLevels":  [
+                                           {
+                                               "TypeData":  {
+                                                                "Class":  ""
+                                                            },
+                                               "Properties":  {
+
+                                                              },
+                                               "Required":  {
+                                                                "Class":  "UParticleModuleRequired",
+                                                                "Object":  {
+                                                                               "Curves":  {
+
+                                                                                          },
+                                                                               "Properties":  {
+                                                                                                  "bEnabled":  true,
+                                                                                                  "bAdditive":  false,
+                                                                                                  "SortMode":  0,
+                                                                                                  "Texture":  "Evo/Effects/Parry/T_ParryAirFluid.png",
+                                                                                                  "EmitterDuration":  2,
+                                                                                                  "SubImagesHorizontal":  1,
+                                                                                                  "bUseLocalSpace":  true,
+                                                                                                  "EmitterLoops":  0,
+                                                                                                  "SubImagesVertical":  1
+                                                                                              }
+                                                                           }
+                                                            },
+                                               "Modules":  [
+                                                               {
+                                                                   "Class":  "UParticleModuleSpawn",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "Rate":  24
+                                                                                                 }
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleLifetime",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "Lifetime":  {
+                                                                                                                      "Min":  0.85,
+                                                                                                                      "Type":  "Uniform",
+                                                                                                                      "Max":  1.45
+                                                                                                                  }
+                                                                                                 }
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleLocation",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "StartLocation":  {
+                                                                                                                           "Min":  {
+                                                                                                                                       "Y":  -1.15,
+                                                                                                                                       "Z":  0.15,
+                                                                                                                                       "X":  -1.15
+                                                                                                                                   },
+                                                                                                                           "LockedAxes":  "EDVLF_None",
+                                                                                                                           "Type":  "Uniform",
+                                                                                                                           "Max":  {
+                                                                                                                                       "Y":  1.15,
+                                                                                                                                       "Z":  1.85,
+                                                                                                                                       "X":  1.15
+                                                                                                                                   }
+                                                                                                                       }
+                                                                                                 }
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleVelocity",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "StartVelocity":  {
+                                                                                                                           "Min":  {
+                                                                                                                                       "Y":  -0.55,
+                                                                                                                                       "Z":  0.75,
+                                                                                                                                       "X":  -0.55
+                                                                                                                                   },
+                                                                                                                           "LockedAxes":  "EDVLF_None",
+                                                                                                                           "Type":  "Uniform",
+                                                                                                                           "Max":  {
+                                                                                                                                       "Y":  0.55,
+                                                                                                                                       "Z":  1.65,
+                                                                                                                                       "X":  0.55
+                                                                                                                                   }
+                                                                                                                       }
+                                                                                                 }
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleSize",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "StartSize":  {
+                                                                                                                       "Min":  {
+                                                                                                                                   "Y":  0.95,
+                                                                                                                                   "Z":  0.95,
+                                                                                                                                   "X":  0.95
+                                                                                                                               },
+                                                                                                                       "LockedAxes":  "EDVLF_XYZ",
+                                                                                                                       "Type":  "Uniform",
+                                                                                                                       "Max":  {
+                                                                                                                                   "Y":  1.65,
+                                                                                                                                   "Z":  1.65,
+                                                                                                                                   "X":  1.65
+                                                                                                                               }
+                                                                                                                   }
+                                                                                                 }
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleRotation",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "StartRotation":  {
+                                                                                                                           "Min":  0,
+                                                                                                                           "Type":  "Uniform",
+                                                                                                                           "Max":  1
+                                                                                                                       }
+                                                                                                 }
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleRotationRate",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "StartRotationRate":  {
+                                                                                                                               "Min":  -0.75,
+                                                                                                                               "Type":  "Uniform",
+                                                                                                                               "Max":  0.75
+                                                                                                                           }
+                                                                                                 }
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleColorOverLife",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+                                                                                                 "ColorOverLife.Z":  {
+                                                                                                                         "Points":  [
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  0,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.03,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        },
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  0.5,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.01,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        },
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  1,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.01,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        }
+                                                                                                                                    ]
+                                                                                                                     },
+                                                                                                 "ColorOverLife.X":  {
+                                                                                                                         "Points":  [
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  0,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.06,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        },
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  0.5,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.03,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        },
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  1,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.01,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        }
+                                                                                                                                    ]
+                                                                                                                     },
+                                                                                                 "ColorOverLife.Y":  {
+                                                                                                                         "Points":  [
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  0,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.02,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        },
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  0.5,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.01,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        },
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  1,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.01,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        }
+                                                                                                                                    ]
+                                                                                                                     },
+                                                                                                 "AlphaOverLife":  {
+                                                                                                                       "Points":  [
+                                                                                                                                      {
+                                                                                                                                          "LeaveTangent":  0,
+                                                                                                                                          "Time":  0,
+                                                                                                                                          "InterpMode":  0,
+                                                                                                                                          "Value":  0,
+                                                                                                                                          "ArriveTangent":  0
+                                                                                                                                      },
+                                                                                                                                      {
+                                                                                                                                          "LeaveTangent":  0,
+                                                                                                                                          "Time":  0.2,
+                                                                                                                                          "InterpMode":  0,
+                                                                                                                                          "Value":  0.72,
+                                                                                                                                          "ArriveTangent":  0
+                                                                                                                                      },
+                                                                                                                                      {
+                                                                                                                                          "LeaveTangent":  0,
+                                                                                                                                          "Time":  0.75,
+                                                                                                                                          "InterpMode":  0,
+                                                                                                                                          "Value":  0.55,
+                                                                                                                                          "ArriveTangent":  0
+                                                                                                                                      },
+                                                                                                                                      {
+                                                                                                                                          "LeaveTangent":  0,
+                                                                                                                                          "Time":  1,
+                                                                                                                                          "InterpMode":  0,
+                                                                                                                                          "Value":  0,
+                                                                                                                                          "ArriveTangent":  0
+                                                                                                                                      }
+                                                                                                                                  ]
+                                                                                                                   }
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "AlphaOverLife":  {
+                                                                                                                           "Constant":  1,
+                                                                                                                           "Min":  0,
+                                                                                                                           "Type":  "Curve",
+                                                                                                                           "Max":  1
+                                                                                                                       },
+                                                                                                     "bEnabled":  true,
+                                                                                                     "ColorOverLife":  {
+                                                                                                                           "Constant":  {
+                                                                                                                                            "Y":  1,
+                                                                                                                                            "Z":  1,
+                                                                                                                                            "X":  1
+                                                                                                                                        },
+                                                                                                                           "Min":  {
+                                                                                                                                       "Y":  0,
+                                                                                                                                       "Z":  0,
+                                                                                                                                       "X":  0
+                                                                                                                                   },
+                                                                                                                           "LockedAxes":  "EDVLF_None",
+                                                                                                                           "Type":  "Curve",
+                                                                                                                           "Max":  {
+                                                                                                                                       "Y":  1,
+                                                                                                                                       "Z":  1,
+                                                                                                                                       "X":  1
+                                                                                                                                   }
+                                                                                                                       }
+                                                                                                 }
+                                                                              }
+                                                               }
+                                                           ],
+                                               "Level":  0,
+                                               "Enabled":  true
+                                           }
+                                       ],
+                         "Properties":  {
+                                            "EmitterName":  "DarkSwirlSmoke"
+                                        }
+                     },
+                     {
+                         "LODLevels":  [
+                                           {
+                                               "TypeData":  {
+                                                                "Class":  ""
+                                                            },
+                                               "Properties":  {
+
+                                                              },
+                                               "Required":  {
+                                                                "Class":  "UParticleModuleRequired",
+                                                                "Object":  {
+                                                                               "Curves":  {
+
+                                                                                          },
+                                                                               "Properties":  {
+                                                                                                  "bEnabled":  true,
+                                                                                                  "bAdditive":  true,
+                                                                                                  "SortMode":  0,
+                                                                                                  "Texture":  "Evo/Effects/Parry/T_ParryAirFluid.png",
+                                                                                                  "EmitterDuration":  2,
+                                                                                                  "SubImagesHorizontal":  1,
+                                                                                                  "bUseLocalSpace":  true,
+                                                                                                  "EmitterLoops":  0,
+                                                                                                  "SubImagesVertical":  1
+                                                                                              }
+                                                                           }
+                                                            },
+                                               "Modules":  [
+                                                               {
+                                                                   "Class":  "UParticleModuleSpawn",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "Rate":  28
+                                                                                                 }
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleLifetime",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "Lifetime":  {
+                                                                                                                      "Min":  0.55,
+                                                                                                                      "Type":  "Uniform",
+                                                                                                                      "Max":  1.05
+                                                                                                                  }
+                                                                                                 }
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleLocation",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "StartLocation":  {
+                                                                                                                           "Min":  {
+                                                                                                                                       "Y":  -1.05,
+                                                                                                                                       "Z":  0.15,
+                                                                                                                                       "X":  -1.05
+                                                                                                                                   },
+                                                                                                                           "LockedAxes":  "EDVLF_None",
+                                                                                                                           "Type":  "Uniform",
+                                                                                                                           "Max":  {
+                                                                                                                                       "Y":  1.05,
+                                                                                                                                       "Z":  1.95,
+                                                                                                                                       "X":  1.05
+                                                                                                                                   }
+                                                                                                                       }
+                                                                                                 }
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleVelocity",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "StartVelocity":  {
+                                                                                                                           "Min":  {
+                                                                                                                                       "Y":  -0.65,
+                                                                                                                                       "Z":  1.2,
+                                                                                                                                       "X":  -0.65
+                                                                                                                                   },
+                                                                                                                           "LockedAxes":  "EDVLF_None",
+                                                                                                                           "Type":  "Uniform",
+                                                                                                                           "Max":  {
+                                                                                                                                       "Y":  0.65,
+                                                                                                                                       "Z":  2.5,
+                                                                                                                                       "X":  0.65
+                                                                                                                                   }
+                                                                                                                       }
+                                                                                                 }
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleSize",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "StartSize":  {
+                                                                                                                       "Min":  {
+                                                                                                                                   "Y":  0.65,
+                                                                                                                                   "Z":  0.65,
+                                                                                                                                   "X":  0.65
+                                                                                                                               },
+                                                                                                                       "LockedAxes":  "EDVLF_XYZ",
+                                                                                                                       "Type":  "Uniform",
+                                                                                                                       "Max":  {
+                                                                                                                                   "Y":  1.25,
+                                                                                                                                   "Z":  1.25,
+                                                                                                                                   "X":  1.25
+                                                                                                                               }
+                                                                                                                   }
+                                                                                                 }
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleRotation",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "StartRotation":  {
+                                                                                                                           "Min":  0,
+                                                                                                                           "Type":  "Uniform",
+                                                                                                                           "Max":  1
+                                                                                                                       }
+                                                                                                 }
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleRotationRate",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "StartRotationRate":  {
+                                                                                                                               "Min":  -1.1,
+                                                                                                                               "Type":  "Uniform",
+                                                                                                                               "Max":  1.1
+                                                                                                                           }
+                                                                                                 }
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleColorOverLife",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+                                                                                                 "ColorOverLife.Z":  {
+                                                                                                                         "Points":  [
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  0,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.06,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        },
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  0.45,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.02,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        },
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  1,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.01,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        }
+                                                                                                                                    ]
+                                                                                                                     },
+                                                                                                 "ColorOverLife.X":  {
+                                                                                                                         "Points":  [
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  0,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  1.9,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        },
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  0.45,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  1.4,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        },
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  1,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.55,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        }
+                                                                                                                                    ]
+                                                                                                                     },
+                                                                                                 "ColorOverLife.Y":  {
+                                                                                                                         "Points":  [
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  0,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.12,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        },
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  0.45,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.04,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        },
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  1,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.01,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        }
+                                                                                                                                    ]
+                                                                                                                     },
+                                                                                                 "AlphaOverLife":  {
+                                                                                                                       "Points":  [
+                                                                                                                                      {
+                                                                                                                                          "LeaveTangent":  0,
+                                                                                                                                          "Time":  0,
+                                                                                                                                          "InterpMode":  0,
+                                                                                                                                          "Value":  0,
+                                                                                                                                          "ArriveTangent":  0
+                                                                                                                                      },
+                                                                                                                                      {
+                                                                                                                                          "LeaveTangent":  0,
+                                                                                                                                          "Time":  0.18,
+                                                                                                                                          "InterpMode":  0,
+                                                                                                                                          "Value":  0.85,
+                                                                                                                                          "ArriveTangent":  0
+                                                                                                                                      },
+                                                                                                                                      {
+                                                                                                                                          "LeaveTangent":  0,
+                                                                                                                                          "Time":  0.7,
+                                                                                                                                          "InterpMode":  0,
+                                                                                                                                          "Value":  0.55,
+                                                                                                                                          "ArriveTangent":  0
+                                                                                                                                      },
+                                                                                                                                      {
+                                                                                                                                          "LeaveTangent":  0,
+                                                                                                                                          "Time":  1,
+                                                                                                                                          "InterpMode":  0,
+                                                                                                                                          "Value":  0,
+                                                                                                                                          "ArriveTangent":  0
+                                                                                                                                      }
+                                                                                                                                  ]
+                                                                                                                   }
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "AlphaOverLife":  {
+                                                                                                                           "Constant":  1,
+                                                                                                                           "Min":  0,
+                                                                                                                           "Type":  "Curve",
+                                                                                                                           "Max":  1
+                                                                                                                       },
+                                                                                                     "bEnabled":  true,
+                                                                                                     "ColorOverLife":  {
+                                                                                                                           "Constant":  {
+                                                                                                                                            "Y":  1,
+                                                                                                                                            "Z":  1,
+                                                                                                                                            "X":  1
+                                                                                                                                        },
+                                                                                                                           "Min":  {
+                                                                                                                                       "Y":  0,
+                                                                                                                                       "Z":  0,
+                                                                                                                                       "X":  0
+                                                                                                                                   },
+                                                                                                                           "LockedAxes":  "EDVLF_None",
+                                                                                                                           "Type":  "Curve",
+                                                                                                                           "Max":  {
+                                                                                                                                       "Y":  1,
+                                                                                                                                       "Z":  1,
+                                                                                                                                       "X":  1
+                                                                                                                                   }
+                                                                                                                       }
+                                                                                                 }
+                                                                              }
+                                                               }
+                                                           ],
+                                               "Level":  0,
+                                               "Enabled":  true
+                                           }
+                                       ],
+                         "Properties":  {
+                                            "EmitterName":  "CrimsonFlameSwirl"
+                                        }
+                     },
+                     {
+                         "LODLevels":  [
+                                           {
+                                               "TypeData":  {
+                                                                "Class":  ""
+                                                            },
+                                               "Properties":  {
+
+                                                              },
+                                               "Required":  {
+                                                                "Class":  "UParticleModuleRequired",
+                                                                "Object":  {
+                                                                               "Curves":  {
+
+                                                                                          },
+                                                                               "Properties":  {
+                                                                                                  "bEnabled":  true,
+                                                                                                  "bAdditive":  true,
+                                                                                                  "SortMode":  0,
+                                                                                                  "Texture":  "Evo/Effects/FireMagic/T_Spark.png",
+                                                                                                  "EmitterDuration":  2,
+                                                                                                  "SubImagesHorizontal":  1,
+                                                                                                  "bUseLocalSpace":  false,
+                                                                                                  "EmitterLoops":  0,
+                                                                                                  "SubImagesVertical":  1
+                                                                                              }
+                                                                           }
+                                                            },
+                                               "Modules":  [
+                                                               {
+                                                                   "Class":  "UParticleModuleSpawn",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "Rate":  32
+                                                                                                 }
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleLifetime",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "Lifetime":  {
+                                                                                                                      "Min":  0.65,
+                                                                                                                      "Type":  "Uniform",
+                                                                                                                      "Max":  1.25
+                                                                                                                  }
+                                                                                                 }
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleLocation",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "StartLocation":  {
+                                                                                                                           "Min":  {
+                                                                                                                                       "Y":  -0.35,
+                                                                                                                                       "Z":  0.15,
+                                                                                                                                       "X":  0.85
+                                                                                                                                   },
+                                                                                                                           "LockedAxes":  "EDVLF_None",
+                                                                                                                           "Type":  "Uniform",
+                                                                                                                           "Max":  {
+                                                                                                                                       "Y":  0.35,
+                                                                                                                                       "Z":  1.65,
+                                                                                                                                       "X":  1.35
+                                                                                                                                   }
+                                                                                                                       }
+                                                                                                 }
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleVelocity",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "StartVelocity":  {
+                                                                                                                           "Min":  {
+                                                                                                                                       "Y":  1.2,
+                                                                                                                                       "Z":  1.4,
+                                                                                                                                       "X":  -0.4
+                                                                                                                                   },
+                                                                                                                           "LockedAxes":  "EDVLF_None",
+                                                                                                                           "Type":  "Uniform",
+                                                                                                                           "Max":  {
+                                                                                                                                       "Y":  2.2,
+                                                                                                                                       "Z":  2.8,
+                                                                                                                                       "X":  0.4
+                                                                                                                                   }
+                                                                                                                       }
+                                                                                                 }
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleSize",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "StartSize":  {
+                                                                                                                       "Min":  {
+                                                                                                                                   "Y":  0.1,
+                                                                                                                                   "Z":  0.1,
+                                                                                                                                   "X":  0.1
+                                                                                                                               },
+                                                                                                                       "LockedAxes":  "EDVLF_XYZ",
+                                                                                                                       "Type":  "Uniform",
+                                                                                                                       "Max":  {
+                                                                                                                                   "Y":  0.24,
+                                                                                                                                   "Z":  0.24,
+                                                                                                                                   "X":  0.24
+                                                                                                                               }
+                                                                                                                   }
+                                                                                                 }
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleColorOverLife",
+                                                                   "Object":  {
+                                                                                  "Curves":  {
+                                                                                                 "ColorOverLife.Z":  {
+                                                                                                                         "Points":  [
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  0,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.08,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        },
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  0.5,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.02,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        },
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  1,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.01,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        }
+                                                                                                                                    ]
+                                                                                                                     },
+                                                                                                 "ColorOverLife.X":  {
+                                                                                                                         "Points":  [
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  0,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  2.2,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        },
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  0.5,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  1.8,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        },
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  1,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.9,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        }
+                                                                                                                                    ]
+                                                                                                                     },
+                                                                                                 "ColorOverLife.Y":  {
+                                                                                                                         "Points":  [
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  0,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.35,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        },
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  0.5,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.1,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        },
+                                                                                                                                        {
+                                                                                                                                            "LeaveTangent":  0,
+                                                                                                                                            "Time":  1,
+                                                                                                                                            "InterpMode":  0,
+                                                                                                                                            "Value":  0.02,
+                                                                                                                                            "ArriveTangent":  0
+                                                                                                                                        }
+                                                                                                                                    ]
+                                                                                                                     },
+                                                                                                 "AlphaOverLife":  {
+                                                                                                                       "Points":  [
+                                                                                                                                      {
+                                                                                                                                          "LeaveTangent":  0,
+                                                                                                                                          "Time":  0,
+                                                                                                                                          "InterpMode":  0,
+                                                                                                                                          "Value":  0,
+                                                                                                                                          "ArriveTangent":  0
+                                                                                                                                      },
+                                                                                                                                      {
+                                                                                                                                          "LeaveTangent":  0,
+                                                                                                                                          "Time":  0.12,
+                                                                                                                                          "InterpMode":  0,
+                                                                                                                                          "Value":  1,
+                                                                                                                                          "ArriveTangent":  0
+                                                                                                                                      },
+                                                                                                                                      {
+                                                                                                                                          "LeaveTangent":  0,
+                                                                                                                                          "Time":  0.75,
+                                                                                                                                          "InterpMode":  0,
+                                                                                                                                          "Value":  0.8,
+                                                                                                                                          "ArriveTangent":  0
+                                                                                                                                      },
+                                                                                                                                      {
+                                                                                                                                          "LeaveTangent":  0,
+                                                                                                                                          "Time":  1,
+                                                                                                                                          "InterpMode":  0,
+                                                                                                                                          "Value":  0,
+                                                                                                                                          "ArriveTangent":  0
+                                                                                                                                      }
+                                                                                                                                  ]
+                                                                                                                   }
+                                                                                             },
+                                                                                  "Properties":  {
+                                                                                                     "AlphaOverLife":  {
+                                                                                                                           "Constant":  1,
+                                                                                                                           "Min":  0,
+                                                                                                                           "Type":  "Curve",
+                                                                                                                           "Max":  1
+                                                                                                                       },
+                                                                                                     "bEnabled":  true,
+                                                                                                     "ColorOverLife":  {
+                                                                                                                           "Constant":  {
+                                                                                                                                            "Y":  1,
+                                                                                                                                            "Z":  1,
+                                                                                                                                            "X":  1
+                                                                                                                                        },
+                                                                                                                           "Min":  {
+                                                                                                                                       "Y":  0,
+                                                                                                                                       "Z":  0,
+                                                                                                                                       "X":  0
+                                                                                                                                   },
+                                                                                                                           "LockedAxes":  "EDVLF_None",
+                                                                                                                           "Type":  "Curve",
+                                                                                                                           "Max":  {
+                                                                                                                                       "Y":  1,
+                                                                                                                                       "Z":  1,
+                                                                                                                                       "X":  1
+                                                                                                                                   }
+                                                                                                                       }
+                                                                                                 }
+                                                                              }
+                                                               }
+                                                           ],
+                                               "Level":  0,
+                                               "Enabled":  true
+                                           }
+                                       ],
+                         "Properties":  {
+                                            "EmitterName":  "CrimsonEmbers"
+                                        }
+                     }
+                 ],
+    "Version":  1
+}

@@ -1,0 +1,4 @@
+newmtl Finish_000
+Kd 0.8745 0.8784 0.8471
+d 1
+map_Kd ../../../Materials/light-grey-marble-1k.jpg

@@ -1,0 +1,5 @@
+newmtl Paint_00_Concrete
+Kd 0.9529 0.9569 0.9373
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+

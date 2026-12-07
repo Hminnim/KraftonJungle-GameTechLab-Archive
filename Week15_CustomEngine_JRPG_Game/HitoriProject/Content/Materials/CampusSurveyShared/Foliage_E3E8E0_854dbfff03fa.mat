@@ -1,0 +1,17 @@
+{
+  "MaterialClass": "MaterialInstanceConstant",
+  "Parent": "Content/Models/CampusSurvey/Finishes/Foliage_E3E8E0.mat",
+  "VectorParameterValues": [
+    {
+      "Name": "BaseColor",
+      "Value": {
+        "X": 0.63619,
+        "Y": 0.64532,
+        "Z": 0.6148,
+        "W": 1.0
+      }
+    }
+  ],
+  "ScalarParameterValues": [],
+  "TextureParameterValues": []
+}

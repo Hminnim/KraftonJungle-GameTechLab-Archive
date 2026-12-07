@@ -1,0 +1,17 @@
+{
+  "MaterialClass": "MaterialInstanceConstant",
+  "Parent": "Content/Models/CampusSurvey/Finishes/Concrete_DBDAD0.mat",
+  "ScalarParameterValues": [],
+  "TextureParameterValues": [],
+  "VectorParameterValues": [
+    {
+      "Name": "BaseColor",
+      "Value": {
+        "W": 1.0,
+        "X": 0.4667,
+        "Y": 0.549,
+        "Z": 0.5765
+      }
+    }
+  ]
+}

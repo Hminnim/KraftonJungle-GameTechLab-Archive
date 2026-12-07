@@ -1,0 +1,29 @@
+newmtl Leaf_Mat
+Kd 1 1 1
+d 1
+map_Kd Textures/T_Prop_Bush_Leaf1_RGBA.png
+
+newmtl Leaf2_Mat
+Kd 1 1 1
+d 1
+map_Kd Textures/T_Prop_Bush_Leaf2_RGBA.png
+
+newmtl Bark_Mat
+Kd 1 1 1
+d 1
+map_Kd Textures/T_Prop_Bush_Bark_BC.jpg
+
+newmtl Leaf_v2_Mat
+Kd 1 1 1
+d 1
+map_Kd Textures/T_Prop_Bush_Leaf1_RGBA.png
+
+newmtl Leaf_v3_Mat
+Kd 1 1 1
+d 1
+map_Kd Textures/T_Prop_Bush_Leaf2_RGBA.png
+
+newmtl Leaf_v4_Mat
+Kd 1 1 1
+d 1
+map_Kd Textures/T_Prop_Bush_Leaf1_RGBA.png

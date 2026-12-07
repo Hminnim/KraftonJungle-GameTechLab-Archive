@@ -1,0 +1,4 @@
+newmtl M1
+Kd 0.8667 0.8627 0.8196
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg

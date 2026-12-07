@@ -1,0 +1,12 @@
+newmtl M1
+Kd 0.6157 0.5804 0.4941
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M2
+Kd 0.4784 0.5098 0.3647
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M3
+Kd 0.4706 0.5098 0.5216
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg

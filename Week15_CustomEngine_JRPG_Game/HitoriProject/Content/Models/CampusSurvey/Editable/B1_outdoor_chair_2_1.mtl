@@ -1,0 +1,9 @@
+newmtl Finish_000
+Kd 0.3451 0.4392 0.3529
+d 1
+map_Kd ../Finishes/Foliage.png
+
+newmtl Finish_001
+Kd 0.3451 0.4392 0.3529
+d 1
+map_Kd ../Finishes/Foliage.png

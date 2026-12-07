@@ -1,0 +1,2054 @@
+{
+    "Properties": {},
+    "Version": 1,
+    "Emitters": [
+        {
+            "Properties": {
+                "EmitterName": "BoltScorchSmoke"
+            },
+            "LODLevels": [
+                {
+                    "Properties": {},
+                    "Level": 0,
+                    "Enabled": true,
+                    "Required": {
+                        "Class": "UParticleModuleRequired",
+                        "Object": {
+                            "Properties": {
+                                "bEnabled": true,
+                                "SubImagesVertical": 4,
+                                "SubImagesHorizontal": 4,
+                                "bAdditive": false,
+                                "bUseLocalSpace": false,
+                                "EmitterLoops": 1,
+                                "EmitterDuration": 1.6,
+                                "SortMode": 2,
+                                "ScreenAlignment": 0,
+                                "Texture": "Evo/Effects/Common/T_VFX_SmokeFlip.png"
+                            }
+                        },
+                        "Curves": {}
+                    },
+                    "TypeData": {
+                        "Class": ""
+                    },
+                    "Modules": [
+                        {
+                            "Class": "UParticleModuleSpawn",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Rate": 0,
+                                    "Burst0": {
+                                        "Count": 6,
+                                        "CountLow": -1,
+                                        "Time": 0.06
+                                    }
+                                }
+                            },
+                            "Curves": {}
+                        },
+                        {
+                            "Class": "UParticleModuleLifetime",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Lifetime": {
+                                        "Type": "Uniform",
+                                        "Min": 0.6,
+                                        "Max": 0.9
+                                    }
+                                }
+                            },
+                            "Curves": {}
+                        },
+                        {
+                            "Class": "UParticleModuleLocation",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartLocation": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": -0.4,
+                                            "Y": -0.4,
+                                            "Z": 0
+                                        },
+                                        "Max": {
+                                            "X": 0.4,
+                                            "Y": 0.4,
+                                            "Z": 0.4
+                                        },
+                                        "LockedAxes": "EDVLF_None"
+                                    }
+                                }
+                            },
+                            "Curves": {}
+                        },
+                        {
+                            "Class": "UParticleModuleVelocity",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartVelocity": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": -1,
+                                            "Y": -1,
+                                            "Z": 0.3
+                                        },
+                                        "Max": {
+                                            "X": 1,
+                                            "Y": 1,
+                                            "Z": 1.2
+                                        },
+                                        "LockedAxes": "EDVLF_None"
+                                    }
+                                }
+                            },
+                            "Curves": {}
+                        },
+                        {
+                            "Class": "UParticleModuleAccelerationDrag",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "DragCoefficient": {
+                                        "Type": "Constant",
+                                        "Constant": 2.4
+                                    }
+                                }
+                            },
+                            "Curves": {}
+                        },
+                        {
+                            "Class": "UParticleModuleSize",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartSize": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": 0.8,
+                                            "Y": 0.8,
+                                            "Z": 0.8
+                                        },
+                                        "Max": {
+                                            "X": 1.2,
+                                            "Y": 1.2,
+                                            "Z": 1.2
+                                        },
+                                        "LockedAxes": "EDVLF_XYZ"
+                                    }
+                                }
+                            },
+                            "Curves": {}
+                        },
+                        {
+                            "Class": "UParticleModuleSizeByLife",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "LifeMultiplier": {
+                                        "Type": "Curve"
+                                    }
+                                }
+                            },
+                            "Curves": {
+                                "LifeMultiplier": {
+                                    "X": [
+                                        {
+                                            "T": 0,
+                                            "V": 0.7,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 1,
+                                            "V": 1.7,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        }
+                                    ],
+                                    "Y": [
+                                        {
+                                            "T": 0,
+                                            "V": 0.7,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 1,
+                                            "V": 1.7,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        }
+                                    ],
+                                    "Z": [
+                                        {
+                                            "T": 0,
+                                            "V": 0.7,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 1,
+                                            "V": 1.7,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleRotation",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartRotation": {
+                                        "Type": "Uniform",
+                                        "Min": 0,
+                                        "Max": 1
+                                    }
+                                }
+                            },
+                            "Curves": {}
+                        },
+                        {
+                            "Class": "UParticleModuleRotationRate",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartRotationRate": {
+                                        "Type": "Uniform",
+                                        "Min": -0.3,
+                                        "Max": 0.3
+                                    }
+                                }
+                            },
+                            "Curves": {}
+                        },
+                        {
+                            "Class": "UParticleModuleSubUV",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "FramesPerSecond": 30,
+                                    "bRandomStartFrame": false,
+                                    "Mode": "OverLife"
+                                }
+                            },
+                            "Curves": {}
+                        },
+                        {
+                            "Class": "UParticleModuleColorOverLife",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "ColorOverLife": {
+                                        "Type": "Curve"
+                                    },
+                                    "AlphaOverLife": {
+                                        "Type": "Curve"
+                                    }
+                                }
+                            },
+                            "Curves": {
+                                "ColorOverLife": {
+                                    "X": [
+                                        {
+                                            "T": 0,
+                                            "V": 0.3,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 1,
+                                            "V": 0.24,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        }
+                                    ],
+                                    "Y": [
+                                        {
+                                            "T": 0,
+                                            "V": 0.34,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 1,
+                                            "V": 0.272,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        }
+                                    ],
+                                    "Z": [
+                                        {
+                                            "T": 0,
+                                            "V": 0.45,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 1,
+                                            "V": 0.36000000000000004,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        }
+                                    ]
+                                },
+                                "AlphaOverLife": [
+                                    {
+                                        "T": 0,
+                                        "V": 0,
+                                        "Mode": 0,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.12,
+                                        "V": 0.35,
+                                        "Mode": 0,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.55,
+                                        "V": 0.21,
+                                        "Mode": 0,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 1,
+                                        "V": 0,
+                                        "Mode": 0,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "Properties": {
+                "EmitterName": "Bolt"
+            },
+            "LODLevels": [
+                {
+                    "Properties": {},
+                    "Level": 0,
+                    "Enabled": true,
+                    "Required": {
+                        "Class": "UParticleModuleRequired",
+                        "Curves": {},
+                        "Object": {
+                            "Properties": {
+                                "bEnabled": true,
+                                "Texture": "Evo/Effects/LightningMagic/T_LightningBeam.png",
+                                "bAdditive": true,
+                                "SubImagesHorizontal": 1,
+                                "SubImagesVertical": 1,
+                                "EmitterDuration": 1.3,
+                                "EmitterLoops": 1,
+                                "SortMode": 0,
+                                "bUseLocalSpace": false
+                            }
+                        }
+                    },
+                    "TypeData": {
+                        "Class": "UParticleModuleTypeDataBeam",
+                        "Curves": {},
+                        "Object": {
+                            "Properties": {
+                                "bEnabled": true,
+                                "TargetOffset": {
+                                    "X": 0,
+                                    "Y": 0,
+                                    "Z": -10
+                                },
+                                "Segments": 40,
+                                "NoiseAmplitude": 1.3,
+                                "NoiseFrequency": 3,
+                                "NoiseSpeed": 10,
+                                "TextureTile": 1,
+                                "NoiseType": "Lightning",
+                                "NoiseRefreshRate": 24
+                            }
+                        }
+                    },
+                    "Modules": [
+                        {
+                            "Class": "UParticleModuleSpawn",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Rate": 0,
+                                    "Burst0": {
+                                        "Count": 1,
+                                        "CountLow": -1,
+                                        "Time": 0
+                                    },
+                                    "Burst1": {
+                                        "Count": 1,
+                                        "CountLow": -1,
+                                        "Time": 0.11
+                                    },
+                                    "Burst2": {
+                                        "Count": 1,
+                                        "CountLow": -1,
+                                        "Time": 0.24
+                                    },
+                                    "Burst3": {
+                                        "Count": 0,
+                                        "CountLow": -1,
+                                        "Time": 0
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLifetime",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Lifetime": {
+                                        "Type": "Uniform",
+                                        "Min": 0.24,
+                                        "Max": 0.34
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLocation",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartLocation": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": -0.25,
+                                            "Y": -0.25,
+                                            "Z": 10
+                                        },
+                                        "Max": {
+                                            "X": 0.25,
+                                            "Y": 0.25,
+                                            "Z": 10
+                                        },
+                                        "LockedAxes": "EDVLF_None"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleSize",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartSize": {
+                                        "Type": "Constant",
+                                        "Constant": {
+                                            "X": 1.15,
+                                            "Y": 1.15,
+                                            "Z": 1.15
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleColor",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartColor": {
+                                        "Type": "Constant",
+                                        "Constant": {
+                                            "X": 2.6,
+                                            "Y": 3,
+                                            "Z": 4.4
+                                        }
+                                    },
+                                    "StartAlpha": {
+                                        "Type": "Constant",
+                                        "Constant": 1
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleColorOverLife",
+                            "Curves": {
+                                "AlphaOverLife": [
+                                    {
+                                        "T": 0,
+                                        "V": 1,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.18,
+                                        "V": 0.45,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.3,
+                                        "V": 1,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.5,
+                                        "V": 0.35,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.62,
+                                        "V": 0.85,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 1,
+                                        "V": 0,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    }
+                                ]
+                            },
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "ColorOverLife": {
+                                        "Type": "Constant",
+                                        "Constant": {
+                                            "X": 2.6,
+                                            "Y": 3,
+                                            "Z": 4.4
+                                        }
+                                    },
+                                    "AlphaOverLife": {
+                                        "Type": "Curve"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "Properties": {
+                "EmitterName": "Branch A"
+            },
+            "LODLevels": [
+                {
+                    "Properties": {},
+                    "Level": 0,
+                    "Enabled": true,
+                    "Required": {
+                        "Class": "UParticleModuleRequired",
+                        "Curves": {},
+                        "Object": {
+                            "Properties": {
+                                "bEnabled": true,
+                                "Texture": "Evo/Effects/LightningMagic/T_LightningBeam.png",
+                                "bAdditive": true,
+                                "SubImagesHorizontal": 1,
+                                "SubImagesVertical": 1,
+                                "EmitterDuration": 1.3,
+                                "EmitterLoops": 1,
+                                "SortMode": 0,
+                                "bUseLocalSpace": false
+                            }
+                        }
+                    },
+                    "TypeData": {
+                        "Class": "UParticleModuleTypeDataBeam",
+                        "Curves": {},
+                        "Object": {
+                            "Properties": {
+                                "bEnabled": true,
+                                "TargetOffset": {
+                                    "X": 2.6,
+                                    "Y": 1,
+                                    "Z": -3.2
+                                },
+                                "Segments": 16,
+                                "NoiseAmplitude": 0.6,
+                                "NoiseFrequency": 3,
+                                "NoiseSpeed": 10,
+                                "TextureTile": 1,
+                                "NoiseType": "Lightning",
+                                "NoiseRefreshRate": 30
+                            }
+                        }
+                    },
+                    "Modules": [
+                        {
+                            "Class": "UParticleModuleSpawn",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Rate": 0,
+                                    "Burst0": {
+                                        "Count": 2,
+                                        "CountLow": 1,
+                                        "Time": 0
+                                    },
+                                    "Burst1": {
+                                        "Count": 2,
+                                        "CountLow": 0,
+                                        "Time": 0.11
+                                    },
+                                    "Burst2": {
+                                        "Count": 1,
+                                        "CountLow": -1,
+                                        "Time": 0.24
+                                    },
+                                    "Burst3": {
+                                        "Count": 0,
+                                        "CountLow": -1,
+                                        "Time": 0
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLifetime",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Lifetime": {
+                                        "Type": "Uniform",
+                                        "Min": 0.14,
+                                        "Max": 0.24
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLocation",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartLocation": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": -0.6,
+                                            "Y": -0.6,
+                                            "Z": 4.5
+                                        },
+                                        "Max": {
+                                            "X": 0.6,
+                                            "Y": 0.6,
+                                            "Z": 8
+                                        },
+                                        "LockedAxes": "EDVLF_None"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleSize",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartSize": {
+                                        "Type": "Constant",
+                                        "Constant": {
+                                            "X": 0.5,
+                                            "Y": 0.5,
+                                            "Z": 0.5
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleColor",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartColor": {
+                                        "Type": "Constant",
+                                        "Constant": {
+                                            "X": 2,
+                                            "Y": 2.4,
+                                            "Z": 4
+                                        }
+                                    },
+                                    "StartAlpha": {
+                                        "Type": "Constant",
+                                        "Constant": 1
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleColorOverLife",
+                            "Curves": {
+                                "AlphaOverLife": [
+                                    {
+                                        "T": 0,
+                                        "V": 1,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.18,
+                                        "V": 0.45,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.3,
+                                        "V": 1,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.5,
+                                        "V": 0.35,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.62,
+                                        "V": 0.85,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 1,
+                                        "V": 0,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    }
+                                ]
+                            },
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "ColorOverLife": {
+                                        "Type": "Constant",
+                                        "Constant": {
+                                            "X": 2,
+                                            "Y": 2.4,
+                                            "Z": 4
+                                        }
+                                    },
+                                    "AlphaOverLife": {
+                                        "Type": "Curve"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "Properties": {
+                "EmitterName": "Branch B"
+            },
+            "LODLevels": [
+                {
+                    "Properties": {},
+                    "Level": 0,
+                    "Enabled": true,
+                    "Required": {
+                        "Class": "UParticleModuleRequired",
+                        "Curves": {},
+                        "Object": {
+                            "Properties": {
+                                "bEnabled": true,
+                                "Texture": "Evo/Effects/LightningMagic/T_LightningBeam.png",
+                                "bAdditive": true,
+                                "SubImagesHorizontal": 1,
+                                "SubImagesVertical": 1,
+                                "EmitterDuration": 1.3,
+                                "EmitterLoops": 1,
+                                "SortMode": 0,
+                                "bUseLocalSpace": false
+                            }
+                        }
+                    },
+                    "TypeData": {
+                        "Class": "UParticleModuleTypeDataBeam",
+                        "Curves": {},
+                        "Object": {
+                            "Properties": {
+                                "bEnabled": true,
+                                "TargetOffset": {
+                                    "X": -2.2,
+                                    "Y": -1.8,
+                                    "Z": -2.8
+                                },
+                                "Segments": 14,
+                                "NoiseAmplitude": 0.5,
+                                "NoiseFrequency": 3,
+                                "NoiseSpeed": 10,
+                                "TextureTile": 1,
+                                "NoiseType": "Lightning",
+                                "NoiseRefreshRate": 30
+                            }
+                        }
+                    },
+                    "Modules": [
+                        {
+                            "Class": "UParticleModuleSpawn",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Rate": 0,
+                                    "Burst0": {
+                                        "Count": 2,
+                                        "CountLow": 0,
+                                        "Time": 0.02
+                                    },
+                                    "Burst1": {
+                                        "Count": 1,
+                                        "CountLow": 0,
+                                        "Time": 0.12
+                                    },
+                                    "Burst2": {
+                                        "Count": 1,
+                                        "CountLow": -1,
+                                        "Time": 0.24
+                                    },
+                                    "Burst3": {
+                                        "Count": 0,
+                                        "CountLow": -1,
+                                        "Time": 0
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLifetime",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Lifetime": {
+                                        "Type": "Uniform",
+                                        "Min": 0.14,
+                                        "Max": 0.24
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLocation",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartLocation": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": -0.6,
+                                            "Y": -0.6,
+                                            "Z": 3
+                                        },
+                                        "Max": {
+                                            "X": 0.6,
+                                            "Y": 0.6,
+                                            "Z": 7
+                                        },
+                                        "LockedAxes": "EDVLF_None"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleSize",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartSize": {
+                                        "Type": "Constant",
+                                        "Constant": {
+                                            "X": 0.42,
+                                            "Y": 0.42,
+                                            "Z": 0.42
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleColor",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartColor": {
+                                        "Type": "Constant",
+                                        "Constant": {
+                                            "X": 2,
+                                            "Y": 2.4,
+                                            "Z": 4
+                                        }
+                                    },
+                                    "StartAlpha": {
+                                        "Type": "Constant",
+                                        "Constant": 1
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleColorOverLife",
+                            "Curves": {
+                                "AlphaOverLife": [
+                                    {
+                                        "T": 0,
+                                        "V": 1,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.18,
+                                        "V": 0.45,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.3,
+                                        "V": 1,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.5,
+                                        "V": 0.35,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.62,
+                                        "V": 0.85,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 1,
+                                        "V": 0,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    }
+                                ]
+                            },
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "ColorOverLife": {
+                                        "Type": "Constant",
+                                        "Constant": {
+                                            "X": 2,
+                                            "Y": 2.4,
+                                            "Z": 4
+                                        }
+                                    },
+                                    "AlphaOverLife": {
+                                        "Type": "Curve"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "Properties": {
+                "EmitterName": "Impact Flash"
+            },
+            "LODLevels": [
+                {
+                    "Properties": {},
+                    "Level": 0,
+                    "Enabled": true,
+                    "Required": {
+                        "Class": "UParticleModuleRequired",
+                        "Curves": {},
+                        "Object": {
+                            "Properties": {
+                                "bEnabled": true,
+                                "Texture": "Evo/Effects/LightningMagic/T_SoftGlow.png",
+                                "bAdditive": true,
+                                "SubImagesHorizontal": 1,
+                                "SubImagesVertical": 1,
+                                "EmitterDuration": 1.3,
+                                "EmitterLoops": 1,
+                                "SortMode": 0,
+                                "bUseLocalSpace": false
+                            }
+                        }
+                    },
+                    "TypeData": {
+                        "Class": ""
+                    },
+                    "Modules": [
+                        {
+                            "Class": "UParticleModuleSpawn",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Rate": 0,
+                                    "Burst0": {
+                                        "Count": 1,
+                                        "CountLow": -1,
+                                        "Time": 0
+                                    },
+                                    "Burst1": {
+                                        "Count": 1,
+                                        "CountLow": -1,
+                                        "Time": 0.11
+                                    },
+                                    "Burst2": {
+                                        "Count": 1,
+                                        "CountLow": -1,
+                                        "Time": 0.24
+                                    },
+                                    "Burst3": {
+                                        "Count": 0,
+                                        "CountLow": -1,
+                                        "Time": 0
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLifetime",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Lifetime": {
+                                        "Type": "Constant",
+                                        "Constant": 0.28
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLocation",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartLocation": {
+                                        "Type": "Constant",
+                                        "Constant": {
+                                            "X": 0,
+                                            "Y": 0,
+                                            "Z": 0.3
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleSize",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartSize": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": 2.4,
+                                            "Y": 2.4,
+                                            "Z": 2.4
+                                        },
+                                        "Max": {
+                                            "X": 3.2,
+                                            "Y": 3.2,
+                                            "Z": 3.2
+                                        },
+                                        "LockedAxes": "EDVLF_XYZ"
+                                    }
+                                }
+                            },
+                            "Curves": {}
+                        },
+                        {
+                            "Class": "UParticleModuleColor",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartColor": {
+                                        "Type": "Constant",
+                                        "Constant": {
+                                            "X": 1.8,
+                                            "Y": 2,
+                                            "Z": 2.8
+                                        }
+                                    },
+                                    "StartAlpha": {
+                                        "Type": "Constant",
+                                        "Constant": 1
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleColorOverLife",
+                            "Curves": {
+                                "AlphaOverLife": [
+                                    {
+                                        "T": 0,
+                                        "V": 0.6,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.18,
+                                        "V": 0.21,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.3,
+                                        "V": 0.6,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.5,
+                                        "V": 0.15,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.62,
+                                        "V": 0.48,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 1,
+                                        "V": 0,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    }
+                                ]
+                            },
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "ColorOverLife": {
+                                        "Type": "Constant",
+                                        "Constant": {
+                                            "X": 1.8,
+                                            "Y": 2,
+                                            "Z": 2.8
+                                        }
+                                    },
+                                    "AlphaOverLife": {
+                                        "Type": "Curve"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLight",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "ColorScale": {
+                                        "Type": "Constant",
+                                        "Constant": {
+                                            "X": 0.75,
+                                            "Y": 0.85,
+                                            "Z": 1
+                                        }
+                                    },
+                                    "Radius": {
+                                        "Type": "Constant",
+                                        "Constant": 14
+                                    },
+                                    "Intensity": 16,
+                                    "BrightnessOverLife": {
+                                        "Type": "Constant",
+                                        "Constant": 1
+                                    },
+                                    "FalloffExponent": 1.5,
+                                    "SpawnFraction": 1,
+                                    "bUseParticleColor": true
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "Properties": {
+                "EmitterName": "Sky Flash"
+            },
+            "LODLevels": [
+                {
+                    "Properties": {},
+                    "Level": 0,
+                    "Enabled": true,
+                    "Required": {
+                        "Class": "UParticleModuleRequired",
+                        "Curves": {},
+                        "Object": {
+                            "Properties": {
+                                "bEnabled": true,
+                                "Texture": "Evo/Effects/LightningMagic/T_SoftGlow.png",
+                                "bAdditive": true,
+                                "SubImagesHorizontal": 1,
+                                "SubImagesVertical": 1,
+                                "EmitterDuration": 1.3,
+                                "EmitterLoops": 1,
+                                "SortMode": 0,
+                                "bUseLocalSpace": false
+                            }
+                        }
+                    },
+                    "TypeData": {
+                        "Class": ""
+                    },
+                    "Modules": [
+                        {
+                            "Class": "UParticleModuleSpawn",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Rate": 0,
+                                    "Burst0": {
+                                        "Count": 1,
+                                        "CountLow": -1,
+                                        "Time": 0
+                                    },
+                                    "Burst1": {
+                                        "Count": 1,
+                                        "CountLow": -1,
+                                        "Time": 0.11
+                                    },
+                                    "Burst2": {
+                                        "Count": 0,
+                                        "CountLow": -1,
+                                        "Time": 0
+                                    },
+                                    "Burst3": {
+                                        "Count": 0,
+                                        "CountLow": -1,
+                                        "Time": 0
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLifetime",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Lifetime": {
+                                        "Type": "Constant",
+                                        "Constant": 0.2
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLocation",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartLocation": {
+                                        "Type": "Constant",
+                                        "Constant": {
+                                            "X": 0,
+                                            "Y": 0,
+                                            "Z": 10
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleSize",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartSize": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": 6,
+                                            "Y": 6,
+                                            "Z": 6
+                                        },
+                                        "Max": {
+                                            "X": 6,
+                                            "Y": 6,
+                                            "Z": 6
+                                        },
+                                        "LockedAxes": "EDVLF_XYZ"
+                                    }
+                                }
+                            },
+                            "Curves": {}
+                        },
+                        {
+                            "Class": "UParticleModuleColor",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartColor": {
+                                        "Type": "Constant",
+                                        "Constant": {
+                                            "X": 0.9,
+                                            "Y": 1,
+                                            "Z": 1.6
+                                        }
+                                    },
+                                    "StartAlpha": {
+                                        "Type": "Constant",
+                                        "Constant": 0.9
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleColorOverLife",
+                            "Curves": {
+                                "AlphaOverLife": [
+                                    {
+                                        "T": 0,
+                                        "V": 0.6,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.18,
+                                        "V": 0.21,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.3,
+                                        "V": 0.6,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.5,
+                                        "V": 0.15,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.62,
+                                        "V": 0.48,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 1,
+                                        "V": 0,
+                                        "Mode": 1,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    }
+                                ]
+                            },
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "ColorOverLife": {
+                                        "Type": "Constant",
+                                        "Constant": {
+                                            "X": 0.9,
+                                            "Y": 1,
+                                            "Z": 1.6
+                                        }
+                                    },
+                                    "AlphaOverLife": {
+                                        "Type": "Curve"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLight",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "ColorScale": {
+                                        "Type": "Constant",
+                                        "Constant": {
+                                            "X": 0.6,
+                                            "Y": 0.7,
+                                            "Z": 1
+                                        }
+                                    },
+                                    "Radius": {
+                                        "Type": "Constant",
+                                        "Constant": 30
+                                    },
+                                    "Intensity": 3,
+                                    "BrightnessOverLife": {
+                                        "Type": "Constant",
+                                        "Constant": 1
+                                    },
+                                    "FalloffExponent": 1,
+                                    "SpawnFraction": 1,
+                                    "bUseParticleColor": true
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "Properties": {
+                "EmitterName": "Sparks"
+            },
+            "LODLevels": [
+                {
+                    "Properties": {},
+                    "Level": 0,
+                    "Enabled": true,
+                    "Required": {
+                        "Class": "UParticleModuleRequired",
+                        "Curves": {},
+                        "Object": {
+                            "Properties": {
+                                "bEnabled": true,
+                                "Texture": "Evo/Effects/Common/T_VFX_SparkStreak.png",
+                                "bAdditive": true,
+                                "SubImagesHorizontal": 1,
+                                "SubImagesVertical": 1,
+                                "EmitterDuration": 1.3,
+                                "EmitterLoops": 1,
+                                "SortMode": 0,
+                                "bUseLocalSpace": false,
+                                "ScreenAlignment": 1
+                            }
+                        }
+                    },
+                    "TypeData": {
+                        "Class": ""
+                    },
+                    "Modules": [
+                        {
+                            "Class": "UParticleModuleSpawn",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Rate": 0,
+                                    "Burst0": {
+                                        "Count": 32,
+                                        "CountLow": 20,
+                                        "Time": 0
+                                    },
+                                    "Burst1": {
+                                        "Count": 16,
+                                        "CountLow": 8,
+                                        "Time": 0.11
+                                    },
+                                    "Burst2": {
+                                        "Count": 0,
+                                        "CountLow": -1,
+                                        "Time": 0
+                                    },
+                                    "Burst3": {
+                                        "Count": 0,
+                                        "CountLow": -1,
+                                        "Time": 0
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLifetime",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Lifetime": {
+                                        "Type": "Uniform",
+                                        "Min": 0.25,
+                                        "Max": 0.6
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLocation",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartLocation": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": -0.3,
+                                            "Y": -0.3,
+                                            "Z": 0.1
+                                        },
+                                        "Max": {
+                                            "X": 0.3,
+                                            "Y": 0.3,
+                                            "Z": 0.3
+                                        },
+                                        "LockedAxes": "EDVLF_None"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleVelocity",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartVelocity": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": -4,
+                                            "Y": -4,
+                                            "Z": 2
+                                        },
+                                        "Max": {
+                                            "X": 4,
+                                            "Y": 4,
+                                            "Z": 7
+                                        },
+                                        "LockedAxes": "EDVLF_None"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleAccelerationConstant",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Acceleration": {
+                                        "X": 0,
+                                        "Y": 0,
+                                        "Z": -15
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleAccelerationDrag",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "DragCoefficient": {
+                                        "Type": "Constant",
+                                        "Constant": 1.5
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleSize",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartSize": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": 0.26,
+                                            "Y": 0.035,
+                                            "Z": 1
+                                        },
+                                        "Max": {
+                                            "X": 0.468,
+                                            "Y": 0.052500000000000005,
+                                            "Z": 1
+                                        },
+                                        "LockedAxes": "EDVLF_None"
+                                    }
+                                }
+                            },
+                            "Curves": {}
+                        },
+                        {
+                            "Class": "UParticleModuleColor",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartColor": {
+                                        "Type": "Constant",
+                                        "Constant": {
+                                            "X": 2.2,
+                                            "Y": 2.6,
+                                            "Z": 3.6
+                                        }
+                                    },
+                                    "StartAlpha": {
+                                        "Type": "Constant",
+                                        "Constant": 1
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleColorOverLife",
+                            "Curves": {},
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "ColorOverLife": {
+                                        "Type": "Constant",
+                                        "Constant": {
+                                            "X": 2.2,
+                                            "Y": 2.6,
+                                            "Z": 3.6
+                                        }
+                                    },
+                                    "AlphaOverLife": {
+                                        "Type": "ConstantCurve",
+                                        "CurveStart": 1,
+                                        "CurveEnd": 0
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleSizeScaleBySpeed",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "SpeedScale": {
+                                        "X": 0.08,
+                                        "Y": 0
+                                    },
+                                    "MaxScale": {
+                                        "X": 2.4,
+                                        "Y": 1
+                                    }
+                                }
+                            },
+                            "Curves": {}
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "Properties": {
+                "EmitterName": "BoltGroundRing"
+            },
+            "LODLevels": [
+                {
+                    "Properties": {},
+                    "Level": 0,
+                    "Enabled": true,
+                    "Required": {
+                        "Class": "UParticleModuleRequired",
+                        "Object": {
+                            "Properties": {
+                                "bEnabled": true,
+                                "SubImagesVertical": 1,
+                                "SubImagesHorizontal": 1,
+                                "bAdditive": true,
+                                "bUseLocalSpace": false,
+                                "EmitterLoops": 1,
+                                "EmitterDuration": 0.4,
+                                "SortMode": 0,
+                                "ScreenAlignment": 0,
+                                "Texture": "Evo/Effects/Common/T_VFX_ImpactRing.png"
+                            }
+                        },
+                        "Curves": {}
+                    },
+                    "TypeData": {
+                        "Class": ""
+                    },
+                    "Modules": [
+                        {
+                            "Class": "UParticleModuleSpawn",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Rate": 0,
+                                    "Burst0": {
+                                        "Count": 1,
+                                        "CountLow": -1,
+                                        "Time": 0
+                                    }
+                                }
+                            },
+                            "Curves": {}
+                        },
+                        {
+                            "Class": "UParticleModuleLifetime",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Lifetime": {
+                                        "Type": "Uniform",
+                                        "Min": 0.24,
+                                        "Max": 0.24
+                                    }
+                                }
+                            },
+                            "Curves": {}
+                        },
+                        {
+                            "Class": "UParticleModuleSize",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartSize": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": 1,
+                                            "Y": 1,
+                                            "Z": 1
+                                        },
+                                        "Max": {
+                                            "X": 1,
+                                            "Y": 1,
+                                            "Z": 1
+                                        },
+                                        "LockedAxes": "EDVLF_XYZ"
+                                    }
+                                }
+                            },
+                            "Curves": {}
+                        },
+                        {
+                            "Class": "UParticleModuleRotation",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartRotation": {
+                                        "Type": "Uniform",
+                                        "Min": 0,
+                                        "Max": 1
+                                    }
+                                }
+                            },
+                            "Curves": {}
+                        },
+                        {
+                            "Class": "UParticleModuleSizeByLife",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "LifeMultiplier": {
+                                        "Type": "Curve"
+                                    }
+                                }
+                            },
+                            "Curves": {
+                                "LifeMultiplier": {
+                                    "X": [
+                                        {
+                                            "T": 0,
+                                            "V": 0.6,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 0.4,
+                                            "V": 2.3100000000000005,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 1,
+                                            "V": 3.6,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        }
+                                    ],
+                                    "Y": [
+                                        {
+                                            "T": 0,
+                                            "V": 0.6,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 0.4,
+                                            "V": 2.3100000000000005,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 1,
+                                            "V": 3.6,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        }
+                                    ],
+                                    "Z": [
+                                        {
+                                            "T": 0,
+                                            "V": 0.6,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 0.4,
+                                            "V": 2.3100000000000005,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 1,
+                                            "V": 3.6,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleColorOverLife",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "ColorOverLife": {
+                                        "Type": "Curve"
+                                    },
+                                    "AlphaOverLife": {
+                                        "Type": "Curve"
+                                    }
+                                }
+                            },
+                            "Curves": {
+                                "ColorOverLife": {
+                                    "X": [
+                                        {
+                                            "T": 0,
+                                            "V": 1.6,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 1,
+                                            "V": 0.96,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        }
+                                    ],
+                                    "Y": [
+                                        {
+                                            "T": 0,
+                                            "V": 2.2,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 1,
+                                            "V": 1.32,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        }
+                                    ],
+                                    "Z": [
+                                        {
+                                            "T": 0,
+                                            "V": 3.2,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 1,
+                                            "V": 1.92,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        }
+                                    ]
+                                },
+                                "AlphaOverLife": [
+                                    {
+                                        "T": 0,
+                                        "V": 0.85,
+                                        "Mode": 0,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 0.5,
+                                        "V": 0.4675,
+                                        "Mode": 0,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    },
+                                    {
+                                        "T": 1,
+                                        "V": 0,
+                                        "Mode": 0,
+                                        "Auto": true,
+                                        "Arrive": 0,
+                                        "Leave": 0
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

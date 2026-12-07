@@ -1,0 +1,372 @@
+{
+    "Version": 2,
+    "ParentClass": "UUserWidget",
+    "DesignSize": [
+        1920,
+        1080
+    ],
+    "Root": {
+        "Class": "UCanvasPanel",
+        "Children": [
+            {
+                "Class": "UImage",
+                "Properties": {
+                    "AlignmentX": 0.0,
+                    "AlignmentY": 0.0,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 1.0,
+                        "W": 1.0
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "BootBg",
+                    "ZOrder": 0,
+                    "bAutoSize": false,
+                    "ColorAndOpacity": {
+                        "R": 0.04,
+                        "G": 0.055,
+                        "B": 0.08,
+                        "A": 1.0
+                    },
+                    "TexturePath": ""
+                }
+            },
+            {
+                "Class": "UImage",
+                "Properties": {
+                    "AlignmentX": 0.0,
+                    "AlignmentY": 0.0,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 1.0,
+                        "W": 0.0
+                    },
+                    "Offsets": {
+                        "X": 0,
+                        "Y": 0,
+                        "Z": 0,
+                        "W": 2
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "TopAccent",
+                    "ZOrder": 1,
+                    "bAutoSize": false,
+                    "ColorAndOpacity": {
+                        "R": 0.85,
+                        "G": 0.73,
+                        "B": 0.47,
+                        "A": 1.0
+                    },
+                    "TexturePath": ""
+                }
+            },
+            {
+                "Class": "UImage",
+                "Properties": {
+                    "AlignmentX": 0.0,
+                    "AlignmentY": 0.0,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 1.0,
+                        "Z": 1.0,
+                        "W": 1.0
+                    },
+                    "Offsets": {
+                        "X": 0,
+                        "Y": -2,
+                        "Z": 0,
+                        "W": 2
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "BottomAccent",
+                    "ZOrder": 1,
+                    "bAutoSize": false,
+                    "ColorAndOpacity": {
+                        "R": 0.85,
+                        "G": 0.73,
+                        "B": 0.47,
+                        "A": 1.0
+                    },
+                    "TexturePath": ""
+                }
+            },
+            {
+                "Class": "UImage",
+                "Properties": {
+                    "AlignmentX": 0.5,
+                    "AlignmentY": 0.5,
+                    "Anchors": {
+                        "X": 0.5,
+                        "Y": 0.34,
+                        "Z": 0.5,
+                        "W": 0.34
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 220.0,
+                        "W": 220.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "EngineLogo",
+                    "ZOrder": 2,
+                    "bAutoSize": false,
+                    "ColorAndOpacity": {
+                        "R": 1.0,
+                        "G": 1.0,
+                        "B": 1.0,
+                        "A": 0.96
+                    },
+                    "TexturePath": "Content/UI/JRPG/Textures/T_UI_RankCrest.png"
+                }
+            },
+            {
+                "Class": "UTextBlock",
+                "Properties": {
+                    "AlignmentX": 0.5,
+                    "AlignmentY": 0.5,
+                    "Anchors": {
+                        "X": 0.5,
+                        "Y": 0.52,
+                        "Z": 0.5,
+                        "W": 0.52
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 1200.0,
+                        "W": 90.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "BootEngineTitle",
+                    "ZOrder": 2,
+                    "bAutoSize": false,
+                    "ColorAndOpacity": {
+                        "R": 0.96,
+                        "G": 0.94,
+                        "B": 0.9,
+                        "A": 1.0
+                    },
+                    "FontPath": "Engine/Fonts/CookieRun.json",
+                    "FontSize": 68.0,
+                    "Justification": 1,
+                    "Text": "HITORI ENGINE"
+                }
+            },
+            {
+                "Class": "UTextBlock",
+                "Properties": {
+                    "AlignmentX": 0.5,
+                    "AlignmentY": 0.5,
+                    "Anchors": {
+                        "X": 0.5,
+                        "Y": 0.62,
+                        "Z": 0.5,
+                        "W": 0.62
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 1400.0,
+                        "W": 60.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "BootCohort",
+                    "ZOrder": 2,
+                    "bAutoSize": false,
+                    "ColorAndOpacity": {
+                        "R": 0.95,
+                        "G": 0.87,
+                        "B": 0.69,
+                        "A": 1.0
+                    },
+                    "FontPath": "Engine/Fonts/Pretendard.json",
+                    "FontSize": 36.0,
+                    "Justification": 1,
+                    "Text": "KRAFTON JUNGLE  -  GAME TECH LAB 4기  -  TEAM 7"
+                }
+            },
+            {
+                "Class": "UTextBlock",
+                "Properties": {
+                    "AlignmentX": 0.5,
+                    "AlignmentY": 0.5,
+                    "Anchors": {
+                        "X": 0.5,
+                        "Y": 0.7,
+                        "Z": 0.5,
+                        "W": 0.7
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 1200.0,
+                        "W": 50.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "BootSubtitle",
+                    "ZOrder": 2,
+                    "bAutoSize": false,
+                    "ColorAndOpacity": {
+                        "R": 0.6,
+                        "G": 0.64,
+                        "B": 0.7,
+                        "A": 1.0
+                    },
+                    "FontPath": "Engine/Fonts/Pretendard.json",
+                    "FontSize": 28.0,
+                    "Justification": 1,
+                    "Text": "1주차 엔진에 갇힌 7팀의 그래픽 진화 턴제 RPG"
+                }
+            },
+            {
+                "Class": "UTextBlock",
+                "Properties": {
+                    "AlignmentX": 0.5,
+                    "AlignmentY": 0.5,
+                    "Anchors": {
+                        "X": 0.5,
+                        "Y": 0.86,
+                        "Z": 0.5,
+                        "W": 0.86
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 1000.0,
+                        "W": 44.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "BootSkipHint",
+                    "ZOrder": 2,
+                    "bAutoSize": false,
+                    "ColorAndOpacity": {
+                        "R": 0.85,
+                        "G": 0.73,
+                        "B": 0.47,
+                        "A": 1.0
+                    },
+                    "FontPath": "Engine/Fonts/Pretendard.json",
+                    "FontSize": 24.0,
+                    "Justification": 1,
+                    "Text": "Press SPACE / ENTER or Click to continue..."
+                }
+            },
+            {
+                "Class": "UButton",
+                "Children": [
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.0,
+                            "Anchors": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 1.0,
+                                "W": 1.0
+                            },
+                            "Offsets": {
+                                "X": 12.0,
+                                "Y": 0.0,
+                                "Z": 12.0,
+                                "W": 0.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "BtnBootSkipLabel",
+                            "ZOrder": 1,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.98,
+                                "G": 0.98,
+                                "B": 1.0,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/Pretendard.json",
+                            "FontSize": 30.0,
+                            "Justification": 1,
+                            "Text": ""
+                        }
+                    }
+                ],
+                "Properties": {
+                    "AlignmentX": 0.0,
+                    "AlignmentY": 0.0,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 1.0,
+                        "W": 1.0
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 0,
+                    "WidgetName": "BtnBootSkip",
+                    "ZOrder": 10,
+                    "bAutoSize": false,
+                    "NormalColor": {
+                        "R": 0.0,
+                        "G": 0.0,
+                        "B": 0.0,
+                        "A": 0.0
+                    },
+                    "HoveredColor": {
+                        "R": 0.0,
+                        "G": 0.0,
+                        "B": 0.0,
+                        "A": 0.0
+                    },
+                    "PressedColor": {
+                        "R": 0.0,
+                        "G": 0.0,
+                        "B": 0.0,
+                        "A": 0.0
+                    }
+                }
+            }
+        ],
+        "Properties": {
+            "AlignmentX": 0.0,
+            "AlignmentY": 0.0,
+            "Anchors": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 1.0,
+                "W": 1.0
+            },
+            "Offsets": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 0.0
+            },
+            "RenderOpacity": 1.0,
+            "Visibility": 0,
+            "WidgetName": "Root",
+            "ZOrder": 0,
+            "bAutoSize": false
+        }
+    }
+}

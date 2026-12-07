@@ -1,0 +1,9 @@
+newmtl Beech_Bark
+Kd 0.55 0.42 0.32
+d 1
+map_Kd Textures/T_Prop_BTree_Trunk_BC.jpg
+
+newmtl Beech_Leaf
+Kd 1 1 1
+d 1
+map_Kd Textures/T_Prop_BTree_Leaf_RGBA.png

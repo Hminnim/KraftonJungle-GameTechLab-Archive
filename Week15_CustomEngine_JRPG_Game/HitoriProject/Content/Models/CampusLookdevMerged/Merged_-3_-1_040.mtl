@@ -1,0 +1,39 @@
+newmtl M1
+Kd 0.4667 0.4745 0.4392
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M2
+Kd 0.5373 0.5294 0.4863
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M3
+Kd 0.6039 0.5843 0.5412
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M4
+Kd 0.4549 0.4706 0.4314
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M5
+Kd 0.6471 0.6157 0.5686
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M6
+Kd 0.6157 0.5804 0.4941
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M7
+Kd 0.8708 0.8934 0.8652
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M8
+Kd 0.892 0.9104 0.8793
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M9
+Kd 0.9111 0.923 0.8793
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg

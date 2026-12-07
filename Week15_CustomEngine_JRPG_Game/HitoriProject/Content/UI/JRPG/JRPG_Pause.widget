@@ -1,0 +1,481 @@
+{
+    "Version": 2,
+    "ParentClass": "UUserWidget",
+    "DesignSize": [
+        1920,
+        1080
+    ],
+    "Root": {
+        "Class": "UCanvasPanel",
+        "Children": [
+            {
+                "Class": "UImage",
+                "Properties": {
+                    "AlignmentX": 0.0,
+                    "AlignmentY": 0.0,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 1.0,
+                        "W": 1.0
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 0,
+                    "WidgetName": "PauseDim",
+                    "ZOrder": 0,
+                    "bAutoSize": false,
+                    "ColorAndOpacity": {
+                        "R": 0.04,
+                        "G": 0.055,
+                        "B": 0.08,
+                        "A": 0.78
+                    },
+                    "TexturePath": ""
+                }
+            },
+            {
+                "Class": "UBorder",
+                "Children": [
+                    {
+                        "Class": "UImage",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.0,
+                            "Anchors": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 1.0,
+                                "W": 0.0
+                            },
+                            "Offsets": {
+                                "X": 0,
+                                "Y": 0,
+                                "Z": 0,
+                                "W": 3
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "PauseTopBar",
+                            "ZOrder": 1,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.85,
+                                "G": 0.73,
+                                "B": 0.47,
+                                "A": 1.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.14,
+                                "Z": 0.5,
+                                "W": 0.14
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 540.0,
+                                "W": 68.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "PauseTitle",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.95,
+                                "G": 0.87,
+                                "B": 0.69,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/Pretendard.json",
+                            "FontSize": 42.0,
+                            "Justification": 1,
+                            "Text": "일시정지  (PAUSED)"
+                        }
+                    },
+                    {
+                        "Class": "UButton",
+                        "Children": [
+                            {
+                                "Class": "UTextBlock",
+                                "Properties": {
+                                    "AlignmentX": 0.0,
+                                    "AlignmentY": 0.0,
+                                    "Anchors": {
+                                        "X": 0.0,
+                                        "Y": 0.0,
+                                        "Z": 1.0,
+                                        "W": 1.0
+                                    },
+                                    "Offsets": {
+                                        "X": 12.0,
+                                        "Y": 0.0,
+                                        "Z": 12.0,
+                                        "W": 0.0
+                                    },
+                                    "RenderOpacity": 1.0,
+                                    "Visibility": 3,
+                                    "WidgetName": "LblResume",
+                                    "ZOrder": 1,
+                                    "bAutoSize": false,
+                                    "ColorAndOpacity": {
+                                        "R": 0.98,
+                                        "G": 0.96,
+                                        "B": 0.92,
+                                        "A": 1.0
+                                    },
+                                    "FontPath": "Engine/Fonts/Pretendard.json",
+                                    "FontSize": 24.0,
+                                    "Justification": 1,
+                                    "Text": "계속하기  [ESC]"
+                                }
+                            }
+                        ],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.36,
+                                "Z": 0.5,
+                                "W": 0.36
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 460.0,
+                                "W": 66.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 0,
+                            "WidgetName": "BtnResume",
+                            "ZOrder": 3,
+                            "bAutoSize": false,
+                            "NormalColor": {
+                                "R": 0.11,
+                                "G": 0.14,
+                                "B": 0.2,
+                                "A": 0.92
+                            },
+                            "HoveredColor": {
+                                "R": 0.24,
+                                "G": 0.2,
+                                "B": 0.14,
+                                "A": 0.96
+                            },
+                            "PressedColor": {
+                                "R": 0.32,
+                                "G": 0.27,
+                                "B": 0.18,
+                                "A": 0.98
+                            }
+                        }
+                    },
+                    {
+                        "Class": "UButton",
+                        "Children": [
+                            {
+                                "Class": "UTextBlock",
+                                "Properties": {
+                                    "AlignmentX": 0.0,
+                                    "AlignmentY": 0.0,
+                                    "Anchors": {
+                                        "X": 0.0,
+                                        "Y": 0.0,
+                                        "Z": 1.0,
+                                        "W": 1.0
+                                    },
+                                    "Offsets": {
+                                        "X": 12.0,
+                                        "Y": 0.0,
+                                        "Z": 12.0,
+                                        "W": 0.0
+                                    },
+                                    "RenderOpacity": 1.0,
+                                    "Visibility": 3,
+                                    "WidgetName": "LblPauseSettings",
+                                    "ZOrder": 1,
+                                    "bAutoSize": false,
+                                    "ColorAndOpacity": {
+                                        "R": 0.95,
+                                        "G": 0.95,
+                                        "B": 0.95,
+                                        "A": 1.0
+                                    },
+                                    "FontPath": "Engine/Fonts/Pretendard.json",
+                                    "FontSize": 24.0,
+                                    "Justification": 1,
+                                    "Text": "설정"
+                                }
+                            }
+                        ],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.52,
+                                "Z": 0.5,
+                                "W": 0.52
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 460.0,
+                                "W": 66.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 0,
+                            "WidgetName": "BtnPauseSettings",
+                            "ZOrder": 3,
+                            "bAutoSize": false,
+                            "NormalColor": {
+                                "R": 0.08,
+                                "G": 0.1,
+                                "B": 0.15,
+                                "A": 0.9
+                            },
+                            "HoveredColor": {
+                                "R": 0.24,
+                                "G": 0.2,
+                                "B": 0.14,
+                                "A": 0.96
+                            },
+                            "PressedColor": {
+                                "R": 0.32,
+                                "G": 0.27,
+                                "B": 0.18,
+                                "A": 0.98
+                            }
+                        }
+                    },
+                    {
+                        "Class": "UButton",
+                        "Children": [
+                            {
+                                "Class": "UTextBlock",
+                                "Properties": {
+                                    "AlignmentX": 0.0,
+                                    "AlignmentY": 0.0,
+                                    "Anchors": {
+                                        "X": 0.0,
+                                        "Y": 0.0,
+                                        "Z": 1.0,
+                                        "W": 1.0
+                                    },
+                                    "Offsets": {
+                                        "X": 12.0,
+                                        "Y": 0.0,
+                                        "Z": 12.0,
+                                        "W": 0.0
+                                    },
+                                    "RenderOpacity": 1.0,
+                                    "Visibility": 3,
+                                    "WidgetName": "LblPauseTitle",
+                                    "ZOrder": 1,
+                                    "bAutoSize": false,
+                                    "ColorAndOpacity": {
+                                        "R": 0.95,
+                                        "G": 0.95,
+                                        "B": 0.95,
+                                        "A": 1.0
+                                    },
+                                    "FontPath": "Engine/Fonts/Pretendard.json",
+                                    "FontSize": 24.0,
+                                    "Justification": 1,
+                                    "Text": "타이틀로 돌아가기"
+                                }
+                            }
+                        ],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.68,
+                                "Z": 0.5,
+                                "W": 0.68
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 460.0,
+                                "W": 66.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 0,
+                            "WidgetName": "BtnPauseTitle",
+                            "ZOrder": 3,
+                            "bAutoSize": false,
+                            "NormalColor": {
+                                "R": 0.08,
+                                "G": 0.1,
+                                "B": 0.15,
+                                "A": 0.9
+                            },
+                            "HoveredColor": {
+                                "R": 0.24,
+                                "G": 0.2,
+                                "B": 0.14,
+                                "A": 0.96
+                            },
+                            "PressedColor": {
+                                "R": 0.32,
+                                "G": 0.27,
+                                "B": 0.18,
+                                "A": 0.98
+                            }
+                        }
+                    },
+                    {
+                        "Class": "UButton",
+                        "Children": [
+                            {
+                                "Class": "UTextBlock",
+                                "Properties": {
+                                    "AlignmentX": 0.0,
+                                    "AlignmentY": 0.0,
+                                    "Anchors": {
+                                        "X": 0.0,
+                                        "Y": 0.0,
+                                        "Z": 1.0,
+                                        "W": 1.0
+                                    },
+                                    "Offsets": {
+                                        "X": 12.0,
+                                        "Y": 0.0,
+                                        "Z": 12.0,
+                                        "W": 0.0
+                                    },
+                                    "RenderOpacity": 1.0,
+                                    "Visibility": 3,
+                                    "WidgetName": "LblPauseQuit",
+                                    "ZOrder": 1,
+                                    "bAutoSize": false,
+                                    "ColorAndOpacity": {
+                                        "R": 0.92,
+                                        "G": 0.88,
+                                        "B": 0.85,
+                                        "A": 1.0
+                                    },
+                                    "FontPath": "Engine/Fonts/Pretendard.json",
+                                    "FontSize": 24.0,
+                                    "Justification": 1,
+                                    "Text": "게임 종료"
+                                }
+                            }
+                        ],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.84,
+                                "Z": 0.5,
+                                "W": 0.84
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 460.0,
+                                "W": 66.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 0,
+                            "WidgetName": "BtnPauseQuit",
+                            "ZOrder": 3,
+                            "bAutoSize": false,
+                            "NormalColor": {
+                                "R": 0.08,
+                                "G": 0.1,
+                                "B": 0.15,
+                                "A": 0.9
+                            },
+                            "HoveredColor": {
+                                "R": 0.24,
+                                "G": 0.2,
+                                "B": 0.14,
+                                "A": 0.96
+                            },
+                            "PressedColor": {
+                                "R": 0.32,
+                                "G": 0.27,
+                                "B": 0.18,
+                                "A": 0.98
+                            }
+                        }
+                    }
+                ],
+                "Properties": {
+                    "AlignmentX": 0.5,
+                    "AlignmentY": 0.5,
+                    "Anchors": {
+                        "X": 0.5,
+                        "Y": 0.5,
+                        "Z": 0.5,
+                        "W": 0.5
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 620.0,
+                        "W": 540.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 0,
+                    "WidgetName": "PauseCard",
+                    "ZOrder": 1,
+                    "bAutoSize": false,
+                    "BrushColor": {
+                        "R": 1.0,
+                        "G": 1.0,
+                        "B": 1.0,
+                        "A": 0.96
+                    },
+                    "Padding": {
+                        "X": 16.0,
+                        "Y": 16.0,
+                        "Z": 16.0,
+                        "W": 16.0
+                    },
+                    "TexturePath": "Content/UI/JRPG/Textures/T_UI_PartyCardBg.png"
+                }
+            }
+        ],
+        "Properties": {
+            "AlignmentX": 0.0,
+            "AlignmentY": 0.0,
+            "Anchors": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 1.0,
+                "W": 1.0
+            },
+            "Offsets": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 0.0
+            },
+            "RenderOpacity": 1.0,
+            "Visibility": 0,
+            "WidgetName": "Root",
+            "ZOrder": 0,
+            "bAutoSize": false
+        }
+    }
+}

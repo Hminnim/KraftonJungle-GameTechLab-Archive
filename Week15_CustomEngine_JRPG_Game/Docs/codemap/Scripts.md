@@ -1,0 +1,63 @@
+# Scripts & Engine Bindings Map
+
+> Purpose: Inventory of all JRPG Lua modules on `main` and relevant C++ Lua binding files. | Parent: [codemap/README](README.md)
+
+## Lua Modules (`HitoriProject/Content/Scripts/`)
+
+| File | Owner | Role |
+|---|---|---|
+| `jrpg_main.lua` | A | Main state machine (boot/title/story/field/battle/result/credits), input edges, tick dispatch, pause and settings overlay routing (`OpenSettings` / `CloseSettings` / `TickSettingsMenu`, UI-13) |
+| `jrpg_battle.lua` | A | Turn-based battle state machine, multi-enemy encounters, dodge grid, parry, class skills |
+| `jrpg_battle_clock.lua` | A | Dedicated millisecond battle clock (paused in hitstop/timestop, isolated from attack slowmo) |
+| `jrpg_battle_judge.lua` | A | Attack/defense judgment windows (`>= 24ms`), spam lockout, parry priority, timing-bar math |
+| `jrpg_battle_present.lua` | A | Adapter routing `Battle.*` events to `jrpg_present.lua` and `jrpg_ui.lua` |
+| `jrpg_data_party.lua` | A | Hero roster stats, skills, `JUDGE_CONFIG`, portrait IDs |
+| `jrpg_session.lua` | A | Shared run state (`S.Run`, `S.Actors`), hero stat helpers, score breakdown |
+| `jrpg_util.lua` | A | Shared helpers (audio, VFX, camera aim, hit-test rects, anim flags); `Util.SOUNDS` maps to `Content/Sounds/SFX/*` (AUDIO-01) |
+| `jrpg_evolution.lua` | B | Evolution stage (`0..9`) registry, toggle dispatch, boss exceptions |
+| `jrpg_evolution_director.lua` | B | Evolution reveal sequence orchestration |
+| `jrpg_evo_look.lua` | B | Stage 1 Texture toggle (average color monochrome <-> textured) & hit/KO visual states |
+| `jrpg_evo_view.lua` | B | Stage 2 3D toggle (orthographic top-view <-> perspective dolly transition), 3D field shoulder arm, and turning the field camera toward a dialogue NPC (`View.FaceFieldCameraTo`) |
+| `jrpg_evo_audio.lua` | B | Stage 3 Audio toggle (global mute gate + boss exception allowance) |
+| `jrpg_evo_anim.lua` | B | Stage 4/5 Static mesh & Skeletal T-pose <-> animation playback toggle |
+| `jrpg_evo_shadow.lua` | B | Stage 7 Shadow `CastShadow` toggle |
+| `jrpg_evo_particle.lua` | B | Stage 8 Particle component visibility toggle (with boss exception) |
+| `jrpg_evo_terrain.lua` | B | Stage 9 `_Flat` <-> `_Terrain` actor visibility & collision toggle |
+| `jrpg_evo_campus.lua` | B (STAGE-08) | Jungle Campus set switch at Stage 4: `CampusPrim_*` <-> `CampusDetail_*` actors (primitive and light components only: visibility + collision). Also swaps the campus landscape heightmap/SplatMap at Stage 9 (`Campus.LandscapeSwaps`, `actor:SwapLandscapeHeightmap`). |
+| `jrpg_evo_hero.lua` | B | Ally visuals: class primitive (`EvoHeroShape`) before Static Mesh, Mixamo hero skeletal meshes + hand-bone weapon/shield attachments (`SyncToBone`) after (weapons shown only in battle), mesh material-slot hiding (`Hero.MeshProps`), posture lean (`Hero.Posture`, default + field idle layer); follows `Run.party` slots and `Run.leaderIndex` |
+| `jrpg_evo_enemy.lua` | B | Enemy & boss visuals: primitive silhouettes (incl. Boss 1 texture pattern, Boss 2 tilted 3D polyhedron, Boss 3 combined) before Static Mesh, boss/mob meshes and Boss 8 swirling particle aura after; field actors come from `ENCOUNTER_DB[].actorName` dressed as the encounter's lead enemy |
+| `jrpg_evo_animset.lua` | B | Shared UAL and Mixamo animation state machines (`BuildBattle`, `BuildField` with walk/sprint blend and jump/fall/land states tuned by `AnimSet.FieldMove`), per-hero attack/support/ready overrides (`DoReady` turn-start clip), parry and directional dodge states with fallbacks, Barbarian combo speed scaling, and victory clip end detection (`AnimSet.ResetVictory` / `AnimSet.IsVictoryDone`) |
+| `jrpg_evo_vfx.lua` | B | Unified particle VFX playback helper (`VFX.Templates`, bone-tracked weapon tip ribbons, elemental/parry/dodge/heal/taunt/evolution/field gimmick effects; EVO-06 weapon hits `PlayHitSlash` / `PlayHitPierce`, ally hit `PlayHitImpact`, mage `PlayFireBall` projectile, target-aimed `PlayArrowTrail(opts.target)`, archer `StartArcherChargeAura`). Painterly textures live in `Evo/Effects/Common/T_VFX_*` |
+| `jrpg_evo_battlevfx.lua` | B | Battle event subscriber bridging `Battle.*` and evolution stage changes to `jrpg_evo_vfx.lua`, taunt voice SFX, impact/hit camera cuts, and the two hitstops Role D does not own (last enemy hit on an ally, kill finish). EVO-06: `BeforeHit(lead, fn)` times arrows, fireballs and melee ribbons to `Battle.actionHitAt`; mage skill plays lightning only |
+| `jrpg_evo_atmosphere.lua` | B (EVO-10) | Sole owner of the shared sun / sky light / height fog, plus the Stage 6-9 field extras. Picks one preset by context: `field` uses the per-stage `Atmo.Field` table blended over `Atmo.BlendTime` (stages without a preset restore the values saved in the scene); `mob`/`boss`/`final` use the arena presets passed by `Atmo.SetBattlePresets`. `Arena.SetActiveTheme` calls `Atmo.EnterBattle`; `Atmo.Tick` returns to `field` when `S.State` is back to `FIELD`. Field extras: lightning flash and thunder, camera-following rain (`PS_AtmoRain.particle` plus the `Atmo_Root` audio loop), an unlit red moon, and floating rocks, created at runtime on `Atmo_Root` (fallback `EvoDirector`). Must init before the arena (director order) to remember scene values via `GetLightColor` / `GetSkyPanorama` / `GetFog`. |
+| `jrpg_evo_arena.lua` | B | EVO-09 portable battle arenas (`mob` meadow / `boss` temple / `final` eclipse plain) as components of the scene actor `BattleArenaAnchor`, 90m apart. `Arena.SetActiveTheme(theme)` returns the arena center that `jrpg_battle.lua` shifts battle slots to; `Arena.ApplyEvo` toggles blockout shapes, meshes, perimeter rocks and point lights per stage and hands its fog/sky/sun presets (`Arena.Atmosphere`) to `jrpg_evo_atmosphere.lua`; `Arena.Tick` floats the final-arena rocks. Components are classified by name (`EvoArena_<theme>_<group>[-float][-unlit]_<n>`). If the anchor is empty the arenas are built at runtime and saved with `SaveActorToFile` to `Saved/EvoArenaBake.json`; merge that file's components into the scene's `BattleArenaAnchor` to bake them. `Test_B_BattleSandbox.scene` ships with an empty anchor, so its arenas always match the current Lua |
+| `jrpg_evo_cutscene.lua` | B | Common evolution reveal sequence (`EvoCut.Play`): slow-mo, freeze, unlock banner, feature reveal, result summary (`EvoCut.ShowResultSummary`), field, hidden path; `Tab` skip with `ctx.OnCleanup` restore, `ApplyStage` / `ReturnTarget` hooks, error-safe finish, HUD and story deferral via `Present.Begin/EndEvolutionReveal`, jump and mouse-look lock (`EvoCut.IsJumpBlocked`) |
+| `jrpg_evo_turnon.lua` | B | Per-feature reveal cinematics for all 9 features (texture sweep, 3D tilt, audio fade-in, mesh pop, animation wake wave, lights on, sun sweep shadows, particle burst, terrain rise) |
+| `jrpg_evo_path.lua` | B | Hidden path camera (`EvoPath_<Id>` targets, `EvoPathCam` / `EvoPathCam_<Id>`) and ending world panorama (`Path.StartEndingPanorama`, `EvoEndingCam_<N>` waypoints or auto orbit) |
+| `jrpg_battle_camera.lua` | B | Battle camera shots computed from the ally/enemy frame; 2D top-view framing, first-3D-battle drop-in, per-hero shoulder shots, handheld breathing, impact cut with return, back-left diagonal hit/parry/dodge shots that switch sides when another ally blocks the view (`BattleCam.HitShotPose`), and the party-front victory shot (`BattleCam.VictoryShot`, `BattleCam.VictoryShotPose`) |
+| `jrpg_action.lua` | B | Action playback router (pre-anim fallback vs skeletal anim) |
+| `jrpg_battle_actor.lua` | B | Battle character animation state machine |
+| `jrpg_npc_anim.lua` | B | Field NPC animation controller |
+| `jrpg_player_anim.lua` | B | Field player animation controller |
+| `jrpg_field.lua` | C | Field movement, interactions, encounters, checkpoints |
+| `jrpg_field_gates.lua` | C (STAGE-10) | Jungle Campus stage gates and hidden paths placed in the editor: `StageNN_Gate_*` blocks until `Evo` stage >= NN (an invisible wall is a Box Component with `bBlockComponent` on; a visible one is a static mesh with collision), `StageNN_Path_*` appears from then. The actor is moved below ground while absent. Synced from `jrpg_field.lua`. |
+| `jrpg_checkpoint.lua` | C | Numeric GameInstance storage for pre-battle retry snapshots and stage travel |
+| `jrpg_data_enemy.lua` | C | 19 canonical enemies (`ENEMY_DB`: 9 mobs, 9 feature bosses with `unlockFeature`/`bossException`, 3-phase final boss `수료 심사`) and stage encounters (`ENCOUNTER_DB`) |
+| `jrpg_ui.lua` | D | Widget lifecycle, HUD/battle/overlay refresh, tiered UI evolution (`Tier 0/1/2`), class colors, settings menu model (`UI.SETTINGS`, `GetSettingValue` / `SetSettingValue`, `TickSettings`; UI-13), overhead HP plates / damage-number tracking / character-side command follow (`TickOverheads`, `TickCommandFollow`, `UI.OVERHEAD`, `UI.COMMAND_FOLLOW`, `UI.HUD_SAFE`; UI-12) |
+| `jrpg_text.lua` | D | Team 7 story (`STORY` table), dialogue beats, staff roll, tutorial/unlock/join notices |
+| `jrpg_fx.lua` | D | Sound playback wrapper & combat presentation (hitstop, timestop, slowmo, camera zoom); BGM switching via `FX.PlayBgm(key)` / `FX.BGM_PATHS` / `FX.SetBgmFallbackActor` (AUDIO-01) |
+| `jrpg_present.lua` | D | Presentation integration facade combining `jrpg_ui`, `jrpg_fx`, and `jrpg_text` |
+| `Test/test_b_battle_sandbox.lua` | B | Keys for `Test_B_BattleSandbox.scene`: encounter picker (`N`/`M` select, `B`/`V` start battle) plus evolution cinematic keys (`G` next feature, `K` path camera, `J` debug) |
+| `Test/test_d_ui_showcase.lua` | D | Interactive hotkey QA harness cycling all 11 widgets, Tier 0/1/2, battle overlays, and 24 SFX cues (`UI-11`) |
+
+## Key Engine C++ Binding Files (`Source/Runtime/`)
+
+- `Source/Runtime/Script/LuaBindings.cpp` — Core Lua bindings (`PlaySound2D`, `OpenLevel`, `SetGameValue`/`GetGameValue`, `Widget` runtime setters, coroutines), and the audio volume globals `SetUserVolume(channel, volume)` / `GetUserVolume(channel)` (UI-13; channels `"Master"` | `"Music"` | `"Effects"`, volume `0..1`, backed by `FAudioDevice::SetUserVolume` / `GetUserVolume` in `Source/Runtime/Audio/AudioDevice.*`).
+- `Source/Runtime/Script/LuaBindingsActor.cpp` — Actor methods, including `actor:SetAudioSound(path)` (AUDIO-01): stops the first AudioComponent, swaps its sound, and returns `false` if the sound or component is missing. Call `PlayAudio()` afterwards.
+- `Source/Runtime/Audio/AudioDevice.*` — `FAudioDevice` user volume channels (UI-13). Multiplied in `ComputeSourceParams` on top of the evolution audio gate. `Music` = AudioComponent sounds (BGM actors); `Effects` = component-less `PlaySound2D` / `PlaySoundAtLocation`.
+- `Source/Runtime/GameFramework/TopDownPlayerController.*` — `CameraLookSensitivity` (UI-13, clamped `0.1..3`), applied to mouse yaw in `OnCameraRotate`.
+- `Source/Runtime/Script/LuaBindingsInput.cpp` — Input, time, and camera bindings (`StartHitStop`, `StartCameraFade`, `StartCameraShake`, `ProjectWorldToScreen(FVector) -> x, y, onScreen` in 0-1 screen ratio from the last game camera), the mouse look scale global `SetCameraLookSensitivity(scale)` (UI-13; returns `false` for non-JRPG controllers), the Escape routing global `SetEscapeHandledByGame(bool)` (UI-03; backed by `FGameViewportClient` in `Source/Runtime/Engine/GameViewportClient.*`, which exposes `SetEscapeHandledByGame` / `IsEscapeHandledByGame` / `ShouldForwardEscapeToGame`), and the screen shatter effect (`StartScreenShatter`, `StopScreenShatter`, `IsScreenShattering`; renderer in `Render/PostProcess/ScreenShatterRenderer.*`).
+- `Source/Editor/HitoriEd/PlayLevel.cpp` — PIE input routing (`UEditorEngine::TickPIEInput`, UI-03): forwards `Escape` to the game while the game holds mouse capture and `ShouldForwardEscapeToGame()` is true; otherwise `Escape` ends PIE. The exit request (Shift+Esc, `ConsumeExitRequest`) always ends PIE.
+- `Source/Runtime/Script/LuaScriptManager.cpp` / `.h` — Engine `require()` loader and `FScopedOwner`.
+- `Source/Runtime/UI/Image.h`, `Border.h`, `TextBlock.h`, `ProgressBar.h` (`BarFillType` `RadialClockwise` draws a donut filling clockwise from 12 o'clock, thickness from `RadialInnerRatio`), `Button.h`, `Slider.h`, `Widget.h` — UI widget classes and `EUIVisibility`.
+- `Source/Runtime/Particles/ParticleModuleRequired.h` — Emitter required settings; `ScreenAlignment` 1 rotates sprites along their screen-projected velocity (`Engine/ParticleSystemSceneProxy.cpp`), so with `SizeScaleBySpeed` sparks stretch along their flight path. `EngineResources/Shaders/ParticleSpriteShader.hlsl` scales the quad before rotating it.

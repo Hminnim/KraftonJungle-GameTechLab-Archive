@@ -1,0 +1,635 @@
+{
+    "Properties":  {
+
+                   },
+    "Version":  1,
+    "Emitters":  [
+                     {
+                         "Properties":  {
+                                            "EmitterName":  "PaladinShieldRing"
+                                        },
+                         "LODLevels":  [
+                                           {
+                                               "Properties":  {
+
+                                                              },
+                                               "Level":  0,
+                                               "Enabled":  true,
+                                               "Required":  {
+                                                                "Class":  "UParticleModuleRequired",
+                                                                "Object":  {
+                                                                               "Properties":  {
+                                                                                                  "bEnabled":  true,
+                                                                                                  "SubImagesVertical":  1,
+                                                                                                  "bAdditive":  true,
+                                                                                                  "bUseLocalSpace":  false,
+                                                                                                  "EmitterLoops":  1,
+                                                                                                  "EmitterDuration":  1.5,
+                                                                                                  "Texture":  "Evo/Effects/Heal/T_HealMagicCircle.png",
+                                                                                                  "SubImagesHorizontal":  1,
+                                                                                                  "SortMode":  0
+                                                                                              }
+                                                                           },
+                                                                "Curves":  {
+
+                                                                           }
+                                                            },
+                                               "TypeData":  {
+                                                                "Class":  ""
+                                                            },
+                                               "Modules":  [
+                                                               {
+                                                                   "Class":  "UParticleModuleSpawn",
+                                                                   "Object":  {
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "Rate":  0,
+                                                                                                     "Burst0":  {
+                                                                                                                    "Count":  2,
+                                                                                                                    "CountLow":  -1,
+                                                                                                                    "Time":  0
+                                                                                                                },
+                                                                                                     "Burst1":  {
+                                                                                                                    "Count":  1,
+                                                                                                                    "CountLow":  -1,
+                                                                                                                    "Time":  0.3
+                                                                                                                }
+                                                                                                 }
+                                                                              },
+                                                                   "Curves":  {
+
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleLifetime",
+                                                                   "Object":  {
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "Lifetime":  {
+                                                                                                                      "Type":  "Uniform",
+                                                                                                                      "Min":  0.9,
+                                                                                                                      "Max":  1.2
+                                                                                                                  }
+                                                                                                 }
+                                                                              },
+                                                                   "Curves":  {
+
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleLocation",
+                                                                   "Object":  {
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "StartLocation":  {
+                                                                                                                           "Type":  "Constant",
+                                                                                                                           "Constant":  {
+                                                                                                                                            "X":  0,
+                                                                                                                                            "Y":  0,
+                                                                                                                                            "Z":  1
+                                                                                                                                        }
+                                                                                                                       }
+                                                                                                 }
+                                                                              },
+                                                                   "Curves":  {
+
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleSize",
+                                                                   "Object":  {
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "StartSize":  {
+                                                                                                                       "Type":  "Constant",
+                                                                                                                       "Constant":  {
+                                                                                                                                        "X":  1,
+                                                                                                                                        "Y":  1,
+                                                                                                                                        "Z":  1
+                                                                                                                                    }
+                                                                                                                   }
+                                                                                                 }
+                                                                              },
+                                                                   "Curves":  {
+
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleSizeByLife",
+                                                                   "Object":  {
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "LifeMultiplier":  {
+                                                                                                                            "Type":  "Curve"
+                                                                                                                        }
+                                                                                                 }
+                                                                              },
+                                                                   "Curves":  {
+                                                                                  "LifeMultiplier":  {
+                                                                                                         "X":  [
+                                                                                                                   {
+                                                                                                                       "T":  0,
+                                                                                                                       "V":  0.6,
+                                                                                                                       "Mode":  0,
+                                                                                                                       "Auto":  true,
+                                                                                                                       "Arrive":  0,
+                                                                                                                       "Leave":  0
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "T":  0.25,
+                                                                                                                       "V":  2.2,
+                                                                                                                       "Mode":  0,
+                                                                                                                       "Auto":  true,
+                                                                                                                       "Arrive":  0,
+                                                                                                                       "Leave":  0
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "T":  1,
+                                                                                                                       "V":  2.6,
+                                                                                                                       "Mode":  0,
+                                                                                                                       "Auto":  true,
+                                                                                                                       "Arrive":  0,
+                                                                                                                       "Leave":  0
+                                                                                                                   }
+                                                                                                               ],
+                                                                                                         "Y":  [
+                                                                                                                   {
+                                                                                                                       "T":  0,
+                                                                                                                       "V":  0.6,
+                                                                                                                       "Mode":  0,
+                                                                                                                       "Auto":  true,
+                                                                                                                       "Arrive":  0,
+                                                                                                                       "Leave":  0
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "T":  0.25,
+                                                                                                                       "V":  2.2,
+                                                                                                                       "Mode":  0,
+                                                                                                                       "Auto":  true,
+                                                                                                                       "Arrive":  0,
+                                                                                                                       "Leave":  0
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "T":  1,
+                                                                                                                       "V":  2.6,
+                                                                                                                       "Mode":  0,
+                                                                                                                       "Auto":  true,
+                                                                                                                       "Arrive":  0,
+                                                                                                                       "Leave":  0
+                                                                                                                   }
+                                                                                                               ],
+                                                                                                         "Z":  [
+                                                                                                                   {
+                                                                                                                       "T":  0,
+                                                                                                                       "V":  0.6,
+                                                                                                                       "Mode":  0,
+                                                                                                                       "Auto":  true,
+                                                                                                                       "Arrive":  0,
+                                                                                                                       "Leave":  0
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "T":  0.25,
+                                                                                                                       "V":  2.2,
+                                                                                                                       "Mode":  0,
+                                                                                                                       "Auto":  true,
+                                                                                                                       "Arrive":  0,
+                                                                                                                       "Leave":  0
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "T":  1,
+                                                                                                                       "V":  2.6,
+                                                                                                                       "Mode":  0,
+                                                                                                                       "Auto":  true,
+                                                                                                                       "Arrive":  0,
+                                                                                                                       "Leave":  0
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                     }
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleRotationRate",
+                                                                   "Object":  {
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "StartRotationRate":  {
+                                                                                                                               "Type":  "Constant",
+                                                                                                                               "Constant":  0.35
+                                                                                                                           }
+                                                                                                 }
+                                                                              },
+                                                                   "Curves":  {
+
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleColorOverLife",
+                                                                   "Object":  {
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "ColorOverLife":  {
+                                                                                                                           "Type":  "Curve"
+                                                                                                                       },
+                                                                                                     "AlphaOverLife":  {
+                                                                                                                           "Type":  "Curve"
+                                                                                                                       }
+                                                                                                 }
+                                                                              },
+                                                                   "Curves":  {
+                                                                                  "ColorOverLife":  {
+                                                                                                        "X":  [
+                                                                                                                  {
+                                                                                                                      "T":  0,
+                                                                                                                      "V":  2.9,
+                                                                                                                      "Mode":  0,
+                                                                                                                      "Auto":  true,
+                                                                                                                      "Arrive":  0,
+                                                                                                                      "Leave":  0
+                                                                                                                  },
+                                                                                                                  {
+                                                                                                                      "T":  1,
+                                                                                                                      "V":  2.2,
+                                                                                                                      "Mode":  0,
+                                                                                                                      "Auto":  true,
+                                                                                                                      "Arrive":  0,
+                                                                                                                      "Leave":  0
+                                                                                                                  }
+                                                                                                              ],
+                                                                                                        "Y":  [
+                                                                                                                  {
+                                                                                                                      "T":  0,
+                                                                                                                      "V":  2.4,
+                                                                                                                      "Mode":  0,
+                                                                                                                      "Auto":  true,
+                                                                                                                      "Arrive":  0,
+                                                                                                                      "Leave":  0
+                                                                                                                  },
+                                                                                                                  {
+                                                                                                                      "T":  1,
+                                                                                                                      "V":  1.5,
+                                                                                                                      "Mode":  0,
+                                                                                                                      "Auto":  true,
+                                                                                                                      "Arrive":  0,
+                                                                                                                      "Leave":  0
+                                                                                                                  }
+                                                                                                              ],
+                                                                                                        "Z":  [
+                                                                                                                  {
+                                                                                                                      "T":  0,
+                                                                                                                      "V":  0.8,
+                                                                                                                      "Mode":  0,
+                                                                                                                      "Auto":  true,
+                                                                                                                      "Arrive":  0,
+                                                                                                                      "Leave":  0
+                                                                                                                  },
+                                                                                                                  {
+                                                                                                                      "T":  1,
+                                                                                                                      "V":  0.25,
+                                                                                                                      "Mode":  0,
+                                                                                                                      "Auto":  true,
+                                                                                                                      "Arrive":  0,
+                                                                                                                      "Leave":  0
+                                                                                                                  }
+                                                                                                              ]
+                                                                                                    },
+                                                                                  "AlphaOverLife":  [
+                                                                                                        {
+                                                                                                            "T":  0,
+                                                                                                            "V":  0,
+                                                                                                            "Mode":  0,
+                                                                                                            "Auto":  true,
+                                                                                                            "Arrive":  0,
+                                                                                                            "Leave":  0
+                                                                                                        },
+                                                                                                        {
+                                                                                                            "T":  0.15,
+                                                                                                            "V":  0.9,
+                                                                                                            "Mode":  0,
+                                                                                                            "Auto":  true,
+                                                                                                            "Arrive":  0,
+                                                                                                            "Leave":  0
+                                                                                                        },
+                                                                                                        {
+                                                                                                            "T":  0.75,
+                                                                                                            "V":  0.6,
+                                                                                                            "Mode":  0,
+                                                                                                            "Auto":  true,
+                                                                                                            "Arrive":  0,
+                                                                                                            "Leave":  0
+                                                                                                        },
+                                                                                                        {
+                                                                                                            "T":  1,
+                                                                                                            "V":  0,
+                                                                                                            "Mode":  0,
+                                                                                                            "Auto":  true,
+                                                                                                            "Arrive":  0,
+                                                                                                            "Leave":  0
+                                                                                                        }
+                                                                                                    ]
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleLight",
+                                                                   "Object":  {
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "Intensity":  11,
+                                                                                                     "BrightnessOverLife":  {
+                                                                                                                                "Type":  "Curve"
+                                                                                                                            },
+                                                                                                     "FalloffExponent":  2,
+                                                                                                     "bUseParticleColor":  false,
+                                                                                                     "SpawnFraction":  0.5,
+                                                                                                     "ColorScale":  {
+                                                                                                                        "Type":  "Constant",
+                                                                                                                        "Constant":  {
+                                                                                                                                         "X":  1,
+                                                                                                                                         "Y":  0.85,
+                                                                                                                                         "Z":  0.35
+                                                                                                                                     }
+                                                                                                                    },
+                                                                                                     "Radius":  {
+                                                                                                                    "Type":  "Constant",
+                                                                                                                    "Constant":  6.5
+                                                                                                                }
+                                                                                                 }
+                                                                              },
+                                                                   "Curves":  {
+                                                                                  "BrightnessOverLife":  [
+                                                                                                             {
+                                                                                                                 "T":  0,
+                                                                                                                 "V":  0.4,
+                                                                                                                 "Mode":  0,
+                                                                                                                 "Auto":  true,
+                                                                                                                 "Arrive":  0,
+                                                                                                                 "Leave":  0
+                                                                                                             },
+                                                                                                             {
+                                                                                                                 "T":  0.25,
+                                                                                                                 "V":  1.1,
+                                                                                                                 "Mode":  0,
+                                                                                                                 "Auto":  true,
+                                                                                                                 "Arrive":  0,
+                                                                                                                 "Leave":  0
+                                                                                                             },
+                                                                                                             {
+                                                                                                                 "T":  1,
+                                                                                                                 "V":  0,
+                                                                                                                 "Mode":  0,
+                                                                                                                 "Auto":  true,
+                                                                                                                 "Arrive":  0,
+                                                                                                                 "Leave":  0
+                                                                                                             }
+                                                                                                         ]
+                                                                              }
+                                                               }
+                                                           ]
+                                           }
+                                       ]
+                     },
+                     {
+                         "Properties":  {
+                                            "EmitterName":  "PaladinGoldSparks"
+                                        },
+                         "LODLevels":  [
+                                           {
+                                               "Properties":  {
+
+                                                              },
+                                               "Level":  0,
+                                               "Enabled":  true,
+                                               "Required":  {
+                                                                "Class":  "UParticleModuleRequired",
+                                                                "Object":  {
+                                                                               "Properties":  {
+                                                                                                  "bEnabled":  true,
+                                                                                                  "SubImagesVertical":  1,
+                                                                                                  "bAdditive":  true,
+                                                                                                  "bUseLocalSpace":  false,
+                                                                                                  "EmitterLoops":  1,
+                                                                                                  "EmitterDuration":  1.5,
+                                                                                                  "Texture":  "Evo/Effects/Evolution/T_EvoStar.png",
+                                                                                                  "SubImagesHorizontal":  1,
+                                                                                                  "SortMode":  0
+                                                                                              }
+                                                                           },
+                                                                "Curves":  {
+
+                                                                           }
+                                                            },
+                                               "TypeData":  {
+                                                                "Class":  ""
+                                                            },
+                                               "Modules":  [
+                                                               {
+                                                                   "Class":  "UParticleModuleSpawn",
+                                                                   "Object":  {
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "Burst0":  {
+                                                                                                                    "Count":  16,
+                                                                                                                    "CountLow":  -1,
+                                                                                                                    "Time":  0
+                                                                                                                },
+                                                                                                     "Rate":  28
+                                                                                                 }
+                                                                              },
+                                                                   "Curves":  {
+
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleLifetime",
+                                                                   "Object":  {
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "Lifetime":  {
+                                                                                                                      "Type":  "Uniform",
+                                                                                                                      "Min":  0.6,
+                                                                                                                      "Max":  1.1
+                                                                                                                  }
+                                                                                                 }
+                                                                              },
+                                                                   "Curves":  {
+
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleLocation",
+                                                                   "Object":  {
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "StartLocation":  {
+                                                                                                                           "Type":  "Uniform",
+                                                                                                                           "Min":  {
+                                                                                                                                       "X":  -0.9,
+                                                                                                                                       "Y":  -0.9,
+                                                                                                                                       "Z":  0.1
+                                                                                                                                   },
+                                                                                                                           "Max":  {
+                                                                                                                                       "X":  0.9,
+                                                                                                                                       "Y":  0.9,
+                                                                                                                                       "Z":  1.2
+                                                                                                                                   },
+                                                                                                                           "LockedAxes":  "EDVLF_None"
+                                                                                                                       }
+                                                                                                 }
+                                                                              },
+                                                                   "Curves":  {
+
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleVelocity",
+                                                                   "Object":  {
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "StartVelocity":  {
+                                                                                                                           "Type":  "Uniform",
+                                                                                                                           "Min":  {
+                                                                                                                                       "X":  -0.5,
+                                                                                                                                       "Y":  -0.5,
+                                                                                                                                       "Z":  1.5
+                                                                                                                                   },
+                                                                                                                           "Max":  {
+                                                                                                                                       "X":  0.5,
+                                                                                                                                       "Y":  0.5,
+                                                                                                                                       "Z":  3.2
+                                                                                                                                   },
+                                                                                                                           "LockedAxes":  "EDVLF_None"
+                                                                                                                       }
+                                                                                                 }
+                                                                              },
+                                                                   "Curves":  {
+
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleSize",
+                                                                   "Object":  {
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "StartSize":  {
+                                                                                                                       "Type":  "Uniform",
+                                                                                                                       "Min":  {
+                                                                                                                                   "X":  0.14,
+                                                                                                                                   "Y":  0.14,
+                                                                                                                                   "Z":  0.14
+                                                                                                                               },
+                                                                                                                       "Max":  {
+                                                                                                                                   "X":  0.32,
+                                                                                                                                   "Y":  0.32,
+                                                                                                                                   "Z":  0.32
+                                                                                                                               },
+                                                                                                                       "LockedAxes":  "EDVLF_XYZ"
+                                                                                                                   }
+                                                                                                 }
+                                                                              },
+                                                                   "Curves":  {
+
+                                                                              }
+                                                               },
+                                                               {
+                                                                   "Class":  "UParticleModuleColorOverLife",
+                                                                   "Object":  {
+                                                                                  "Properties":  {
+                                                                                                     "bEnabled":  true,
+                                                                                                     "ColorOverLife":  {
+                                                                                                                           "Type":  "Curve"
+                                                                                                                       },
+                                                                                                     "AlphaOverLife":  {
+                                                                                                                           "Type":  "Curve"
+                                                                                                                       }
+                                                                                                 }
+                                                                              },
+                                                                   "Curves":  {
+                                                                                  "ColorOverLife":  {
+                                                                                                        "X":  [
+                                                                                                                  {
+                                                                                                                      "T":  0,
+                                                                                                                      "V":  3,
+                                                                                                                      "Mode":  0,
+                                                                                                                      "Auto":  true,
+                                                                                                                      "Arrive":  0,
+                                                                                                                      "Leave":  0
+                                                                                                                  },
+                                                                                                                  {
+                                                                                                                      "T":  1,
+                                                                                                                      "V":  2.2,
+                                                                                                                      "Mode":  0,
+                                                                                                                      "Auto":  true,
+                                                                                                                      "Arrive":  0,
+                                                                                                                      "Leave":  0
+                                                                                                                  }
+                                                                                                              ],
+                                                                                                        "Y":  [
+                                                                                                                  {
+                                                                                                                      "T":  0,
+                                                                                                                      "V":  2.55,
+                                                                                                                      "Mode":  0,
+                                                                                                                      "Auto":  true,
+                                                                                                                      "Arrive":  0,
+                                                                                                                      "Leave":  0
+                                                                                                                  },
+                                                                                                                  {
+                                                                                                                      "T":  1,
+                                                                                                                      "V":  1.45,
+                                                                                                                      "Mode":  0,
+                                                                                                                      "Auto":  true,
+                                                                                                                      "Arrive":  0,
+                                                                                                                      "Leave":  0
+                                                                                                                  }
+                                                                                                              ],
+                                                                                                        "Z":  [
+                                                                                                                  {
+                                                                                                                      "T":  0,
+                                                                                                                      "V":  1.2,
+                                                                                                                      "Mode":  0,
+                                                                                                                      "Auto":  true,
+                                                                                                                      "Arrive":  0,
+                                                                                                                      "Leave":  0
+                                                                                                                  },
+                                                                                                                  {
+                                                                                                                      "T":  1,
+                                                                                                                      "V":  0.25,
+                                                                                                                      "Mode":  0,
+                                                                                                                      "Auto":  true,
+                                                                                                                      "Arrive":  0,
+                                                                                                                      "Leave":  0
+                                                                                                                  }
+                                                                                                              ]
+                                                                                                    },
+                                                                                  "AlphaOverLife":  [
+                                                                                                        {
+                                                                                                            "T":  0,
+                                                                                                            "V":  0,
+                                                                                                            "Mode":  0,
+                                                                                                            "Auto":  true,
+                                                                                                            "Arrive":  0,
+                                                                                                            "Leave":  0
+                                                                                                        },
+                                                                                                        {
+                                                                                                            "T":  0.15,
+                                                                                                            "V":  1,
+                                                                                                            "Mode":  0,
+                                                                                                            "Auto":  true,
+                                                                                                            "Arrive":  0,
+                                                                                                            "Leave":  0
+                                                                                                        },
+                                                                                                        {
+                                                                                                            "T":  1,
+                                                                                                            "V":  0,
+                                                                                                            "Mode":  0,
+                                                                                                            "Auto":  true,
+                                                                                                            "Arrive":  0,
+                                                                                                            "Leave":  0
+                                                                                                        }
+                                                                                                    ]
+                                                                              }
+                                                               }
+                                                           ]
+                                           }
+                                       ]
+                     }
+                 ]
+}

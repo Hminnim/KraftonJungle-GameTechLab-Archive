@@ -1,0 +1,5 @@
+newmtl M_all
+Kd 1 1 1
+d 1
+map_Kd Textures/T_Prop_AC_BC.jpg
+map_Bump Textures/T_Prop_AC_N.jpg

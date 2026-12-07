@@ -1,0 +1,38 @@
+newmtl M1
+Kd 1.0 1.0 1.0
+d 1
+map_Kd ../../Terrain/black-tarmac_1k_color.jpg
+map_bump ../../Terrain/black-tarmac_1k_normaldx.jpg
+newmtl M2
+Kd 0.7765 0.7725 0.7294
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M3
+Kd 0.892 0.9082 0.8701
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M4
+Kd 0.9111 0.923 0.8793
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M5
+Kd 0.8842 0.9019 0.868
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M6
+Kd 0.8708 0.8934 0.8652
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M7
+Kd 0.9033 0.9118 0.8729
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M8
+Kd 0.8039 0.8118 0.7765
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg

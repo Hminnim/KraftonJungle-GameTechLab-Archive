@@ -1,0 +1,553 @@
+{
+    "Version": 2,
+    "ParentClass": "UUserWidget",
+    "DesignSize": [
+        1920,
+        1080
+    ],
+    "Root": {
+        "Class": "UCanvasPanel",
+        "Children": [
+            {
+                "Class": "UImage",
+                "Properties": {
+                    "AlignmentX": 0.0,
+                    "AlignmentY": 0.0,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 1.0,
+                        "W": 1.0
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 0,
+                    "WidgetName": "HelpDim",
+                    "ZOrder": 0,
+                    "bAutoSize": false,
+                    "ColorAndOpacity": {
+                        "R": 0.04,
+                        "G": 0.055,
+                        "B": 0.08,
+                        "A": 0.78
+                    },
+                    "TexturePath": ""
+                }
+            },
+            {
+                "Class": "UBorder",
+                "Children": [
+                    {
+                        "Class": "UImage",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.0,
+                            "Anchors": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 1.0,
+                                "W": 0.0
+                            },
+                            "Offsets": {
+                                "X": 0,
+                                "Y": 0,
+                                "Z": 0,
+                                "W": 3
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "HelpGoldBar",
+                            "ZOrder": 1,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.85,
+                                "G": 0.73,
+                                "B": 0.47,
+                                "A": 1.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.08,
+                                "Z": 0.5,
+                                "W": 0.08
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 1100.0,
+                                "W": 62.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "HelpTitle",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.95,
+                                "G": 0.87,
+                                "B": 0.69,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/CookieRun.json",
+                            "FontSize": 42.0,
+                            "Justification": 1,
+                            "Text": "HOW TO PLAY  -  조작 안내 (키보드 / 게임패드)"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.05,
+                                "Y": 0.19,
+                                "Z": 0.95,
+                                "W": 0.19
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 38.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "HelpSec1",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.85,
+                                "G": 0.73,
+                                "B": 0.47,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/Pretendard.json",
+                            "FontSize": 27.0,
+                            "Justification": 0,
+                            "Text": "- 필드 탐험 & 파티 교체"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.05,
+                                "Y": 0.26,
+                                "Z": 0.95,
+                                "W": 0.26
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 36.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "HelpLine1",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.96,
+                                "G": 0.94,
+                                "B": 0.9,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/Pretendard.json",
+                            "FontSize": 20.0,
+                            "Justification": 0,
+                            "Text": "   이동: WASD / 좌스틱·십자키  |  카메라(3D): 마우스 / 우스틱  |  점프: Space / A  |  상호작용: E / X  |  선제공격: 클릭 / RT"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.05,
+                                "Y": 0.33,
+                                "Z": 0.95,
+                                "W": 0.33
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 36.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "HelpLine2",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.96,
+                                "G": 0.94,
+                                "B": 0.9,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/Pretendard.json",
+                            "FontSize": 21.0,
+                            "Justification": 0,
+                            "Text": "   파티 편성: [1 / 2 / 3] 또는 [LB / RB] 슬롯 선택 후 [Q] 또는 [Y]로 대기 멤버와 교체 (전투에 그대로 반영)"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.05,
+                                "Y": 0.44,
+                                "Z": 0.95,
+                                "W": 0.44
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 38.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "HelpSec2",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.85,
+                                "G": 0.73,
+                                "B": 0.47,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/Pretendard.json",
+                            "FontSize": 27.0,
+                            "Justification": 0,
+                            "Text": "- 턴제 전투 - 타이밍 공격 - 회피 격자 & 쳐내기"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.05,
+                                "Y": 0.51,
+                                "Z": 0.95,
+                                "W": 0.51
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 36.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "HelpLine3",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.96,
+                                "G": 0.94,
+                                "B": 0.9,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/Pretendard.json",
+                            "FontSize": 20.0,
+                            "Justification": 0,
+                            "Text": "   내 턴: [1/A] 공격  [2/X] 고유기술  [3/Y] 두번째기술  [4/RT] 아이템  [5·Q/LB] 교체  [B] 뒤로  |  타이밍: Space / A"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.05,
+                                "Y": 0.58,
+                                "Z": 0.95,
+                                "W": 0.58
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 36.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "HelpLine4",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.96,
+                                "G": 0.94,
+                                "B": 0.9,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/Pretendard.json",
+                            "FontSize": 20.0,
+                            "Justification": 0,
+                            "Text": "   적 턴: [A/D] 좌우 회피  [W/S] 점프-숙이기(3D 이후)  (패드: 좌스틱·십자키)  |  쳐내기: [E / RB] (반격 + AP +1)"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.05,
+                                "Y": 0.69,
+                                "Z": 0.95,
+                                "W": 0.69
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 38.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "HelpSec3",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.85,
+                                "G": 0.73,
+                                "B": 0.47,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/Pretendard.json",
+                            "FontSize": 27.0,
+                            "Justification": 0,
+                            "Text": "- 6인 로스터 & 시스템 단축키"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.05,
+                                "Y": 0.76,
+                                "Z": 0.95,
+                                "W": 0.76
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 34.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "HelpLine5",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.96,
+                                "G": 0.94,
+                                "B": 0.9,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/Pretendard.json",
+                            "FontSize": 22.0,
+                            "Justification": 0,
+                            "Text": "   고준원(바바리안) - 황성민(탱커) - 김종곤(활) - 박석원(마법사) - 백승현(사제) - 임정환(성기사)"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.05,
+                                "Y": 0.83,
+                                "Z": 0.95,
+                                "W": 0.83
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 34.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "HelpLine6",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.96,
+                                "G": 0.94,
+                                "B": 0.9,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/Pretendard.json",
+                            "FontSize": 21.0,
+                            "Justification": 0,
+                            "Text": "   단축키:  [ESC/Start] 일시정지   |   [Tab/Y] 대화-연출 넘기기   |   [F1·H/Back] 도움말   |   [F9] 디버그 워프"
+                        }
+                    },
+                    {
+                        "Class": "UButton",
+                        "Children": [
+                            {
+                                "Class": "UTextBlock",
+                                "Properties": {
+                                    "AlignmentX": 0.0,
+                                    "AlignmentY": 0.0,
+                                    "Anchors": {
+                                        "X": 0.0,
+                                        "Y": 0.0,
+                                        "Z": 1.0,
+                                        "W": 1.0
+                                    },
+                                    "Offsets": {
+                                        "X": 12.0,
+                                        "Y": 0.0,
+                                        "Z": 12.0,
+                                        "W": 0.0
+                                    },
+                                    "RenderOpacity": 1.0,
+                                    "Visibility": 3,
+                                    "WidgetName": "LblCloseHelp",
+                                    "ZOrder": 1,
+                                    "bAutoSize": false,
+                                    "ColorAndOpacity": {
+                                        "R": 0.98,
+                                        "G": 0.98,
+                                        "B": 1.0,
+                                        "A": 1.0
+                                    },
+                                    "FontPath": "Engine/Fonts/Pretendard.json",
+                                    "FontSize": 26.0,
+                                    "Justification": 1,
+                                    "Text": "닫기  [F1 / Enter / B / 클릭]"
+                                }
+                            }
+                        ],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.93,
+                                "Z": 0.5,
+                                "W": 0.93
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 380.0,
+                                "W": 62.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 0,
+                            "WidgetName": "BtnCloseHelp",
+                            "ZOrder": 6,
+                            "bAutoSize": false,
+                            "NormalColor": {
+                                "R": 0.11,
+                                "G": 0.14,
+                                "B": 0.2,
+                                "A": 0.92
+                            },
+                            "HoveredColor": {
+                                "R": 0.24,
+                                "G": 0.2,
+                                "B": 0.14,
+                                "A": 0.96
+                            },
+                            "PressedColor": {
+                                "R": 0.32,
+                                "G": 0.27,
+                                "B": 0.18,
+                                "A": 0.98
+                            }
+                        }
+                    }
+                ],
+                "Properties": {
+                    "AlignmentX": 0.5,
+                    "AlignmentY": 0.5,
+                    "Anchors": {
+                        "X": 0.5,
+                        "Y": 0.5,
+                        "Z": 0.5,
+                        "W": 0.5
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 1380.0,
+                        "W": 820.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 0,
+                    "WidgetName": "HelpCard",
+                    "ZOrder": 2,
+                    "bAutoSize": false,
+                    "BrushColor": {
+                        "R": 1.0,
+                        "G": 1.0,
+                        "B": 1.0,
+                        "A": 0.96
+                    },
+                    "Padding": {
+                        "X": 28.0,
+                        "Y": 22.0,
+                        "Z": 28.0,
+                        "W": 22.0
+                    },
+                    "TexturePath": "Content/UI/JRPG/Textures/T_UI_PartyCardBg.png"
+                }
+            }
+        ],
+        "Properties": {
+            "AlignmentX": 0.0,
+            "AlignmentY": 0.0,
+            "Anchors": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 1.0,
+                "W": 1.0
+            },
+            "Offsets": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 0.0
+            },
+            "RenderOpacity": 1.0,
+            "Visibility": 0,
+            "WidgetName": "Root",
+            "ZOrder": 0,
+            "bAutoSize": false
+        }
+    }
+}

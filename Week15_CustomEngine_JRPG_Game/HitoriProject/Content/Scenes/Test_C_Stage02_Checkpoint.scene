@@ -1,0 +1,1509 @@
+{
+  "Version": 4,
+  "World": {
+    "PersistentLevel": {
+      "Actors": [
+        {
+          "Class": "ADirectionalLightActor",
+          "Name": "SunLight",
+          "Components": [
+            {
+              "Class": "USceneComponent",
+              "Name": "DefaultSceneRoot",
+              "Parent": "",
+              "ParentActor": "",
+              "Properties": {
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": 40.0
+                  },
+                  "Rotation": {
+                    "Pitch": 0.0,
+                    "Yaw": 0.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 1.0,
+                    "Y": 1.0,
+                    "Z": 1.0
+                  }
+                },
+                "bAutoActivate": true,
+                "bHiddenInGame": false,
+                "bVisible": true
+              }
+            },
+            {
+              "Class": "UDirectionalLightComponent",
+              "Name": "UDirectionalLightComponent",
+              "Parent": "",
+              "ParentActor": "",
+              "Properties": {
+                "AngularRadiusDegrees": 3.0,
+                "CascadeDistributionExponent": 3.0,
+                "CascadeTransitionFraction": 0.1,
+                "DynamicShadowCascades": 4,
+                "DynamicShadowDistanceMovableLight": 120.0,
+                "Intensity": 0.85,
+                "LightColor": 4292342015,
+                "ShadowBias": 0.5,
+                "ShadowDistanceFadeoutFraction": 0.1,
+                "ShadowResolutionScale": 1.0,
+                "ShadowSharpen": 0.0,
+                "ShadowSlopeBias": 0.5,
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": 40.0
+                  },
+                  "Rotation": {
+                    "Pitch": -42.0,
+                    "Yaw": 35.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 1.0,
+                    "Y": 1.0,
+                    "Z": 1.0
+                  }
+                },
+                "bAutoActivate": true,
+                "bCastShadows": true,
+                "bHiddenInGame": false,
+                "bVisible": true
+              }
+            }
+          ],
+          "Properties": {
+            "FolderPath": "Lighting",
+            "ScriptPath": "",
+            "bActorEnableCollision": false
+          }
+        },
+        {
+          "Class": "ASkyLightActor",
+          "Name": "SkyLight",
+          "Components": [
+            {
+              "Class": "USceneComponent",
+              "Name": "DefaultSceneRoot",
+              "Parent": "",
+              "ParentActor": "",
+              "Properties": {
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": 35.0
+                  },
+                  "Rotation": {
+                    "Pitch": 0.0,
+                    "Yaw": 0.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 1.0,
+                    "Y": 1.0,
+                    "Z": 1.0
+                  }
+                },
+                "bAutoActivate": true,
+                "bHiddenInGame": false,
+                "bVisible": true
+              }
+            },
+            {
+              "Class": "USkyLightComponent",
+              "Name": "USkyLightComponent",
+              "Parent": "",
+              "ParentActor": "",
+              "Properties": {
+                "Intensity": 0.45,
+                "LightColor": 4294955710,
+                "ShadowBias": 0.5,
+                "ShadowResolutionScale": 1.0,
+                "ShadowSharpen": 0.0,
+                "ShadowSlopeBias": 0.5,
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": 35.0
+                  },
+                  "Rotation": {
+                    "Pitch": 0.0,
+                    "Yaw": 0.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 1.0,
+                    "Y": 1.0,
+                    "Z": 1.0
+                  }
+                },
+                "bAutoActivate": true,
+                "bCastShadows": false,
+                "bHiddenInGame": false,
+                "bVisible": true
+              }
+            }
+          ],
+          "Properties": {
+            "FolderPath": "Lighting",
+            "ScriptPath": "",
+            "bActorEnableCollision": false
+          }
+        },
+        {
+          "Class": "AMyCharacter",
+          "Name": "Player",
+          "Components": [
+            {
+              "Class": "USceneComponent",
+              "Name": "DefaultSceneRoot",
+              "Parent": "",
+              "ParentActor": "",
+              "Properties": {
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": 1.1
+                  },
+                  "Rotation": {
+                    "Pitch": 0.0,
+                    "Yaw": 0.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 1.0,
+                    "Y": 1.0,
+                    "Z": 1.0
+                  }
+                },
+                "bAutoActivate": true,
+                "bHiddenInGame": false,
+                "bVisible": true
+              }
+            },
+            {
+              "Class": "UCapsuleComponent",
+              "Name": "CapsuleComponent",
+              "Parent": "",
+              "ParentActor": "",
+              "Properties": {
+                "CapsuleHalfHeight": 0.96,
+                "CapsuleRadius": 0.42,
+                "ShapeColor": 4286105710,
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": 1.1
+                  },
+                  "Rotation": {
+                    "Pitch": 0.0,
+                    "Yaw": 0.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 1.0,
+                    "Y": 1.0,
+                    "Z": 1.0
+                  }
+                },
+                "TranslucencySortPriority": 0,
+                "bAutoActivate": true,
+                "bBlockComponent": true,
+                "bCastShadow": false,
+                "bDrawOnlyIfSelected": false,
+                "bGenerateOverlapEvents": true,
+                "bHiddenInGame": true,
+                "bReceiveShadow": false,
+                "bReceivesDecals": true,
+                "bSimulatePhysics": false,
+                "bUseCCD": false,
+                "bVisible": true
+              }
+            },
+            {
+              "Class": "USkeletalMeshComponent",
+              "Name": "SkeletalMeshComponent",
+              "BonePose": [],
+              "Parent": "CapsuleComponent",
+              "ParentActor": "",
+              "Properties": {
+                "AnimBlueprintPath": "",
+                "AnimInstance": null,
+                "BlendSpaceInput": 0.0,
+                "BlendSpaceInputY": 0.0,
+                "ClothCollisionBody": "",
+                "ClothCollisionThickness": 0.01,
+                "ClothDamping": 0.05,
+                "ClothFriction": 0.8,
+                "ClothSelfCollisionDistance": 0.0,
+                "ClothSelfCollisionStiffness": 1.0,
+                "ClothWindDragCoefficient": 0.0,
+                "ClothWindLiftCoefficient": 0.0,
+                "PhysicsAssetOverride": "",
+                "SkeletalMesh": "Models/UAL1_Standard/UAL1_Standard.fbx.bin",
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": -0.96
+                  },
+                  "Rotation": {
+                    "Pitch": 0.0,
+                    "Yaw": 180.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 0.01,
+                    "Y": 0.01,
+                    "Z": 0.01
+                  }
+                },
+                "TranslucencySortPriority": 0,
+                "bAutoActivate": true,
+                "bBlockComponent": false,
+                "bCastShadow": true,
+                "bGenerateOverlapEvents": true,
+                "bHiddenInGame": true,
+                "bReceiveShadow": true,
+                "bReceivesDecals": true,
+                "bSimulatePhysics": false,
+                "bUseCCD": false,
+                "bVisible": true
+              }
+            },
+            {
+              "Class": "UCharacterMovementComponent",
+              "Name": "CharacterMovementComponent",
+              "Parent": "",
+              "ParentActor": "",
+              "Properties": {
+                "AirControl": 0.35,
+                "BrakingDecelerationWalking": 2048.0,
+                "Gravity": 9.81,
+                "GravityScale": 1.0,
+                "GroundFriction": 8.0,
+                "InitialPushForceFactor": 500.0,
+                "JumpZVelocity": 420.0,
+                "MaxAcceleration": 2048.0,
+                "MaxStepHeight": 45.0,
+                "MaxWalkSpeed": 650.0,
+                "PushForceFactor": 750000.0,
+                "RotationRate": {
+                  "Pitch": 0.0,
+                  "Yaw": 540.0,
+                  "Roll": 0.0
+                },
+                "TerminalVelocity": 4000.0,
+                "Velocity": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0
+                },
+                "bAutoActivate": true,
+                "bConstrainToPlane": false,
+                "bEnablePhysicsInteraction": true,
+                "bHiddenInGame": false,
+                "bOrientRotationToMovement": true,
+                "bPushForceScaledToMass": false,
+                "bScalePushForceToVelocity": true,
+                "bVisible": true
+              }
+            },
+            {
+              "Class": "UPathFollowingComponent",
+              "Name": "PathFollowingComponent",
+              "Parent": "",
+              "ParentActor": "",
+              "Properties": {
+                "AcceptanceRadius": 50.0,
+                "BlockDetectionDistance": 10.0,
+                "BlockDetectionTime": 2.0,
+                "bAutoActivate": true,
+                "bHiddenInGame": false,
+                "bVisible": true
+              }
+            },
+            {
+              "Class": "USpringArmComponent",
+              "Name": "SpringArmComponent",
+              "Parent": "CapsuleComponent",
+              "ParentActor": "",
+              "Properties": {
+                "CameraCollisionRecoverySpeed": 0.0,
+                "CameraLagMaxDistance": 0.0,
+                "CameraLagSpeed": 8.0,
+                "CameraRotationLagSpeed": 10.0,
+                "ProbeSize": 0.12,
+                "SocketOffset": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0
+                },
+                "TargetArmLength": 13.5,
+                "TargetOffset": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.8
+                },
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": 0.0
+                  },
+                  "Rotation": {
+                    "Pitch": 46.0,
+                    "Yaw": 0.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 1.0,
+                    "Y": 1.0,
+                    "Z": 1.0
+                  }
+                },
+                "bAutoActivate": true,
+                "bDoCollisionTest": false,
+                "bDrawDebug": false,
+                "bDrawOnlyIfSelected": false,
+                "bEnableCameraLag": true,
+                "bEnableCameraRotationLag": false,
+                "bHiddenInGame": false,
+                "bInheritPitch": false,
+                "bInheritRoll": false,
+                "bInheritYaw": true,
+                "bUsePawnControlRotation": true,
+                "bVisible": true
+              }
+            },
+            {
+              "Class": "UCameraComponent",
+              "Name": "CameraComponent",
+              "Parent": "SpringArmComponent",
+              "ParentActor": "",
+              "Properties": {
+                "Transform": {
+                  "Location": {
+                    "X": -13.5,
+                    "Y": 0.0,
+                    "Z": 0.0
+                  },
+                  "Rotation": {
+                    "Pitch": 0.0,
+                    "Yaw": 0.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 1.0,
+                    "Y": 1.0,
+                    "Z": 1.0
+                  }
+                },
+                "bAutoActivate": true,
+                "bExternalInputManaged": true,
+                "bHiddenInGame": false,
+                "bUsePawnControlRotation": false,
+                "bVisible": true
+              }
+            },
+            {
+              "Class": "UStaticMeshComponent",
+              "Name": "PreviewBody_junwon",
+              "OverrideMaterials": [
+                {
+                  "Base": "DefaultMaterial",
+                  "Instance": {
+                    "BaseColor": {
+                      "X": 0.91,
+                      "Y": 0.4,
+                      "Z": 0.08,
+                      "W": 1
+                    },
+                    "BlendMode": "Opaque",
+                    "BlendState": "Opaque",
+                    "EmissiveIntensity": 0.0,
+                    "FlipNormalY": false,
+                    "MaterialDomain": "Surface",
+                    "Metallic": 0.0,
+                    "OpacityMaskClipValue": 0.333,
+                    "PSOType": 0,
+                    "Properties": {
+                      "EmissiveIntensity": 0.0,
+                      "Metallic": 0.0,
+                      "Roughness": 0.85,
+                      "bRenderBeforeDOF": false,
+                      "bTwoSided": false
+                    },
+                    "Roughness": 0.85,
+                    "SamplerState": "LinearClamp",
+                    "ShadingModel": "DefaultLit",
+                    "Shininess": 32.0,
+                    "SpecularColor": {
+                      "X": 1.0,
+                      "Y": 1.0,
+                      "Z": 1.0
+                    },
+                    "Textures": [],
+                    "UVScrollSpeed": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              ],
+              "Parent": "CapsuleComponent",
+              "ParentActor": "",
+              "Properties": {
+                "StaticMesh": "Cube",
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": -0.385
+                  },
+                  "Rotation": {
+                    "Pitch": 0,
+                    "Roll": 0,
+                    "Yaw": 0
+                  },
+                  "Scale": {
+                    "X": 1.15,
+                    "Y": 1.15,
+                    "Z": 1.15
+                  }
+                },
+                "TranslucencySortPriority": 0,
+                "bAutoActivate": true,
+                "bBlockComponent": false,
+                "bCastShadow": false,
+                "bGenerateOverlapEvents": false,
+                "bHiddenInGame": false,
+                "bReceiveShadow": true,
+                "bReceivesDecals": true,
+                "bSimulatePhysics": false,
+                "bUseCCD": false,
+                "bVisible": true
+              }
+            },
+            {
+              "Class": "UStaticMeshComponent",
+              "Name": "PreviewBody_seongmin",
+              "OverrideMaterials": [
+                {
+                  "Base": "DefaultMaterial",
+                  "Instance": {
+                    "BaseColor": {
+                      "X": 0.12,
+                      "Y": 0.36,
+                      "Z": 0.93,
+                      "W": 1
+                    },
+                    "BlendMode": "Opaque",
+                    "BlendState": "Opaque",
+                    "EmissiveIntensity": 0.0,
+                    "FlipNormalY": false,
+                    "MaterialDomain": "Surface",
+                    "Metallic": 0.0,
+                    "OpacityMaskClipValue": 0.333,
+                    "PSOType": 0,
+                    "Properties": {
+                      "EmissiveIntensity": 0.0,
+                      "Metallic": 0.0,
+                      "Roughness": 0.85,
+                      "bRenderBeforeDOF": false,
+                      "bTwoSided": false
+                    },
+                    "Roughness": 0.85,
+                    "SamplerState": "LinearClamp",
+                    "ShadingModel": "DefaultLit",
+                    "Shininess": 32.0,
+                    "SpecularColor": {
+                      "X": 1.0,
+                      "Y": 1.0,
+                      "Z": 1.0
+                    },
+                    "Textures": [],
+                    "UVScrollSpeed": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              ],
+              "Parent": "CapsuleComponent",
+              "ParentActor": "",
+              "Properties": {
+                "StaticMesh": "Cube",
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": -0.4099999999999999
+                  },
+                  "Rotation": {
+                    "Pitch": 0,
+                    "Roll": 0,
+                    "Yaw": 0
+                  },
+                  "Scale": {
+                    "X": 0.9,
+                    "Y": 1.45,
+                    "Z": 1.1
+                  }
+                },
+                "TranslucencySortPriority": 0,
+                "bAutoActivate": true,
+                "bBlockComponent": false,
+                "bCastShadow": false,
+                "bGenerateOverlapEvents": false,
+                "bHiddenInGame": false,
+                "bReceiveShadow": true,
+                "bReceivesDecals": true,
+                "bSimulatePhysics": false,
+                "bUseCCD": false,
+                "bVisible": false
+              }
+            },
+            {
+              "Class": "UStaticMeshComponent",
+              "Name": "PreviewBody_jonggon",
+              "OverrideMaterials": [
+                {
+                  "Base": "DefaultMaterial",
+                  "Instance": {
+                    "BaseColor": {
+                      "X": 0.1,
+                      "Y": 0.7,
+                      "Z": 0.25,
+                      "W": 1
+                    },
+                    "BlendMode": "Opaque",
+                    "BlendState": "Opaque",
+                    "EmissiveIntensity": 0.0,
+                    "FlipNormalY": false,
+                    "MaterialDomain": "Surface",
+                    "Metallic": 0.0,
+                    "OpacityMaskClipValue": 0.333,
+                    "PSOType": 0,
+                    "Properties": {
+                      "EmissiveIntensity": 0.0,
+                      "Metallic": 0.0,
+                      "Roughness": 0.85,
+                      "bRenderBeforeDOF": false,
+                      "bTwoSided": false
+                    },
+                    "Roughness": 0.85,
+                    "SamplerState": "LinearClamp",
+                    "ShadingModel": "DefaultLit",
+                    "Shininess": 32.0,
+                    "SpecularColor": {
+                      "X": 1.0,
+                      "Y": 1.0,
+                      "Z": 1.0
+                    },
+                    "Textures": [],
+                    "UVScrollSpeed": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              ],
+              "Parent": "CapsuleComponent",
+              "ParentActor": "",
+              "Properties": {
+                "StaticMesh": "Models/Shapes/Capsule.obj",
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": -0.10999999999999999
+                  },
+                  "Rotation": {
+                    "Pitch": 0,
+                    "Roll": 0,
+                    "Yaw": 0
+                  },
+                  "Scale": {
+                    "X": 0.65,
+                    "Y": 0.65,
+                    "Z": 0.85
+                  }
+                },
+                "TranslucencySortPriority": 0,
+                "bAutoActivate": true,
+                "bBlockComponent": false,
+                "bCastShadow": false,
+                "bGenerateOverlapEvents": false,
+                "bHiddenInGame": false,
+                "bReceiveShadow": true,
+                "bReceivesDecals": true,
+                "bSimulatePhysics": false,
+                "bUseCCD": false,
+                "bVisible": false
+              }
+            },
+            {
+              "Class": "UStaticMeshComponent",
+              "Name": "PreviewBody_seokwon",
+              "OverrideMaterials": [
+                {
+                  "Base": "DefaultMaterial",
+                  "Instance": {
+                    "BaseColor": {
+                      "X": 0.55,
+                      "Y": 0.24,
+                      "Z": 0.77,
+                      "W": 1
+                    },
+                    "BlendMode": "Opaque",
+                    "BlendState": "Opaque",
+                    "EmissiveIntensity": 0.0,
+                    "FlipNormalY": false,
+                    "MaterialDomain": "Surface",
+                    "Metallic": 0.0,
+                    "OpacityMaskClipValue": 0.333,
+                    "PSOType": 0,
+                    "Properties": {
+                      "EmissiveIntensity": 0.0,
+                      "Metallic": 0.0,
+                      "Roughness": 0.85,
+                      "bRenderBeforeDOF": false,
+                      "bTwoSided": false
+                    },
+                    "Roughness": 0.85,
+                    "SamplerState": "LinearClamp",
+                    "ShadingModel": "DefaultLit",
+                    "Shininess": 32.0,
+                    "SpecularColor": {
+                      "X": 1.0,
+                      "Y": 1.0,
+                      "Z": 1.0
+                    },
+                    "Textures": [],
+                    "UVScrollSpeed": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              ],
+              "Parent": "CapsuleComponent",
+              "ParentActor": "",
+              "Properties": {
+                "StaticMesh": "Sphere",
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": -0.43499999999999994
+                  },
+                  "Rotation": {
+                    "Pitch": 0,
+                    "Roll": 0,
+                    "Yaw": 0
+                  },
+                  "Scale": {
+                    "X": 0.525,
+                    "Y": 0.525,
+                    "Z": 0.525
+                  }
+                },
+                "TranslucencySortPriority": 0,
+                "bAutoActivate": true,
+                "bBlockComponent": false,
+                "bCastShadow": false,
+                "bGenerateOverlapEvents": false,
+                "bHiddenInGame": false,
+                "bReceiveShadow": true,
+                "bReceivesDecals": true,
+                "bSimulatePhysics": false,
+                "bUseCCD": false,
+                "bVisible": false
+              }
+            }
+          ],
+          "Properties": {
+            "AttackActionPath": "Content/Input/IA_Attack.inputaction",
+            "CharacterMappingContextPath": "Content/Input/IMC_Character.inputcontext",
+            "DefaultMappingContextPath": "Content/Input/IMC_Default.inputcontext",
+            "FolderPath": "Characters",
+            "JumpActionPath": "Content/Input/IA_Jump.inputaction",
+            "LookActionPath": "Content/Input/IA_Look.inputaction",
+            "MoveActionPath": "Content/Input/IA_Move.inputaction",
+            "NavMoveActionPath": "Content/Input/IA_NavMove.inputaction",
+            "ScriptPath": "Content/Scripts/jrpg_player_anim.lua",
+            "bActorEnableCollision": true
+          }
+        },
+        {
+          "Class": "AStaticMeshActor",
+          "Name": "Stage02_ArrivalFloor",
+          "Components": [
+            {
+              "Class": "USceneComponent",
+              "Name": "DefaultSceneRoot",
+              "Parent": "",
+              "ParentActor": "",
+              "Properties": {
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": -0.5
+                  },
+                  "Rotation": {
+                    "Pitch": 0.0,
+                    "Yaw": 0.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 1.0,
+                    "Y": 1.0,
+                    "Z": 1.0
+                  }
+                },
+                "bAutoActivate": true,
+                "bHiddenInGame": false,
+                "bVisible": true
+              }
+            },
+            {
+              "Class": "UStaticMeshComponent",
+              "Name": "UStaticMeshComponent",
+              "OverrideMaterials": [
+                {
+                  "Base": "DefaultMaterial",
+                  "Instance": {
+                    "BaseColor": {
+                      "X": 0.15,
+                      "Y": 0.11,
+                      "Z": 0.16,
+                      "W": 1.0
+                    },
+                    "BlendMode": "Opaque",
+                    "BlendState": "Opaque",
+                    "EmissiveIntensity": 0.0,
+                    "FlipNormalY": false,
+                    "MaterialDomain": "Surface",
+                    "Metallic": 0.0,
+                    "OpacityMaskClipValue": 0.333,
+                    "PSOType": 0,
+                    "Properties": {
+                      "EmissiveIntensity": 0.0,
+                      "Metallic": 0.0,
+                      "Roughness": 0.85,
+                      "bRenderBeforeDOF": false,
+                      "bTwoSided": false
+                    },
+                    "Roughness": 0.85,
+                    "SamplerState": "LinearClamp",
+                    "ShadingModel": "DefaultLit",
+                    "Shininess": 32.0,
+                    "SpecularColor": {
+                      "X": 1.0,
+                      "Y": 1.0,
+                      "Z": 1.0
+                    },
+                    "Textures": [
+                      "Content/Effects/Textures/T_Akina_StoneWall_BaseColor.png"
+                    ],
+                    "UVScrollSpeed": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              ],
+              "Parent": "DefaultSceneRoot",
+              "ParentActor": "",
+              "Properties": {
+                "StaticMesh": "Cube",
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": 0.0
+                  },
+                  "Rotation": {
+                    "Pitch": 0.0,
+                    "Yaw": 0.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 32.0,
+                    "Y": 24.0,
+                    "Z": 1.0
+                  }
+                },
+                "TranslucencySortPriority": 0,
+                "bAutoActivate": true,
+                "bBlockComponent": true,
+                "bCastShadow": true,
+                "bGenerateOverlapEvents": false,
+                "bHiddenInGame": false,
+                "bReceiveShadow": true,
+                "bReceivesDecals": true,
+                "bSimulatePhysics": false,
+                "bUseCCD": false,
+                "bVisible": true
+              }
+            }
+          ],
+          "Properties": {
+            "FolderPath": "World/Floors",
+            "ScriptPath": "",
+            "bActorEnableCollision": true
+          }
+        },
+        {
+          "Class": "AStaticMeshActor",
+          "Name": "Wall_North",
+          "Components": [
+            {
+              "Class": "USceneComponent",
+              "Name": "DefaultSceneRoot",
+              "Parent": "",
+              "ParentActor": "",
+              "Properties": {
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 12.4,
+                    "Z": 1.5
+                  },
+                  "Rotation": {
+                    "Pitch": 0.0,
+                    "Yaw": 0.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 32.8,
+                    "Y": 0.8,
+                    "Z": 3.0
+                  }
+                },
+                "bAutoActivate": true,
+                "bHiddenInGame": false,
+                "bVisible": true
+              }
+            },
+            {
+              "Class": "UStaticMeshComponent",
+              "Name": "UStaticMeshComponent",
+              "OverrideMaterials": [
+                {
+                  "Base": "DefaultMaterial",
+                  "Instance": {
+                    "BaseColor": {
+                      "X": 0.18,
+                      "Y": 0.2,
+                      "Z": 0.24,
+                      "W": 1.0
+                    },
+                    "BlendMode": "Opaque",
+                    "BlendState": "Opaque",
+                    "EmissiveIntensity": 0.0,
+                    "FlipNormalY": false,
+                    "MaterialDomain": "Surface",
+                    "Metallic": 0.0,
+                    "OpacityMaskClipValue": 0.333,
+                    "PSOType": 0,
+                    "Properties": {
+                      "EmissiveIntensity": 0.0,
+                      "Metallic": 0.0,
+                      "Roughness": 0.85,
+                      "bRenderBeforeDOF": false,
+                      "bTwoSided": false
+                    },
+                    "Roughness": 0.85,
+                    "SamplerState": "LinearClamp",
+                    "ShadingModel": "DefaultLit",
+                    "Shininess": 32.0,
+                    "SpecularColor": {
+                      "X": 1.0,
+                      "Y": 1.0,
+                      "Z": 1.0
+                    },
+                    "Textures": [],
+                    "UVScrollSpeed": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              ],
+              "Parent": "DefaultSceneRoot",
+              "ParentActor": "",
+              "Properties": {
+                "StaticMesh": "Cube",
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": 0.0
+                  },
+                  "Rotation": {
+                    "Pitch": 0.0,
+                    "Yaw": 0.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 1.0,
+                    "Y": 1.0,
+                    "Z": 1.0
+                  }
+                },
+                "TranslucencySortPriority": 0,
+                "bAutoActivate": true,
+                "bBlockComponent": true,
+                "bCastShadow": true,
+                "bGenerateOverlapEvents": true,
+                "bHiddenInGame": false,
+                "bReceiveShadow": true,
+                "bReceivesDecals": true,
+                "bSimulatePhysics": false,
+                "bUseCCD": false,
+                "bVisible": true
+              }
+            }
+          ],
+          "Properties": {
+            "FolderPath": "World/Walls",
+            "ScriptPath": "",
+            "bActorEnableCollision": true
+          }
+        },
+        {
+          "Class": "AStaticMeshActor",
+          "Name": "Wall_South",
+          "Components": [
+            {
+              "Class": "USceneComponent",
+              "Name": "DefaultSceneRoot",
+              "Parent": "",
+              "ParentActor": "",
+              "Properties": {
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": -12.4,
+                    "Z": 1.5
+                  },
+                  "Rotation": {
+                    "Pitch": 0.0,
+                    "Yaw": 0.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 32.8,
+                    "Y": 0.8,
+                    "Z": 3.0
+                  }
+                },
+                "bAutoActivate": true,
+                "bHiddenInGame": false,
+                "bVisible": true
+              }
+            },
+            {
+              "Class": "UStaticMeshComponent",
+              "Name": "UStaticMeshComponent",
+              "OverrideMaterials": [
+                {
+                  "Base": "DefaultMaterial",
+                  "Instance": {
+                    "BaseColor": {
+                      "X": 0.18,
+                      "Y": 0.2,
+                      "Z": 0.24,
+                      "W": 1.0
+                    },
+                    "BlendMode": "Opaque",
+                    "BlendState": "Opaque",
+                    "EmissiveIntensity": 0.0,
+                    "FlipNormalY": false,
+                    "MaterialDomain": "Surface",
+                    "Metallic": 0.0,
+                    "OpacityMaskClipValue": 0.333,
+                    "PSOType": 0,
+                    "Properties": {
+                      "EmissiveIntensity": 0.0,
+                      "Metallic": 0.0,
+                      "Roughness": 0.85,
+                      "bRenderBeforeDOF": false,
+                      "bTwoSided": false
+                    },
+                    "Roughness": 0.85,
+                    "SamplerState": "LinearClamp",
+                    "ShadingModel": "DefaultLit",
+                    "Shininess": 32.0,
+                    "SpecularColor": {
+                      "X": 1.0,
+                      "Y": 1.0,
+                      "Z": 1.0
+                    },
+                    "Textures": [],
+                    "UVScrollSpeed": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              ],
+              "Parent": "DefaultSceneRoot",
+              "ParentActor": "",
+              "Properties": {
+                "StaticMesh": "Cube",
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": 0.0
+                  },
+                  "Rotation": {
+                    "Pitch": 0.0,
+                    "Yaw": 0.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 1.0,
+                    "Y": 1.0,
+                    "Z": 1.0
+                  }
+                },
+                "TranslucencySortPriority": 0,
+                "bAutoActivate": true,
+                "bBlockComponent": true,
+                "bCastShadow": true,
+                "bGenerateOverlapEvents": true,
+                "bHiddenInGame": false,
+                "bReceiveShadow": true,
+                "bReceivesDecals": true,
+                "bSimulatePhysics": false,
+                "bUseCCD": false,
+                "bVisible": true
+              }
+            }
+          ],
+          "Properties": {
+            "FolderPath": "World/Walls",
+            "ScriptPath": "",
+            "bActorEnableCollision": true
+          }
+        },
+        {
+          "Class": "AStaticMeshActor",
+          "Name": "Wall_East",
+          "Components": [
+            {
+              "Class": "USceneComponent",
+              "Name": "DefaultSceneRoot",
+              "Parent": "",
+              "ParentActor": "",
+              "Properties": {
+                "Transform": {
+                  "Location": {
+                    "X": 16.4,
+                    "Y": 0.0,
+                    "Z": 1.5
+                  },
+                  "Rotation": {
+                    "Pitch": 0.0,
+                    "Yaw": 0.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 0.8,
+                    "Y": 24.8,
+                    "Z": 3.0
+                  }
+                },
+                "bAutoActivate": true,
+                "bHiddenInGame": false,
+                "bVisible": true
+              }
+            },
+            {
+              "Class": "UStaticMeshComponent",
+              "Name": "UStaticMeshComponent",
+              "OverrideMaterials": [
+                {
+                  "Base": "DefaultMaterial",
+                  "Instance": {
+                    "BaseColor": {
+                      "X": 0.16,
+                      "Y": 0.1,
+                      "Z": 0.14,
+                      "W": 1.0
+                    },
+                    "BlendMode": "Opaque",
+                    "BlendState": "Opaque",
+                    "EmissiveIntensity": 0.0,
+                    "FlipNormalY": false,
+                    "MaterialDomain": "Surface",
+                    "Metallic": 0.0,
+                    "OpacityMaskClipValue": 0.333,
+                    "PSOType": 0,
+                    "Properties": {
+                      "EmissiveIntensity": 0.0,
+                      "Metallic": 0.0,
+                      "Roughness": 0.85,
+                      "bRenderBeforeDOF": false,
+                      "bTwoSided": false
+                    },
+                    "Roughness": 0.85,
+                    "SamplerState": "LinearClamp",
+                    "ShadingModel": "DefaultLit",
+                    "Shininess": 32.0,
+                    "SpecularColor": {
+                      "X": 1.0,
+                      "Y": 1.0,
+                      "Z": 1.0
+                    },
+                    "Textures": [],
+                    "UVScrollSpeed": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              ],
+              "Parent": "DefaultSceneRoot",
+              "ParentActor": "",
+              "Properties": {
+                "StaticMesh": "Cube",
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": 0.0
+                  },
+                  "Rotation": {
+                    "Pitch": 0.0,
+                    "Yaw": 0.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 1.0,
+                    "Y": 1.0,
+                    "Z": 1.0
+                  }
+                },
+                "TranslucencySortPriority": 0,
+                "bAutoActivate": true,
+                "bBlockComponent": true,
+                "bCastShadow": true,
+                "bGenerateOverlapEvents": true,
+                "bHiddenInGame": false,
+                "bReceiveShadow": true,
+                "bReceivesDecals": true,
+                "bSimulatePhysics": false,
+                "bUseCCD": false,
+                "bVisible": true
+              }
+            }
+          ],
+          "Properties": {
+            "FolderPath": "World/Walls",
+            "ScriptPath": "",
+            "bActorEnableCollision": true
+          }
+        },
+        {
+          "Class": "AActor",
+          "Components": [
+            {
+              "Class": "USceneComponent",
+              "Name": "DefaultSceneRoot",
+              "Parent": "",
+              "ParentActor": "",
+              "Properties": {
+                "Transform": {
+                  "Location": {
+                    "X": 0,
+                    "Y": 0,
+                    "Z": 0
+                  },
+                  "Rotation": {
+                    "Pitch": 0,
+                    "Roll": 0,
+                    "Yaw": 0
+                  },
+                  "Scale": {
+                    "X": 1,
+                    "Y": 1,
+                    "Z": 1
+                  }
+                },
+                "bAutoActivate": true,
+                "bHiddenInGame": false,
+                "bVisible": true
+              }
+            }
+          ],
+          "Name": "Stage02CheckpointPreview",
+          "Properties": {
+            "FolderPath": "",
+            "ScriptPath": "Content/Scripts/Test/test_c_stage_02_checkpoint.lua",
+            "bActorEnableCollision": false
+          }
+        },
+        {
+          "Class": "APlayerStart",
+          "Name": "PlayerStart_Stage02",
+          "Components": [
+            {
+              "Class": "USceneComponent",
+              "Name": "DefaultSceneRoot",
+              "Parent": "",
+              "ParentActor": "",
+              "Properties": {
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": 1.1
+                  },
+                  "Rotation": {
+                    "Pitch": 0.0,
+                    "Yaw": 0.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 1.0,
+                    "Y": 1.0,
+                    "Z": 1.0
+                  }
+                },
+                "bAutoActivate": true,
+                "bHiddenInGame": false,
+                "bVisible": true
+              }
+            },
+            {
+              "Class": "UCapsuleComponent",
+              "Name": "CapsuleComponent",
+              "Parent": "",
+              "ParentActor": "",
+              "Properties": {
+                "CapsuleHalfHeight": 0.9599999785423279,
+                "CapsuleRadius": 0.41999998688697815,
+                "ShapeColor": 4280852735,
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": 1.1
+                  },
+                  "Rotation": {
+                    "Pitch": 0.0,
+                    "Yaw": 0.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 1.0,
+                    "Y": 1.0,
+                    "Z": 1.0
+                  }
+                },
+                "TranslucencySortPriority": 0,
+                "bAutoActivate": true,
+                "bBlockComponent": false,
+                "bCastShadow": false,
+                "bDrawOnlyIfSelected": false,
+                "bGenerateOverlapEvents": false,
+                "bHiddenInGame": false,
+                "bReceiveShadow": false,
+                "bReceivesDecals": true,
+                "bSimulatePhysics": false,
+                "bUseCCD": false,
+                "bVisible": true
+              }
+            }
+          ],
+          "Properties": {
+            "FolderPath": "System",
+            "ScriptPath": "",
+            "bActorEnableCollision": false
+          }
+        },
+        {
+          "Class": "AStaticMeshActor",
+          "Name": "Wall_West",
+          "Components": [
+            {
+              "Class": "USceneComponent",
+              "Name": "DefaultSceneRoot",
+              "Parent": "",
+              "ParentActor": "",
+              "Properties": {
+                "Transform": {
+                  "Location": {
+                    "X": -16.4,
+                    "Y": 0.0,
+                    "Z": 1.5
+                  },
+                  "Rotation": {
+                    "Pitch": 0.0,
+                    "Yaw": 0.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 0.8,
+                    "Y": 24.8,
+                    "Z": 3.0
+                  }
+                },
+                "bAutoActivate": true,
+                "bHiddenInGame": false,
+                "bVisible": true
+              }
+            },
+            {
+              "Class": "UStaticMeshComponent",
+              "Name": "UStaticMeshComponent",
+              "OverrideMaterials": [
+                {
+                  "Base": "DefaultMaterial",
+                  "Instance": {
+                    "BaseColor": {
+                      "X": 0.16,
+                      "Y": 0.1,
+                      "Z": 0.14,
+                      "W": 1.0
+                    },
+                    "BlendMode": "Opaque",
+                    "BlendState": "Opaque",
+                    "EmissiveIntensity": 0.0,
+                    "FlipNormalY": false,
+                    "MaterialDomain": "Surface",
+                    "Metallic": 0.0,
+                    "OpacityMaskClipValue": 0.333,
+                    "PSOType": 0,
+                    "Properties": {
+                      "EmissiveIntensity": 0.0,
+                      "Metallic": 0.0,
+                      "Roughness": 0.85,
+                      "bRenderBeforeDOF": false,
+                      "bTwoSided": false
+                    },
+                    "Roughness": 0.85,
+                    "SamplerState": "LinearClamp",
+                    "ShadingModel": "DefaultLit",
+                    "Shininess": 32.0,
+                    "SpecularColor": {
+                      "X": 1.0,
+                      "Y": 1.0,
+                      "Z": 1.0
+                    },
+                    "Textures": [],
+                    "UVScrollSpeed": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              ],
+              "Parent": "DefaultSceneRoot",
+              "ParentActor": "",
+              "Properties": {
+                "StaticMesh": "Cube",
+                "Transform": {
+                  "Location": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": 0.0
+                  },
+                  "Rotation": {
+                    "Pitch": 0.0,
+                    "Yaw": 0.0,
+                    "Roll": 0.0
+                  },
+                  "Scale": {
+                    "X": 1.0,
+                    "Y": 1.0,
+                    "Z": 1.0
+                  }
+                },
+                "TranslucencySortPriority": 0,
+                "bAutoActivate": true,
+                "bBlockComponent": true,
+                "bCastShadow": true,
+                "bGenerateOverlapEvents": true,
+                "bHiddenInGame": false,
+                "bReceiveShadow": true,
+                "bReceivesDecals": true,
+                "bSimulatePhysics": false,
+                "bUseCCD": false,
+                "bVisible": true
+              }
+            }
+          ],
+          "Properties": {
+            "FolderPath": "World/Walls",
+            "ScriptPath": "",
+            "bActorEnableCollision": true
+          }
+        },
+        {
+          "Class": "AActor",
+          "Components": [
+            {
+              "Class": "USceneComponent",
+              "Name": "DefaultSceneRoot",
+              "Parent": "",
+              "ParentActor": "",
+              "Properties": {
+                "Transform": {
+                  "Location": {
+                    "X": 0,
+                    "Y": 0,
+                    "Z": 0
+                  },
+                  "Rotation": {
+                    "Pitch": 0,
+                    "Roll": 0,
+                    "Yaw": 0
+                  },
+                  "Scale": {
+                    "X": 1,
+                    "Y": 1,
+                    "Z": 1
+                  }
+                },
+                "bAutoActivate": true,
+                "bHiddenInGame": false,
+                "bVisible": true
+              }
+            }
+          ],
+          "Name": "EvoDirector",
+          "Properties": {
+            "FolderPath": "",
+            "ScriptPath": "Content/Scripts/jrpg_evolution_director.lua",
+            "bActorEnableCollision": false
+          }
+        }
+      ],
+      "Properties": {
+        "EditorFolders": "System;Lighting;Cameras;VFX;Characters;Characters/NPCs;Characters/Enemies;World;World/Floors;World/Walls;World/Gates;World/Village;World/Foliage;World/Props;World/BossRoom;World/Interactive;BattleArena"
+      }
+    },
+    "Properties": {
+      "GameModeOverride": "ATopDownGameMode",
+      "GlobalTimeDilation": 1.0,
+      "WorldGravityZ": -9.81,
+      "bOverrideWorldGravity": false
+    }
+  }
+}

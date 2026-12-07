@@ -1,0 +1,32 @@
+newmtl M1
+Kd 1.0 1.0 1.0
+d 1.0
+map_Kd ../CampusSurvey/Green_Parking_Bay.png
+newmtl M2
+Kd 1.0 1.0 1.0
+d 1
+map_Kd ../../Terrain/wild-meadow-grass_1k_color.jpg
+map_bump ../../Terrain/wild-meadow-grass_1k_normaldx.jpg
+newmtl M3
+Kd 1.0 1.0 1.0
+d 1
+map_Kd ../../Terrain/wild-meadow-grass_1k_color.jpg
+map_bump ../../Terrain/wild-meadow-grass_1k_normaldx.jpg
+newmtl M4
+Kd 1.0 1.0 1.0
+d 1
+map_Kd ../../Terrain/black-tarmac_1k_color.jpg
+map_bump ../../Terrain/black-tarmac_1k_normaldx.jpg
+newmtl M5
+Kd 0.7765 0.7725 0.7294
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M6
+Kd 0.8039 0.8118 0.7765
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M7
+Kd 0.8708 0.8934 0.8652
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg

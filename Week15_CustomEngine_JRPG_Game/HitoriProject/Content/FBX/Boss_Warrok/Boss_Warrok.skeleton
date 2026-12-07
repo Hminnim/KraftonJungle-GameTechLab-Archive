@@ -1,0 +1,1706 @@
+{
+	"Bones": [
+		{
+			"Location": [
+				3.073962926864624,
+				-2.19050639316265e-06,
+				96.8527603149414
+			],
+			"Name": "mixamorig:Hips",
+			"Parent": -1,
+			"Rotation": [
+				-8.205172434827546e-07,
+				5.07090741196526e-14,
+				6.18013160647024e-08,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				0.0643608570098877,
+				-2.3213344320538454e-05,
+				13.784843444824219
+			],
+			"Name": "mixamorig:Spine",
+			"Parent": 0,
+			"Rotation": [
+				8.214435069930914e-07,
+				0.016878949478268623,
+				-4.794303976041192e-08,
+				0.9998575448989868
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				7.060133810909974e-08,
+				-1.0611552608841279e-10,
+				12.024336814880371
+			],
+			"Name": "mixamorig:Spine1",
+			"Parent": 1,
+			"Rotation": [
+				-3.002982609048083e-41,
+				-0.004808543715626001,
+				-6.245028137408444e-39,
+				0.9999884366989136
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				7.734787921265251e-09,
+				-7.714687916271501e-11,
+				17.815845489501953
+			],
+			"Name": "mixamorig:Spine2",
+			"Parent": 2,
+			"Rotation": [
+				-7.681357662042917e-41,
+				-0.012070893310010433,
+				-6.363128170683275e-39,
+				0.9999271631240845
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				11.976990699768066,
+				3.603760345693985e-10,
+				39.117618560791016
+			],
+			"Name": "mixamorig:Neck",
+			"Parent": 3,
+			"Rotation": [
+				0.0,
+				-0.0,
+				-4.842663284952276e-40,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				15.664094924926758,
+				4.0331446515828873e-10,
+				14.552522659301758
+			],
+			"Name": "mixamorig:Head",
+			"Parent": 4,
+			"Rotation": [
+				5.877470352812973e-39,
+				-0.0,
+				-4.842663284952276e-40,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				7.553737163543701,
+				6.727021717445325e-10,
+				15.601719856262207
+			],
+			"Name": "mixamorig:HeadTop_End",
+			"Parent": 5,
+			"Rotation": [
+				5.877470352812973e-39,
+				-0.0,
+				-4.842663284952276e-40,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				12.838177680969238,
+				-3.5287256240844727,
+				2.46213960647583
+			],
+			"Name": "mixamorig:LeftEye",
+			"Parent": 5,
+			"Rotation": [
+				5.877470352812973e-39,
+				-0.0,
+				-4.842663284952276e-40,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				12.838156700134277,
+				3.5287327766418457,
+				2.4621169567108154
+			],
+			"Name": "mixamorig:RightEye",
+			"Parent": 5,
+			"Rotation": [
+				5.877470352812973e-39,
+				-0.0,
+				-4.842663284952276e-40,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				3.620702028274536,
+				2.7766091079683974e-06,
+				-2.317805767059326
+			],
+			"Name": "mixamorig:Jaw",
+			"Parent": 5,
+			"Rotation": [
+				4.222468135139934e-07,
+				-0.8909068703651428,
+				-4.222468135139934e-07,
+				-0.4541860520839691
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				1.1578706502914429,
+				-17.39946746826172,
+				24.614198684692383
+			],
+			"Name": "mixamorig:LeftShoulder",
+			"Parent": 3,
+			"Rotation": [
+				0.39428141713142395,
+				0.4467047452926636,
+				-0.5481376647949219,
+				0.5869771838188171
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-1.4210854715202004e-13,
+				-9.325873406851315e-15,
+				19.91037940979004
+			],
+			"Name": "mixamorig:LeftArm",
+			"Parent": 10,
+			"Rotation": [
+				0.045631278306245804,
+				0.1470641940832138,
+				0.006791888736188412,
+				0.9880505800247192
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				1.4210854715202004e-13,
+				2.9521199707005508e-08,
+				49.3012809753418
+			],
+			"Name": "mixamorig:LeftForeArm",
+			"Parent": 11,
+			"Rotation": [
+				-0.008726327680051327,
+				4.142307261645328e-07,
+				3.614683441455213e-09,
+				0.9999619126319885
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				3.1519675758318044e-11,
+				-2.5780271244002506e-05,
+				31.60474395751953
+			],
+			"Name": "mixamorig:LeftHand",
+			"Parent": 12,
+			"Rotation": [
+				2.0387787458275852e-07,
+				-5.293954658161929e-23,
+				8.27191163567635e-25,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				4.3971638679504395,
+				7.059609413146973,
+				6.094474792480469
+			],
+			"Name": "mixamorig:LeftHandThumb1",
+			"Parent": 13,
+			"Rotation": [
+				-0.25476986169815063,
+				0.21824413537979126,
+				-0.0715930163860321,
+				0.9393275380134583
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				1.1368683772161603e-13,
+				1.4210854715202004e-14,
+				7.5364532470703125
+			],
+			"Name": "mixamorig:LeftHandThumb2",
+			"Parent": 14,
+			"Rotation": [
+				1.561250632070759e-17,
+				2.7755568998184013e-17,
+				1.3877784499092007e-17,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-5.684341886080802e-14,
+				-2.0605739337042905e-13,
+				7.5123291015625
+			],
+			"Name": "mixamorig:LeftHandThumb3",
+			"Parent": 15,
+			"Rotation": [
+				1.734723145104562e-17,
+				4.8148230242581665e-34,
+				2.7755568998184013e-17,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				1.7053025658242404e-13,
+				9.947598300641403e-14,
+				10.212387084960938
+			],
+			"Name": "mixamorig:LeftHandThumb4",
+			"Parent": 16,
+			"Rotation": [
+				-1.3010423588284216e-17,
+				2.7755568998184013e-17,
+				-1.7347230623865008e-18,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				0.4987443685531616,
+				6.192903995513916,
+				21.27107810974121
+			],
+			"Name": "mixamorig:LeftHandIndex1",
+			"Parent": 13,
+			"Rotation": [
+				-4.08251736416787e-07,
+				-5.293954658161929e-23,
+				-2.1612662456026498e-29,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				7.361222742474638e-12,
+				1.7053025658242404e-13,
+				7.5364532470703125
+			],
+			"Name": "mixamorig:LeftHandIndex2",
+			"Parent": 18,
+			"Rotation": [
+				3.1134638816795543e-19,
+				-5.293954658161929e-23,
+				1.6482072537388498e-41,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				7.958078640513122e-12,
+				3.552713678800501e-14,
+				7.5123291015625
+			],
+			"Name": "mixamorig:LeftHandIndex3",
+			"Parent": 19,
+			"Rotation": [
+				3.1134638816795543e-19,
+				-5.293954658161929e-23,
+				1.6482072537388498e-41,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				1.0402345651527867e-11,
+				5.861977570020827e-14,
+				10.212387084960938
+			],
+			"Name": "mixamorig:LeftHandIndex4",
+			"Parent": 20,
+			"Rotation": [
+				3.1134638816795543e-19,
+				-5.293954658161929e-23,
+				1.6482072537388498e-41,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				0.00859983079135418,
+				-0.01645323820412159,
+				23.334449768066406
+			],
+			"Name": "mixamorig:LeftHandMiddle1",
+			"Parent": 13,
+			"Rotation": [
+				-4.08251736416787e-07,
+				-5.293954658161929e-23,
+				-2.1612662456026498e-29,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				6.87805368215777e-12,
+				-2.3092638912203256e-14,
+				6.996612548828125
+			],
+			"Name": "mixamorig:LeftHandMiddle2",
+			"Parent": 22,
+			"Rotation": [
+				3.1134638816795543e-19,
+				-5.293954658161929e-23,
+				1.6482072537388498e-41,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				7.275957614183426e-12,
+				3.907985046680551e-14,
+				7.015960693359375
+			],
+			"Name": "mixamorig:LeftHandMiddle3",
+			"Parent": 23,
+			"Rotation": [
+				3.1134638816795543e-19,
+				-5.293954658161929e-23,
+				1.6482072537388498e-41,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				7.759126674500294e-12,
+				4.707345624410664e-14,
+				7.7215728759765625
+			],
+			"Name": "mixamorig:LeftHandMiddle4",
+			"Parent": 24,
+			"Rotation": [
+				3.1134638816795543e-19,
+				-5.293954658161929e-23,
+				1.6482072537388498e-41,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				0.10363210737705231,
+				-6.5168986320495605,
+				22.6866397857666
+			],
+			"Name": "mixamorig:LeftHandRing1",
+			"Parent": 13,
+			"Rotation": [
+				-4.08251736416787e-07,
+				-5.293954658161929e-23,
+				-2.1612662456026498e-29,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				5.8264504332328215e-12,
+				9.017231406005521e-13,
+				6.4086456298828125
+			],
+			"Name": "mixamorig:LeftHandRing2",
+			"Parent": 26,
+			"Rotation": [
+				3.1134638816795543e-19,
+				-5.293954658161929e-23,
+				1.6482072537388498e-41,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				6.423306331271306e-12,
+				3.4638958368304884e-14,
+				6.1502685546875
+			],
+			"Name": "mixamorig:LeftHandRing3",
+			"Parent": 27,
+			"Rotation": [
+				3.1134638816795543e-19,
+				-5.293954658161929e-23,
+				1.6482072537388498e-41,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				5.8832938520936295e-12,
+				3.241851231905457e-14,
+				6.1454010009765625
+			],
+			"Name": "mixamorig:LeftHandRing4",
+			"Parent": 28,
+			"Rotation": [
+				3.1134638816795543e-19,
+				-5.293954658161929e-23,
+				1.6482072537388498e-41,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				0.4618048071861267,
+				-11.443188667297363,
+				18.881221771240234
+			],
+			"Name": "mixamorig:LeftHandPinky1",
+			"Parent": 13,
+			"Rotation": [
+				-4.08251736416787e-07,
+				-5.293954658161929e-23,
+				-2.1612662456026498e-29,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				4.632738637155853e-12,
+				6.892264536872972e-13,
+				4.91961669921875
+			],
+			"Name": "mixamorig:LeftHandPinky2",
+			"Parent": 30,
+			"Rotation": [
+				3.1134638816795543e-19,
+				-5.293954658161929e-23,
+				1.6482072537388498e-41,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				5.3717030823463574e-12,
+				2.398081733190338e-14,
+				5.2330169677734375
+			],
+			"Name": "mixamorig:LeftHandPinky3",
+			"Parent": 31,
+			"Rotation": [
+				3.1134638816795543e-19,
+				-5.293954658161929e-23,
+				1.6482072537388498e-41,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				5.286437954055145e-12,
+				3.730349362740526e-14,
+				5.571746826171875
+			],
+			"Name": "mixamorig:LeftHandPinky4",
+			"Parent": 32,
+			"Rotation": [
+				3.1134638816795543e-19,
+				-5.293954658161929e-23,
+				1.6482072537388498e-41,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				1.1578724384307861,
+				17.399503707885742,
+				24.6142578125
+			],
+			"Name": "mixamorig:RightShoulder",
+			"Parent": 3,
+			"Rotation": [
+				-0.3942797780036926,
+				0.4467030465602875,
+				0.5481389760971069,
+				0.5869782567024231
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-1.7053025658242404e-13,
+				-1.3322676295501878e-14,
+				19.91038703918457
+			],
+			"Name": "mixamorig:RightArm",
+			"Parent": 34,
+			"Rotation": [
+				-0.04563113674521446,
+				0.14706705510616302,
+				-0.006792003288865089,
+				0.9880501627922058
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				2.842170943040401e-14,
+				-3.732019138169562e-10,
+				49.301300048828125
+			],
+			"Name": "mixamorig:RightForeArm",
+			"Parent": 35,
+			"Rotation": [
+				0.008726375177502632,
+				8.077626076224601e-28,
+				-7.049108226513874e-30,
+				0.9999619126319885
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				1.1084466677857563e-12,
+				1.9996154151158407e-05,
+				31.604999542236328
+			],
+			"Name": "mixamorig:RightHand",
+			"Parent": 36,
+			"Rotation": [
+				-1.5817172993592976e-07,
+				-2.555401429534061e-34,
+				1.6155867487066433e-27,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				4.396999835968018,
+				-7.059651851654053,
+				6.093997955322266
+			],
+			"Name": "mixamorig:RightHandThumb1",
+			"Parent": 37,
+			"Rotation": [
+				0.25411370396614075,
+				0.21902193129062653,
+				0.06875817477703094,
+				0.9395360350608826
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				1.9895196601282805e-13,
+				1.0658141036401503e-13,
+				7.536345958709717
+			],
+			"Name": "mixamorig:RightHandThumb2",
+			"Parent": 38,
+			"Rotation": [
+				-2.4143420887412503e-05,
+				-3.088396624661982e-05,
+				-1.708556141011286e-07,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-1.3642420526593924e-12,
+				9.023892744153272e-13,
+				7.5126543045043945
+			],
+			"Name": "mixamorig:RightHandThumb3",
+			"Parent": 39,
+			"Rotation": [
+				1.6526581021025777e-05,
+				3.1426952773472294e-05,
+				1.1696254631488046e-07,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				8.213874025386758e-12,
+				-4.199307568342192e-12,
+				10.212684631347656
+			],
+			"Name": "mixamorig:RightHandThumb4",
+			"Parent": 40,
+			"Rotation": [
+				1.474514623708041e-17,
+				-2.0462996475564765e-34,
+				-1.3877784499092007e-17,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				0.49900001287460327,
+				-6.192856788635254,
+				21.270998001098633
+			],
+			"Name": "mixamorig:RightHandIndex1",
+			"Parent": 37,
+			"Rotation": [
+				1.5819702525732282e-07,
+				0.0,
+				0.0,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				5.968558980384842e-13,
+				-1.3556977762618772e-10,
+				7.535999774932861
+			],
+			"Name": "mixamorig:RightHandIndex2",
+			"Parent": 42,
+			"Rotation": [
+				-7.614875580275875e-23,
+				1.6155867487066433e-27,
+				1.6155867487066433e-27,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				3.694822225952521e-13,
+				2.1264767724460398e-11,
+				7.513000011444092
+			],
+			"Name": "mixamorig:RightHandIndex3",
+			"Parent": 43,
+			"Rotation": [
+				-7.614875580275875e-23,
+				1.6155867487066433e-27,
+				1.6155867487066433e-27,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				7.44648787076585e-12,
+				2.8906654847560276e-11,
+				10.211999893188477
+			],
+			"Name": "mixamorig:RightHandIndex4",
+			"Parent": 44,
+			"Rotation": [
+				-7.614875580275875e-23,
+				1.6155867487066433e-27,
+				1.6155867487066433e-27,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				0.008999999612569809,
+				0.016452616080641747,
+				23.333999633789063
+			],
+			"Name": "mixamorig:RightHandMiddle1",
+			"Parent": 37,
+			"Rotation": [
+				8.727336648917117e-07,
+				0.0,
+				0.0,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				3.126388037344441e-13,
+				9.769962616701378e-15,
+				6.997000217437744
+			],
+			"Name": "mixamorig:RightHandMiddle2",
+			"Parent": 46,
+			"Rotation": [
+				7.145916924855555e-07,
+				0.0,
+				0.0,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				2.3703705664956942e-11,
+				-1.7763568394002505e-15,
+				7.015999794006348
+			],
+			"Name": "mixamorig:RightHandMiddle3",
+			"Parent": 47,
+			"Rotation": [
+				-7.614899561647394e-23,
+				-0.0,
+				0.0,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-1.5973000699887052e-11,
+				-2.1112001036271977e-12,
+				7.7210001945495605
+			],
+			"Name": "mixamorig:RightHandMiddle4",
+			"Parent": 48,
+			"Rotation": [
+				-7.614899561647394e-23,
+				-0.0,
+				0.0,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				0.10400000214576721,
+				6.516901969909668,
+				22.686002731323242
+			],
+			"Name": "mixamorig:RightHandRing1",
+			"Parent": 37,
+			"Rotation": [
+				3.1417249601872754e-07,
+				0.0,
+				0.0,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				4.831690603168681e-13,
+				1.7985612998927536e-14,
+				6.408999919891357
+			],
+			"Name": "mixamorig:RightHandRing2",
+			"Parent": 50,
+			"Rotation": [
+				-8.569961096327461e-08,
+				8.0779337435332165e-28,
+				6.922757720677968e-35,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				5.9401372709544376e-12,
+				1.7763568394002505e-15,
+				6.150000095367432
+			],
+			"Name": "mixamorig:RightHandRing3",
+			"Parent": 51,
+			"Rotation": [
+				8.569961096327461e-08,
+				0.0,
+				0.0,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				8.213874025386758e-12,
+				-8.881784197001252e-16,
+				6.145999908447266
+			],
+			"Name": "mixamorig:RightHandRing4",
+			"Parent": 52,
+			"Rotation": [
+				-7.614878735719496e-23,
+				8.0779337435332165e-28,
+				0.0,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				0.4620000123977661,
+				11.443194389343262,
+				18.881004333496094
+			],
+			"Name": "mixamorig:RightHandPinky1",
+			"Parent": 37,
+			"Rotation": [
+				1.5818976351056335e-07,
+				0.0,
+				0.0,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				8.526512829121202e-14,
+				-5.300115901718527e-11,
+				4.920000076293945
+			],
+			"Name": "mixamorig:RightHandPinky2",
+			"Parent": 54,
+			"Rotation": [
+				-7.614875580275875e-23,
+				8.0779337435332165e-28,
+				0.0,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				5.8264504332328215e-12,
+				2.0448531756755983e-11,
+				5.232999801635742
+			],
+			"Name": "mixamorig:RightHandPinky3",
+			"Parent": 55,
+			"Rotation": [
+				-7.614875580275875e-23,
+				8.0779337435332165e-28,
+				0.0,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				7.077005648170598e-12,
+				2.178257574314557e-11,
+				5.571000099182129
+			],
+			"Name": "mixamorig:RightHandPinky4",
+			"Parent": 56,
+			"Rotation": [
+				-7.614875580275875e-23,
+				8.0779337435332165e-28,
+				0.0,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-18.471099853515625,
+				1.4672600030899048,
+				5.012876510620117
+			],
+			"Name": "mixamorig:RightArmour1",
+			"Parent": 35,
+			"Rotation": [
+				0.4999999701976776,
+				-0.4999998211860657,
+				-0.4999999701976776,
+				0.5000001788139343
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-18.584884643554688,
+				-3.884923219680786,
+				-9.462689399719238
+			],
+			"Name": "mixamorig:RightArmour2",
+			"Parent": 58,
+			"Rotation": [
+				-0.9762951135635376,
+				-0.17529256641864777,
+				0.06926614046096802,
+				0.10640799254179001
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				2.1316282072803006e-14,
+				-1.5631940186722204e-13,
+				11.03945255279541
+			],
+			"Name": "mixamorig:RightArmour3",
+			"Parent": 59,
+			"Rotation": [
+				1.3877784499092007e-17,
+				-2.6481525255887473e-34,
+				-1.9081954927022428e-17,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				22.1953067779541,
+				2.6489429473876953,
+				-11.494640350341797
+			],
+			"Name": "mixamorig:RightArmour4",
+			"Parent": 58,
+			"Rotation": [
+				0.33319586515426636,
+				-0.9142041802406311,
+				-0.18698851764202118,
+				-0.13507972657680511
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-2.842170943040401e-14,
+				-1.4210854715202004e-14,
+				11.03945255279541
+			],
+			"Name": "mixamorig:RightArmour5",
+			"Parent": 61,
+			"Rotation": [
+				-1.3877784499092007e-17,
+				-2.7755568998184013e-17,
+				-2.0816678402999235e-17,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-3.4295434951782227,
+				-19.899133682250977,
+				-7.885087966918945
+			],
+			"Name": "mixamorig:LeftUpLeg",
+			"Parent": 0,
+			"Rotation": [
+				0.989001989364624,
+				1.7770795466276468e-06,
+				0.14790219068527222,
+				9.598561518942006e-07
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-1.7763568394002505e-14,
+				-4.948356036038604e-06,
+				38.28287124633789
+			],
+			"Name": "mixamorig:LeftLeg",
+			"Parent": 63,
+			"Rotation": [
+				4.268244992999826e-06,
+				-0.3529106378555298,
+				-1.347567149423412e-06,
+				0.9356570243835449
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				3.197442310920451e-13,
+				-7.299488061107695e-06,
+				32.683998107910156
+			],
+			"Name": "mixamorig:LeftFoot",
+			"Parent": 64,
+			"Rotation": [
+				-3.377156645001378e-06,
+				0.4844316244125366,
+				3.009842430401477e-06,
+				0.874829113483429
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-5.240252676230739e-13,
+				-3.3470972994109616e-05,
+				27.100000381469727
+			],
+			"Name": "mixamorig:LeftToeBase",
+			"Parent": 65,
+			"Rotation": [
+				2.1882256362459884e-07,
+				0.47258394956588745,
+				-4.0806546053318016e-07,
+				0.8812856674194336
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-1.5136662756543018e-11,
+				-1.3010111615585629e-05,
+				16.631999969482422
+			],
+			"Name": "mixamorig:LeftToe_End",
+			"Parent": 66,
+			"Rotation": [
+				1.6674406954246233e-20,
+				6.437382636496902e-13,
+				-2.4187656120473312e-17,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-3.4295384883880615,
+				19.89911460876465,
+				-7.885027885437012
+			],
+			"Name": "mixamorig:RightUpLeg",
+			"Parent": 0,
+			"Rotation": [
+				-0.9890020489692688,
+				1.393677564465179e-07,
+				-0.14790189266204834,
+				1.2047711379636894e-06
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-2.1316282072803006e-14,
+				-6.039613253960852e-14,
+				38.282875061035156
+			],
+			"Name": "mixamorig:RightLeg",
+			"Parent": 68,
+			"Rotation": [
+				-9.256026345383361e-08,
+				-0.35290995240211487,
+				-5.7130037589558924e-08,
+				0.935657262802124
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-9.769962616701378e-14,
+				-4.4294374390574376e-08,
+				32.684017181396484
+			],
+			"Name": "mixamorig:RightFoot",
+			"Parent": 69,
+			"Rotation": [
+				-4.178974677415681e-07,
+				0.48443177342414856,
+				-5.999770564812934e-07,
+				0.8748290538787842
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-4.440892098500626e-14,
+				-1.0658141036401503e-14,
+				27.100000381469727
+			],
+			"Name": "mixamorig:RightToeBase",
+			"Parent": 70,
+			"Rotation": [
+				-7.528353762609186e-07,
+				0.4725821018218994,
+				-3.102360324191977e-08,
+				0.88128662109375
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-2.885018612897028e-14,
+				2.1316282072803006e-14,
+				16.631940841674805
+			],
+			"Name": "mixamorig:RightToe_End",
+			"Parent": 71,
+			"Rotation": [
+				-8.271804153378014e-25,
+				5.421009569957815e-20,
+				4.484155085839415e-44,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				22.170228958129883,
+				3.2173578802030534e-05,
+				-19.940692901611328
+			],
+			"Name": "mixamorig:FrontCloth1",
+			"Parent": 0,
+			"Rotation": [
+				3.1391647326017846e-07,
+				1.0,
+				1.148381556959066e-06,
+				3.597251890894576e-13
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				1.4210854715202004e-14,
+				1.3174099305015186e-15,
+				10.763323783874512
+			],
+			"Name": "mixamorig:FrontCloth2",
+			"Parent": 73,
+			"Rotation": [
+				0.0,
+				-0.0,
+				-1.970001433086401e-40,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-7.105427357601002e-15,
+				3.055054081959577e-15,
+				13.749532699584961
+			],
+			"Name": "mixamorig:FrontCloth3",
+			"Parent": 74,
+			"Rotation": [
+				0.0,
+				-0.0,
+				-1.970001433086401e-40,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-1.7763568394002505e-14,
+				3.1512829539982962e-15,
+				14.18262004852295
+			],
+			"Name": "mixamorig:FrontCloth4",
+			"Parent": 75,
+			"Rotation": [
+				0.0,
+				-0.0,
+				-1.970001433086401e-40,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-29.327024459838867,
+				1.470852475904394e-05,
+				-5.419214248657227
+			],
+			"Name": "mixamorig:BackCloth1",
+			"Parent": 0,
+			"Rotation": [
+				0.7071072459220886,
+				-4.3700087104525664e-08,
+				-4.3700175922367634e-08,
+				0.707106351852417
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				2.1316282072803006e-14,
+				-15.308618545532227,
+				-2.544734920940531e-18
+			],
+			"Name": "mixamorig:BackCloth2",
+			"Parent": 77,
+			"Rotation": [
+				4.930379482136973e-32,
+				3.9526593939025834e-39,
+				0.0,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-7.105427357601002e-15,
+				-17.77711296081543,
+				-2.8685120242575685e-18
+			],
+			"Name": "mixamorig:BackCloth3",
+			"Parent": 78,
+			"Rotation": [
+				4.930379482136973e-32,
+				3.9526593939025834e-39,
+				0.0,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		},
+		{
+			"Location": [
+				-4.263256414560601e-14,
+				-15.545360565185547,
+				-2.5083966698359233e-18
+			],
+			"Name": "mixamorig:BackCloth4",
+			"Parent": 79,
+			"Rotation": [
+				4.930379482136973e-32,
+				3.9526593939025834e-39,
+				0.0,
+				1.0
+			],
+			"Scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"TranslationRetargeting": "Animation"
+		}
+	],
+	"Version": 1
+}

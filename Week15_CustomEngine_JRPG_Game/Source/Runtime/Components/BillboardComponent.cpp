@@ -1,0 +1,188 @@
+#include "EnginePCH.h"
+#include "BillboardComponent.h"
+
+#include "Asset/AssetManager.h"
+#include "Serialization/TypeSerializer.h"
+
+#include "GameFramework/Actor.h"
+#include "Engine/World.h"
+#include "Engine/Engine.h"
+#include "Engine/GameViewportClient.h"
+#include "Camera/CameraActor.h"
+#include "Camera/CameraComponent.h"
+#include "Render/RenderPacket.h"
+
+namespace
+{
+	// 판정 면은 그려지는 면과 같은 시점을 봐야 한다. 게임 월드는 게임 뷰포트가 마지막으로 그린 시점
+	// (마우스 Ray(ScreenToWorldRay)도 이 시점으로 만든다)을 쓴다.
+	const FViewContext* FindTraceView(const UWorld* World)
+	{
+		if (!World || !GEngine) return nullptr;
+		FWorldContext* Context = GEngine->GetWorldContextFromWorld(World);
+		return Context && Context->GameViewport ? Context->GameViewport->GetLastViewContext() : nullptr;
+	}
+
+	// 아직 그린 시점이 없으면 플레이어 카메라를, 게임 뷰포트가 없는 월드는 MainCamera를 쓴다.
+	UCameraComponent* FindTraceCamera(const UWorld* World)
+	{
+		if (!World) return nullptr;
+		if (GEngine)
+		{
+			FWorldContext* Context = GEngine->GetWorldContextFromWorld(World);
+			if (Context && Context->GameViewport && Context->GameViewport->GetCameraComponent())
+				return Context->GameViewport->GetCameraComponent();
+		}
+		ACameraActor* MainCamera = World->GetMainCamera();
+		return MainCamera ? MainCamera->GetCameraComponent() : nullptr;
+	}
+}
+
+// Billboard 컴포넌트의 초기 상태를 구성한다.
+UBillboardComponent::UBillboardComponent()
+{
+	QuadMesh = UAssetManager::GetAssetByPath<UStaticMesh>("ParticleQuad");
+	Material = UAssetManager::GetAssetByPath<UMaterialInterface>("BillboardMaterial");
+}
+
+// Billboard 컴포넌트의 소멸을 처리한다.
+UBillboardComponent::~UBillboardComponent()
+{
+}
+
+// 기본 Mesh와 Material을 에셋 관리자에서 가져온다.
+void UBillboardComponent::BeginPlay()
+{
+	Super::BeginPlay();
+
+}
+
+// 부모 컴포넌트의 프레임 갱신을 호출한다.
+void UBillboardComponent::TickComponent(float DeltaTime)
+{
+	Super::TickComponent(DeltaTime);
+}
+
+bool UBillboardComponent::LineTraceComponent(const FRay& WorldRay, FHitResult& OutHit)
+{
+	if (!QuadMesh) return false;
+
+	FMatrix BillboardMatrix;
+	GetWorldTransformedMatrix(&BillboardMatrix);   // 카메라를 향하는, 실제로 그려지는 행 렬
+	return TraceMesh(WorldRay, QuadMesh->GetMeshData(), BillboardMatrix, OutHit);
+}
+
+// View별 렌더 행렬을 그대로 사용해 메인 카메라와 다른 방향에서도 같은 면을 선택한다.
+bool UBillboardComponent::LineTraceComponentForView(
+	const FRay& WorldRay, FHitResult& OutHit, const FMatrix& BillboardWorldMatrix)
+{
+	return QuadMesh && TraceMesh(WorldRay, QuadMesh->GetMeshData(), BillboardWorldMatrix, OutHit);
+}
+
+FBox UBillboardComponent::CalcLocalBounds() const
+{
+	// 카메라 방향에 따라 회전하므로 얇은 쿼드 AABB로는 컬링할 수 없다.
+	const float Extent = bEditorIcon ? std::max(0.5f, IconSize) : 0.5f;
+	return FBox{ FVector(-Extent, -Extent, -Extent), FVector(Extent, Extent, Extent) };
+}
+
+void UBillboardComponent::SubmitToRenderQueue(FRenderQueue& RenderQueue, const FViewContext& ViewContext)
+{
+	if (QuadMesh == nullptr || Material == nullptr)
+	{
+		return;
+	}
+
+	const FVector WorldPos = GetWorldLocation();
+	float Width = 0.0f, Height = 0.0f;
+	GetIconExtent(WorldPos, ViewContext.CameraPosition, ViewContext.CameraForward,
+		ViewContext.bOrthographic, ViewContext.ProjectionScaleY, Width, Height);
+	const FMatrix BillboardWorldMatrix = ViewContext.BuildBillboardMatrix(WorldPos, Width, Height);
+	const uint32 PacketIndex = RenderQueue.Num();
+	SubmitToRenderQueue(RenderQueue, BillboardWorldMatrix);
+	if (static_cast<uint32>(RenderQueue.Num()) > PacketIndex)
+	{
+		const FVector Delta = WorldPos - ViewContext.CameraPosition;
+		RenderQueue[PacketIndex].CameraToParticleDistance = Delta.Dot(Delta);
+	}
+}
+
+// View별 Billboard 행렬과 Material을 렌더 패킷에 담는다.
+void UBillboardComponent::SubmitToRenderQueue(FRenderQueue& RenderQueue, const FMatrix& BillboardWorldMatrix)
+{
+	if (QuadMesh == nullptr || Material == nullptr)
+		return;
+
+	// Light Component light 가져와서 IconParams로 전달
+	IconParams.Tint = TintSource ? TintSource->GetLightColor().ToVector4() : FVector4(1, 1, 1, 1);
+	// 현재 반투명 패스는 톤 매핑 이후 SceneColor(LDR)에 그려진다.
+	IconParams.DecodeSRGB = 0.0f;
+	FRenderPacket Packet;
+	Packet.Mesh = QuadMesh;
+	Packet.Material = Material;
+	Packet.Model = RenderQueue.StoreWorldMatrix(BillboardWorldMatrix);
+	Packet.MaterialParamData = &IconParams;
+	Packet.MaterialParamDataSize = sizeof(FSubUVConstants);
+	RenderQueue.Add(Packet);
+}
+
+// 판정용 Billboard 행렬. 렌더(SubmitToRenderQueue)와 같은 FViewContext::BuildBillboardMatrix로 만들어
+// 화면에 보이는 면과 Raycast에 맞는 면이 같도록 한다.
+void UBillboardComponent::GetWorldTransformedMatrix(FMatrix* OutWorldMatrix) const
+{
+	const FVector WorldPos = GetWorldLocation();
+
+	const UWorld* World = GetOwner() ? GetOwner()->GetWorld() : nullptr;
+	FViewContext View;
+	if (const FViewContext* RenderedView = FindTraceView(World))
+	{
+		View.CameraPosition = RenderedView->CameraPosition;
+		View.CameraForward = RenderedView->CameraForward;
+		View.bOrthographic = RenderedView->bOrthographic;
+		View.ProjectionScaleY = RenderedView->ProjectionScaleY;
+	}
+	else if (UCameraComponent* Camera = FindTraceCamera(World))
+	{
+		View.CameraPosition = Camera->GetWorldLocation();
+		View.CameraForward = Camera->GetWorldRotation().Quaternion().GetForwardVector();
+		View.bOrthographic = Camera->GetIsOrthogonal();
+		// 렌더(FSceneView::ToViewContext)와 같은 성분을 써서 클릭 면이 그려진 크기와 같게 한다
+		View.ProjectionScaleY = std::abs(Camera->GetProjectionMatrix().M[2][1]);
+	}
+	else
+	{
+		View.CameraPosition = WorldPos - FVector(1.0f, 0.0f, 0.0f); // 카메라가 없으면 -X 쪽에서 보는 것으로 둔다
+	}
+	float Width = 0.0f, Height = 0.0f;
+	GetIconExtent(WorldPos, View.CameraPosition, View.CameraForward, View.bOrthographic, View.ProjectionScaleY, Width, Height);
+	*OutWorldMatrix = View.BuildBillboardMatrix(WorldPos, Width, Height);
+}
+
+// UE FSpriteSceneProxy와 같은 방식: 아이콘이 화면 세로의 ScreenSize 비율보다 크게 보일 거리부터는
+// 그 비율에 맞게 줄인다. 그래서 멀리서는 월드 크기로 작아지고, 가까이 가도 화면을 덮지 않는다.
+void UBillboardComponent::GetIconExtent(const FVector& WorldPos, const FVector& CameraPos, const FVector& CameraForward,
+	bool bOrthographic, float ProjectionScaleY, float& OutWidth, float& OutHeight) const
+{
+	const FVector WorldScale = GetWorldScale3D();
+	OutWidth = bEditorIcon ? IconSize : WorldScale.Y;
+	OutHeight = bEditorIcon ? IconSize : WorldScale.Z;
+	if (!bEditorIcon || !bIsScreenSizeScaled)
+		return;
+
+	const float Scale = ComputeScreenSizeClampScale(WorldPos, CameraPos, CameraForward, bOrthographic, ProjectionScaleY,
+		std::max(OutWidth, OutHeight), ScreenSize);
+	OutWidth *= Scale;
+	OutHeight *= Scale;
+}
+
+void UBillboardComponent::Serialize(FStructuredArchive::FRecord Record)
+{
+	Super::Serialize(Record);
+
+	UMaterialInterface* Loaded = Material;
+	UMaterialInterface::SerializeMaterialReference(Record.EnterField("Material"), Loaded);
+
+	// 불러오기에 실패하면(null) 생성자가 넣어 둔 기본 머티리얼을 유지한다
+	if (Record.GetUnderlyingArchive().IsLoading() && Loaded)
+		Material = Loaded;
+}

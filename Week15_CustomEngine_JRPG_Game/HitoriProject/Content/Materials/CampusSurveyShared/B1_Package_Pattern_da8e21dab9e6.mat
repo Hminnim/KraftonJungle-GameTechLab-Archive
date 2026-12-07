@@ -1,0 +1,17 @@
+{
+  "MaterialClass": "MaterialInstanceConstant",
+  "Parent": "Content/Models/CampusSurvey/B1Retail/B1_Package_Pattern.mat",
+  "ScalarParameterValues": [],
+  "TextureParameterValues": [],
+  "VectorParameterValues": [
+    {
+      "Name": "BaseColor",
+      "Value": {
+        "W": 1.0,
+        "X": 0.549,
+        "Y": 0.3922,
+        "Z": 0.3098
+      }
+    }
+  ]
+}

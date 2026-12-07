@@ -1,0 +1,14 @@
+newmtl LEAFS
+Kd 1 1 1
+d 1
+map_Kd Textures/T_Prop_JTree_Leaf_RGBA.png
+
+newmtl branches
+Kd 1 1 1
+d 1
+map_Kd Textures/T_Prop_JTree_Branch_RGBA.png
+
+newmtl trunk
+Kd 0.72 0.58 0.46
+d 1
+map_Kd Textures/T_Prop_JTree_Trunk_BC.jpg

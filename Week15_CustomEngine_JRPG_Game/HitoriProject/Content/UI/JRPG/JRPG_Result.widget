@@ -1,0 +1,592 @@
+{
+    "Version": 2,
+    "ParentClass": "UUserWidget",
+    "DesignSize": [
+        1920,
+        1080
+    ],
+    "Root": {
+        "Class": "UCanvasPanel",
+        "Children": [
+            {
+                "Class": "UImage",
+                "Properties": {
+                    "AlignmentX": 0.0,
+                    "AlignmentY": 0.0,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 1.0,
+                        "W": 1.0
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "ResultBg",
+                    "ZOrder": 0,
+                    "bAutoSize": false,
+                    "ColorAndOpacity": {
+                        "R": 0.04,
+                        "G": 0.055,
+                        "B": 0.08,
+                        "A": 0.94
+                    },
+                    "TexturePath": ""
+                }
+            },
+            {
+                "Class": "UBorder",
+                "Children": [
+                    {
+                        "Class": "UImage",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.0,
+                            "Anchors": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 1.0,
+                                "W": 0.0
+                            },
+                            "Offsets": {
+                                "X": 0,
+                                "Y": 0,
+                                "Z": 0,
+                                "W": 3
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "ResultGoldTop",
+                            "ZOrder": 1,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.85,
+                                "G": 0.73,
+                                "B": 0.47,
+                                "A": 1.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.09,
+                                "Z": 0.5,
+                                "W": 0.09
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 1200.0,
+                                "W": 64.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "ResultTitle",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.95,
+                                "G": 0.87,
+                                "B": 0.69,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/CookieRun.json",
+                            "FontSize": 48.0,
+                            "Justification": 1,
+                            "Text": "BATTLE CLEAR  -  전투 결과"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.06,
+                                "Y": 0.25,
+                                "Z": 0.62,
+                                "W": 0.25
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 44.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "StatTime",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.96,
+                                "G": 0.94,
+                                "B": 0.9,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/Pretendard.json",
+                            "FontSize": 28.0,
+                            "Justification": 0,
+                            "Text": "클리어 시간:  00:00"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.06,
+                                "Y": 0.36,
+                                "Z": 0.62,
+                                "W": 0.36
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 44.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "StatParry",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.96,
+                                "G": 0.94,
+                                "B": 0.9,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/Pretendard.json",
+                            "FontSize": 28.0,
+                            "Justification": 0,
+                            "Text": "쳐내기 성공:  0회"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.06,
+                                "Y": 0.47,
+                                "Z": 0.62,
+                                "W": 0.47
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 44.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "StatDamage",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.96,
+                                "G": 0.94,
+                                "B": 0.9,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/Pretendard.json",
+                            "FontSize": 28.0,
+                            "Justification": 0,
+                            "Text": "받은 피해:  0 DMG"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.06,
+                                "Y": 0.58,
+                                "Z": 0.62,
+                                "W": 0.58
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 44.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "StatPerfect",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.96,
+                                "G": 0.94,
+                                "B": 0.9,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/Pretendard.json",
+                            "FontSize": 28.0,
+                            "Justification": 0,
+                            "Text": "공격 PERFECT:  0회"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.06,
+                                "Y": 0.69,
+                                "Z": 0.62,
+                                "W": 0.69
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 44.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "StatDodge",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.96,
+                                "G": 0.94,
+                                "B": 0.9,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/Pretendard.json",
+                            "FontSize": 28.0,
+                            "Justification": 0,
+                            "Text": "회피 성공:  0회"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.06,
+                                "Y": 0.82,
+                                "Z": 0.62,
+                                "W": 0.82
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 56.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "TotalScore",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.95,
+                                "G": 0.87,
+                                "B": 0.69,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/CookieRun.json",
+                            "FontSize": 38.0,
+                            "Justification": 0,
+                            "Text": "RANK SCORE :  0 pts"
+                        }
+                    },
+                    {
+                        "Class": "UBorder",
+                        "Children": [
+                            {
+                                "Class": "UTextBlock",
+                                "Properties": {
+                                    "AlignmentX": 0.5,
+                                    "AlignmentY": 0.5,
+                                    "Anchors": {
+                                        "X": 0.5,
+                                        "Y": 0.16,
+                                        "Z": 0.5,
+                                        "W": 0.16
+                                    },
+                                    "Offsets": {
+                                        "X": 0.0,
+                                        "Y": 0.0,
+                                        "Z": 320.0,
+                                        "W": 40.0
+                                    },
+                                    "RenderOpacity": 1.0,
+                                    "Visibility": 3,
+                                    "WidgetName": "RankLabel",
+                                    "ZOrder": 2,
+                                    "bAutoSize": false,
+                                    "ColorAndOpacity": {
+                                        "R": 0.85,
+                                        "G": 0.73,
+                                        "B": 0.47,
+                                        "A": 1.0
+                                    },
+                                    "FontPath": "Engine/Fonts/Pretendard.json",
+                                    "FontSize": 26.0,
+                                    "Justification": 1,
+                                    "Text": "BATTLE RANK"
+                                }
+                            },
+                            {
+                                "Class": "UTextBlock",
+                                "Properties": {
+                                    "AlignmentX": 0.5,
+                                    "AlignmentY": 0.5,
+                                    "Anchors": {
+                                        "X": 0.5,
+                                        "Y": 0.52,
+                                        "Z": 0.5,
+                                        "W": 0.52
+                                    },
+                                    "Offsets": {
+                                        "X": 0.0,
+                                        "Y": 0.0,
+                                        "Z": 320.0,
+                                        "W": 180.0
+                                    },
+                                    "RenderOpacity": 1.0,
+                                    "Visibility": 3,
+                                    "WidgetName": "RankLetter",
+                                    "ZOrder": 2,
+                                    "bAutoSize": false,
+                                    "ColorAndOpacity": {
+                                        "R": 0.95,
+                                        "G": 0.87,
+                                        "B": 0.69,
+                                        "A": 1.0
+                                    },
+                                    "FontPath": "Engine/Fonts/CookieRun.json",
+                                    "FontSize": 140.0,
+                                    "Justification": 1,
+                                    "Text": "S"
+                                }
+                            },
+                            {
+                                "Class": "UTextBlock",
+                                "Properties": {
+                                    "AlignmentX": 0.5,
+                                    "AlignmentY": 0.5,
+                                    "Anchors": {
+                                        "X": 0.5,
+                                        "Y": 0.84,
+                                        "Z": 0.5,
+                                        "W": 0.84
+                                    },
+                                    "Offsets": {
+                                        "X": 0.0,
+                                        "Y": 0.0,
+                                        "Z": 340.0,
+                                        "W": 44.0
+                                    },
+                                    "RenderOpacity": 1.0,
+                                    "Visibility": 3,
+                                    "WidgetName": "RankTitle",
+                                    "ZOrder": 2,
+                                    "bAutoSize": false,
+                                    "ColorAndOpacity": {
+                                        "R": 0.96,
+                                        "G": 0.94,
+                                        "B": 0.9,
+                                        "A": 1.0
+                                    },
+                                    "FontPath": "Engine/Fonts/Pretendard.json",
+                                    "FontSize": 26.0,
+                                    "Justification": 1,
+                                    "Text": "크래프톤 정글 7팀"
+                                }
+                            }
+                        ],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.8,
+                                "Y": 0.5,
+                                "Z": 0.8,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0,
+                                "Y": 0,
+                                "Z": 380,
+                                "W": 380
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 0,
+                            "WidgetName": "RankBox",
+                            "ZOrder": 3,
+                            "bAutoSize": false,
+                            "BrushColor": {
+                                "R": 1.0,
+                                "G": 1.0,
+                                "B": 1.0,
+                                "A": 0.96
+                            },
+                            "Padding": {
+                                "X": 16.0,
+                                "Y": 16.0,
+                                "Z": 16.0,
+                                "W": 16.0
+                            },
+                            "TexturePath": "Content/UI/JRPG/Textures/T_UI_RankCrest.png"
+                        }
+                    },
+                    {
+                        "Class": "UButton",
+                        "Children": [
+                            {
+                                "Class": "UTextBlock",
+                                "Properties": {
+                                    "AlignmentX": 0.0,
+                                    "AlignmentY": 0.0,
+                                    "Anchors": {
+                                        "X": 0.0,
+                                        "Y": 0.0,
+                                        "Z": 1.0,
+                                        "W": 1.0
+                                    },
+                                    "Offsets": {
+                                        "X": 12.0,
+                                        "Y": 0.0,
+                                        "Z": 12.0,
+                                        "W": 0.0
+                                    },
+                                    "RenderOpacity": 1.0,
+                                    "Visibility": 3,
+                                    "WidgetName": "LblReturnTitle",
+                                    "ZOrder": 1,
+                                    "bAutoSize": false,
+                                    "ColorAndOpacity": {
+                                        "R": 0.98,
+                                        "G": 0.98,
+                                        "B": 1.0,
+                                        "A": 1.0
+                                    },
+                                    "FontPath": "Engine/Fonts/Pretendard.json",
+                                    "FontSize": 26.0,
+                                    "Justification": 1,
+                                    "Text": "계속하기  [SPACE / ENTER / 클릭]"
+                                }
+                            }
+                        ],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.93,
+                                "Z": 0.5,
+                                "W": 0.93
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 680.0,
+                                "W": 64.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 0,
+                            "WidgetName": "BtnReturnTitle",
+                            "ZOrder": 6,
+                            "bAutoSize": false,
+                            "NormalColor": {
+                                "R": 0.11,
+                                "G": 0.14,
+                                "B": 0.2,
+                                "A": 0.92
+                            },
+                            "HoveredColor": {
+                                "R": 0.24,
+                                "G": 0.2,
+                                "B": 0.14,
+                                "A": 0.96
+                            },
+                            "PressedColor": {
+                                "R": 0.32,
+                                "G": 0.27,
+                                "B": 0.18,
+                                "A": 0.98
+                            }
+                        }
+                    }
+                ],
+                "Properties": {
+                    "AlignmentX": 0.5,
+                    "AlignmentY": 0.5,
+                    "Anchors": {
+                        "X": 0.5,
+                        "Y": 0.5,
+                        "Z": 0.5,
+                        "W": 0.5
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 1360.0,
+                        "W": 820.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 0,
+                    "WidgetName": "ResultCard",
+                    "ZOrder": 2,
+                    "bAutoSize": false,
+                    "BrushColor": {
+                        "R": 1.0,
+                        "G": 1.0,
+                        "B": 1.0,
+                        "A": 0.96
+                    },
+                    "Padding": {
+                        "X": 28.0,
+                        "Y": 22.0,
+                        "Z": 28.0,
+                        "W": 22.0
+                    },
+                    "TexturePath": "Content/UI/JRPG/Textures/T_UI_PartyCardBg.png"
+                }
+            }
+        ],
+        "Properties": {
+            "AlignmentX": 0.0,
+            "AlignmentY": 0.0,
+            "Anchors": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 1.0,
+                "W": 1.0
+            },
+            "Offsets": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 0.0
+            },
+            "RenderOpacity": 1.0,
+            "Visibility": 0,
+            "WidgetName": "Root",
+            "ZOrder": 0,
+            "bAutoSize": false
+        }
+    }
+}

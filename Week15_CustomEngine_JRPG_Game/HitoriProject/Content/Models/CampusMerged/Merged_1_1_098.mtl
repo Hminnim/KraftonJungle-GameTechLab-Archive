@@ -1,0 +1,16 @@
+newmtl M1
+Kd 0.6824 0.6824 0.6431
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M2
+Kd 0.7647 0.7725 0.7412
+d 1
+map_Kd ../CampusSurvey/Finishes/CoatedMetal.png
+newmtl M3
+Kd 0.6627 0.6784 0.6824
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M4
+Kd 0.1882 0.2314 0.2471
+d 1
+map_Kd ../CampusSurvey/Finishes/Metal.png

@@ -1,0 +1,4 @@
+newmtl M_IceCrystal
+Kd 1.0 1.0 1.0
+d 0.86
+map_Kd T_IceCrystal.png

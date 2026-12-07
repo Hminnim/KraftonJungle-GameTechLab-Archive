@@ -1,0 +1,9 @@
+newmtl normal_leaves
+Kd 1 1 1
+d 1
+map_Kd Textures/T_Prop_RTree_Leaf_RGBA.png
+
+newmtl trunk
+Kd 1 1 1
+d 1
+map_Kd Textures/T_Prop_RTree_Trunk_BC.jpg

@@ -1,0 +1,259 @@
+{
+    "Version": 4,
+    "World": {
+        "PersistentLevel": {
+            "Actors": [
+                {
+                    "Class": "ADirectionalLightActor",
+                    "Name": "SunLight",
+                    "Components": [
+                        {
+                            "Class": "USceneComponent",
+                            "Name": "DefaultSceneRoot",
+                            "Parent": "",
+                            "ParentActor": "",
+                            "Properties": {
+                                "Transform": {
+                                    "Location": { "X": 0, "Y": 0, "Z": 25 },
+                                    "Rotation": { "Pitch": 0, "Yaw": 0, "Roll": 0 },
+                                    "Scale": { "X": 1, "Y": 1, "Z": 1 }
+                                },
+                                "bAutoActivate": true,
+                                "bHiddenInGame": false,
+                                "bVisible": true
+                            }
+                        },
+                        {
+                            "Class": "UDirectionalLightComponent",
+                            "Name": "UDirectionalLightComponent",
+                            "Parent": "",
+                            "ParentActor": "",
+                            "Properties": {
+                                "AngularRadiusDegrees": 3,
+                                "CascadeDistributionExponent": 3,
+                                "CascadeTransitionFraction": 0.1,
+                                "DynamicShadowCascades": 4,
+                                "DynamicShadowDistanceMovableLight": 120,
+                                "Intensity": 0.45,
+                                "LightColor": 4288719075,
+                                "ShadowBias": 0.5,
+                                "ShadowDistanceFadeoutFraction": 0.1,
+                                "ShadowResolutionScale": 1,
+                                "ShadowSharpen": 0,
+                                "ShadowSlopeBias": 0.5,
+                                "Transform": {
+                                    "Location": { "X": 0, "Y": 0, "Z": 25 },
+                                    "Rotation": { "Pitch": 45, "Yaw": 35, "Roll": 0 },
+                                    "Scale": { "X": 1, "Y": 1, "Z": 1 }
+                                },
+                                "bAutoActivate": true,
+                                "bCastShadows": true,
+                                "bHiddenInGame": false,
+                                "bVisible": true
+                            }
+                        }
+                    ],
+                    "Properties": {
+                        "FolderPath": "Lighting",
+                        "ScriptPath": "",
+                        "bActorEnableCollision": false
+                    }
+                },
+                {
+                    "Class": "ACameraActor",
+                    "Name": "TestCamera",
+                    "Components": [
+                        {
+                            "Class": "UCameraComponent",
+                            "Name": "CameraComponent",
+                            "Parent": "",
+                            "ParentActor": "",
+                            "Properties": {
+                                "Transform": {
+                                    "Location": { "X": -1.8, "Y": -6.2, "Z": 3.4 },
+                                    "Rotation": { "Pitch": 17, "Yaw": 60, "Roll": 0 },
+                                    "Scale": { "X": 1, "Y": 1, "Z": 1 }
+                                },
+                                "bAutoActivate": true,
+                                "bExternalInputManaged": true,
+                                "bHiddenInGame": false,
+                                "bUsePawnControlRotation": false,
+                                "bVisible": true
+                            }
+                        }
+                    ],
+                    "Properties": {
+                        "FolderPath": "Cameras",
+                        "ScriptPath": "",
+                        "bActorEnableCollision": false
+                    }
+                },
+                {
+                    "Class": "AStaticMeshActor",
+                    "Name": "StageFloor",
+                    "Components": [
+                        {
+                            "Class": "UStaticMeshComponent",
+                            "Name": "UStaticMeshComponent",
+                            "OverrideMaterials": [
+                                {
+                                    "Base": "DefaultMaterial",
+                                    "Properties": {
+                                        "BaseColor": { "X": 0.08, "Y": 0.09, "Z": 0.12, "W": 1 },
+                                        "Metallic": 0.1,
+                                        "Roughness": 0.78
+                                    }
+                                }
+                            ],
+                            "Parent": "",
+                            "ParentActor": "",
+                            "Properties": {
+                                "StaticMesh": "Cube",
+                                "Transform": {
+                                    "Location": { "X": 2.4, "Y": 0, "Z": -0.5 },
+                                    "Rotation": { "Pitch": 0, "Yaw": 0, "Roll": 0 },
+                                    "Scale": { "X": 28, "Y": 28, "Z": 1 }
+                                },
+                                "TranslucencySortPriority": 0,
+                                "bAutoActivate": true,
+                                "bBlockComponent": true,
+                                "bCastShadow": false,
+                                "bGenerateOverlapEvents": false,
+                                "bHiddenInGame": false,
+                                "bReceiveShadow": true,
+                                "bReceivesDecals": true,
+                                "bSimulatePhysics": false,
+                                "bUseCCD": false,
+                                "bVisible": true
+                            }
+                        }
+                    ],
+                    "Properties": {
+                        "FolderPath": "Stage",
+                        "ScriptPath": "",
+                        "bActorEnableCollision": true
+                    }
+                },
+                {
+                    "Class": "AActor",
+                    "Name": "HeroDummy",
+                    "Components": [
+                        {
+                            "Class": "USceneComponent",
+                            "Name": "DefaultSceneRoot",
+                            "Parent": "",
+                            "ParentActor": "",
+                            "Properties": {
+                                "Transform": {
+                                    "Location": { "X": 0, "Y": 0, "Z": 0 },
+                                    "Rotation": { "Pitch": 0, "Yaw": 0, "Roll": 0 },
+                                    "Scale": { "X": 1, "Y": 1, "Z": 1 }
+                                },
+                                "bAutoActivate": true,
+                                "bHiddenInGame": false,
+                                "bVisible": true
+                            }
+                        },
+                        {
+                            "Class": "USkeletalMeshComponent",
+                            "Name": "Body_Mesh",
+                            "Parent": "DefaultSceneRoot",
+                            "ParentActor": "",
+                            "Properties": {
+                                "SkeletalMesh": "Models/UAL1_Standard/UAL1_Standard.fbx.bin",
+                                "Transform": {
+                                    "Location": { "X": 0, "Y": 0, "Z": 0 },
+                                    "Rotation": { "Pitch": 0, "Yaw": 180, "Roll": 0 },
+                                    "Scale": { "X": 0.01, "Y": 0.01, "Z": 0.01 }
+                                },
+                                "bAutoActivate": true,
+                                "bCastShadow": true,
+                                "bHiddenInGame": false,
+                                "bReceiveShadow": true,
+                                "bVisible": true
+                            }
+                        }
+                    ],
+                    "Properties": {
+                        "FolderPath": "Characters",
+                        "ScriptPath": "",
+                        "bActorEnableCollision": false
+                    }
+                },
+                {
+                    "Class": "AActor",
+                    "Name": "EnemyDummy",
+                    "Components": [
+                        {
+                            "Class": "USceneComponent",
+                            "Name": "DefaultSceneRoot",
+                            "Parent": "",
+                            "ParentActor": "",
+                            "Properties": {
+                                "Transform": {
+                                    "Location": { "X": 4.8, "Y": 0, "Z": 0 },
+                                    "Rotation": { "Pitch": 0, "Yaw": 180, "Roll": 0 },
+                                    "Scale": { "X": 1, "Y": 1, "Z": 1 }
+                                },
+                                "bAutoActivate": true,
+                                "bHiddenInGame": false,
+                                "bVisible": true
+                            }
+                        },
+                        {
+                            "Class": "USkeletalMeshComponent",
+                            "Name": "Body_Mesh",
+                            "Parent": "DefaultSceneRoot",
+                            "ParentActor": "",
+                            "Properties": {
+                                "SkeletalMesh": "Models/UAL1_Standard/UAL1_Standard.fbx.bin",
+                                "Transform": {
+                                    "Location": { "X": 0, "Y": 0, "Z": 0 },
+                                    "Rotation": { "Pitch": 0, "Yaw": 180, "Roll": 0 },
+                                    "Scale": { "X": 0.0115, "Y": 0.0115, "Z": 0.0115 }
+                                },
+                                "bAutoActivate": true,
+                                "bCastShadow": true,
+                                "bHiddenInGame": false,
+                                "bReceiveShadow": true,
+                                "bVisible": true
+                            }
+                        }
+                    ],
+                    "Properties": {
+                        "FolderPath": "Characters",
+                        "ScriptPath": "",
+                        "bActorEnableCollision": false
+                    }
+                },
+                {
+                    "Class": "AActor",
+                    "Name": "VfxController",
+                    "Components": [
+                        {
+                            "Class": "USceneComponent",
+                            "Name": "DefaultSceneRoot",
+                            "Parent": "",
+                            "ParentActor": "",
+                            "Properties": {
+                                "Transform": {
+                                    "Location": { "X": 0, "Y": 0, "Z": 0 },
+                                    "Rotation": { "Pitch": 0, "Yaw": 0, "Roll": 0 },
+                                    "Scale": { "X": 1, "Y": 1, "Z": 1 }
+                                },
+                                "bAutoActivate": true,
+                                "bHiddenInGame": false,
+                                "bVisible": true
+                            }
+                        }
+                    ],
+                    "Properties": {
+                        "FolderPath": "Test",
+                        "ScriptPath": "Content/Scripts/Test/test_b_particles.lua",
+                        "bActorEnableCollision": false
+                    }
+                }
+            ]
+        }
+    }
+}

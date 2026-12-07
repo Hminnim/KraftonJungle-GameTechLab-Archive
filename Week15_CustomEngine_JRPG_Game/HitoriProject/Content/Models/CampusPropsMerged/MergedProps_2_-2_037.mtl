@@ -1,0 +1,8 @@
+newmtl M1
+Kd 1 1 1
+d 1
+map_Kd ../CampusProps/Textures/T_Prop_RTree_Leaf_RGBA.png
+newmtl M2
+Kd 1 1 1
+d 1
+map_Kd ../CampusProps/Textures/T_Prop_RTree_Trunk_BC.jpg

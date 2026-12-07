@@ -1,0 +1,13 @@
+newmtl M1
+Kd 0.7765 0.7725 0.7294
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M2
+Kd 0.8039 0.8118 0.7765
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M3
+Kd 0.892 0.9104 0.8793
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg

@@ -1,0 +1,36 @@
+{
+  "Properties": {
+    "bRenderBeforeDOF": false,
+    "bTwoSided": false
+  },
+  "MaterialDomain": "Surface",
+  "BlendMode": "Opaque",
+  "ShadingModel": "DefaultLit",
+  "BaseColor": {
+    "X": 0.88,
+    "Y": 0.74,
+    "Z": 0.58,
+    "W": 1.0
+  },
+  "SpecularColor": {
+    "X": 1,
+    "Y": 1,
+    "Z": 1
+  },
+  "Shininess": 28,
+  "UVScrollSpeed": {
+    "X": 0,
+    "Y": 0
+  },
+  "FlipNormalY": false,
+  "Metallic": 0.0,
+  "Roughness": 0.6,
+  "EmissiveIntensity": 0.0,
+  "SamplerState": "LinearWrap",
+  "BlendState": "Opaque",
+  "PSOType": 0,
+  "Textures": [
+    "Content/Materials/CampusLookdev/Textures/Wood066_1K-JPG_Color.jpg",
+    "Content/Materials/CampusLookdev/Textures/Wood066_1K-JPG_NormalDX.jpg"
+  ]
+}

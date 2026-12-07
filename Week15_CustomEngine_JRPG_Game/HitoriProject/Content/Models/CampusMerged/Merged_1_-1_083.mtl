@@ -1,0 +1,130 @@
+newmtl M1
+Kd 0.6275 0.5686 0.4863
+d 1
+map_Kd ../CampusSurvey/Finishes/Soil.png
+newmtl M2
+Kd 0.7059 0.6588 0.5804
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M3
+Kd 0.6784 0.6118 0.5294
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M4
+Kd 0.9033 0.9118 0.8729
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M5
+Kd 0.9089 0.9047 0.8786
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M6
+Kd 0.9104 0.9104 0.8835
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M7
+Kd 0.9089 0.9047 0.8786
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M8
+Kd 0.892 0.9082 0.8701
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M9
+Kd 0.8708 0.8934 0.8652
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M10
+Kd 0.8235 0.8353 0.8275
+d 1
+map_Kd ../CampusSurvey/Finishes/Metal.png
+newmtl M11
+Kd 0.5216 0.5686 0.5608
+d 1
+map_Kd ../CampusSurvey/Finishes/CoatedMetal.png
+newmtl M12
+Kd 0.3059 0.3765 0.3882
+d 1
+map_Kd ../CampusSurvey/Finishes/CoatedMetal.png
+newmtl M13
+Kd 0.9725 0.9608 0.9098
+d 1
+map_Kd ../CampusSurvey/Finishes/Paint.png
+newmtl M14
+Kd 0.6824 0.6824 0.6431
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M15
+Kd 0.8275 0.8392 0.8392
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M16
+Kd 0.6784 0.702 0.702
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M17
+Kd 0.7176 0.7412 0.7373
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M18
+Kd 0.8118 0.8235 0.8275
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M19
+Kd 0.7647 0.7725 0.7412
+d 1
+map_Kd ../CampusSurvey/Finishes/CoatedMetal.png
+newmtl M20
+Kd 0.6863 0.702 0.6784
+d 1
+map_Kd ../CampusSurvey/Finishes/CoatedMetal.png
+newmtl M21
+Kd 0.5725 0.5961 0.6078
+d 1
+map_Kd ../CampusSurvey/Finishes/CoatedMetal.png
+newmtl M22
+Kd 0.8235 0.8353 0.8275
+d 1
+map_Kd ../CampusSurvey/Finishes/CoatedMetal.png
+newmtl M23
+Kd 0.1882 0.2314 0.2471
+d 1
+map_Kd ../CampusSurvey/Finishes/Metal.png
+newmtl M24
+Kd 0.6667 0.6392 0.5804
+d 1
+map_Kd ../CampusSurvey/Finishes/Paint.png
+newmtl M25
+Kd 0.851 0.8353 0.7882
+d 1
+map_Kd ../CampusSurvey/Finishes/Plaster.png
+newmtl M26
+Kd 0.8706 0.8471 0.7961
+d 1
+map_Kd ../CampusSurvey/Finishes/Plaster.png
+newmtl M27
+Kd 0.8471 0.8549 0.8275
+d 1
+map_Kd ../CampusSurvey/Finishes/Paint.png
+newmtl M28
+Kd 0.851 0.8549 0.8118
+d 1
+map_Kd ../CampusSurvey/Finishes/Paint.png
+newmtl M29
+Kd 0.2706 0.3059 0.3137
+d 1
+map_Kd ../CampusSurvey/Finishes/Paint.png
+newmtl M30
+Kd 0.3922 0.4118 0.3882
+d 1
+map_Kd ../CampusSurvey/Finishes/Paint.png
+newmtl M31
+Kd 0.2706 0.3137 0.3059
+d 1
+map_Kd ../CampusSurvey/Finishes/Paint.png

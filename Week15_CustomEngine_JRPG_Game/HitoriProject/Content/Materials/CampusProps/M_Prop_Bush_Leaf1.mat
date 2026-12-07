@@ -1,0 +1,37 @@
+{
+  "Properties": {
+    "bRenderBeforeDOF": false,
+    "bTwoSided": true
+  },
+  "MaterialDomain": "Surface",
+  "BlendMode": "Masked",
+  "ShadingModel": "DefaultLit",
+  "BaseColor": {
+    "X": 1,
+    "Y": 1,
+    "Z": 1,
+    "W": 1
+  },
+  "SpecularColor": {
+    "X": 1,
+    "Y": 1,
+    "Z": 1
+  },
+  "Shininess": 20,
+  "UVScrollSpeed": {
+    "X": 0,
+    "Y": 0
+  },
+  "FlipNormalY": false,
+  "Metallic": 0.0,
+  "Roughness": 0.6,
+  "EmissiveIntensity": 0.0,
+  "SamplerState": "LinearWrap",
+  "BlendState": "Opaque",
+  "PSOType": 0,
+  "Textures": [
+    "Content/Models/CampusProps/Textures/T_Prop_Bush_Leaf1_RGBA.png",
+    "Content/Models/CampusProps/Textures/T_Prop_Bush_Leaf1_N.jpg"
+  ],
+  "OpacityMaskClipValue": 0.35
+}

@@ -1,0 +1,76 @@
+newmtl M1
+Kd 0.6157 0.5804 0.4941
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M2
+Kd 0.8708 0.8934 0.8652
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M3
+Kd 0.8708 0.8934 0.8652
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M4
+Kd 0.9033 0.9118 0.8729
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M5
+Kd 0.892 0.9104 0.8793
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M6
+Kd 0.892 0.9082 0.8701
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M7
+Kd 0.9111 0.923 0.8793
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M8
+Kd 0.8842 0.9019 0.868
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M9
+Kd 0.8708 0.8934 0.8652
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M10
+Kd 1.0 1.0 1.0
+d 1
+map_Kd ../../Terrain/grey-concrete-blocks_1k_color.jpg
+map_bump ../../Terrain/grey-concrete-blocks_1k_normaldx.jpg
+newmtl M11
+Kd 0.6392 0.5922 0.5294
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M12
+Kd 0.9529 0.9569 0.9373
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M13
+Kd 0.8353 0.6706 0.3686
+d 1
+map_Kd ../CampusSurvey/Finishes/CoatedMetal.png
+newmtl M14
+Kd 1.0 1.0 1.0
+d 1
+map_Kd ../../Terrain/wild-meadow-grass_1k_color.jpg
+map_bump ../../Terrain/wild-meadow-grass_1k_normaldx.jpg
+newmtl M15
+Kd 1.0 1.0 1.0
+d 1
+map_Kd ../../Terrain/wild-meadow-grass_1k_color.jpg
+map_bump ../../Terrain/wild-meadow-grass_1k_normaldx.jpg
+newmtl M16
+Kd 1.0 1.0 1.0
+d 1
+map_Kd ../../Terrain/wild-meadow-grass_1k_color.jpg
+map_bump ../../Terrain/wild-meadow-grass_1k_normaldx.jpg

@@ -1,0 +1,329 @@
+newmtl M1
+Kd 0.6275 0.5686 0.4863
+d 1
+map_Kd ../CampusSurvey/Finishes/Soil.png
+newmtl M2
+Kd 0.7059 0.6588 0.5804
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M3
+Kd 0.6784 0.6118 0.5294
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M4
+Kd 0.9104 0.9104 0.8835
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M5
+Kd 1 1 1
+d 1
+map_Kd ../CampusSurvey/Crossing_Gate_Surface.png
+map_bump ../CampusSurvey/Crossing_Gate_Surface_Normal.png
+newmtl M6
+Kd 0.8652 0.8736 0.8609
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M7
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M8
+Kd 0.6157 0.5804 0.4941
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M9
+Kd 0.8652 0.8736 0.8609
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M10
+Kd 0.8581 0.8673 0.8588
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M11
+Kd 0.8652 0.8736 0.8609
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M12
+Kd 0.8652 0.8736 0.8609
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M13
+Kd 0.8581 0.8673 0.8588
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M14
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M15
+Kd 0.8581 0.8673 0.8588
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M16
+Kd 0.8652 0.8736 0.8609
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M17
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M18
+Kd 0.8581 0.8673 0.8588
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M19
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M20
+Kd 0.8581 0.8673 0.8588
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M21
+Kd 0.8581 0.8673 0.8588
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M22
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M23
+Kd 0.8652 0.8736 0.8609
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M24
+Kd 0.8652 0.8736 0.8609
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M25
+Kd 0.8581 0.8673 0.8588
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M26
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M27
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M28
+Kd 0.8652 0.8736 0.8609
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M29
+Kd 0.8581 0.8673 0.8588
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M30
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M31
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M32
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M33
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M34
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M35
+Kd 0.8652 0.8736 0.8609
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M36
+Kd 0.8581 0.8673 0.8588
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M37
+Kd 0.8581 0.8673 0.8588
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M38
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M39
+Kd 0.8581 0.8673 0.8588
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M40
+Kd 0.8652 0.8736 0.8609
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M41
+Kd 0.8652 0.8736 0.8609
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M42
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M43
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M44
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M45
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M46
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M47
+Kd 0.8581 0.8673 0.8588
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M48
+Kd 0.8652 0.8736 0.8609
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M49
+Kd 0.8652 0.8736 0.8609
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M50
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M51
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M52
+Kd 0.8581 0.8673 0.8588
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M53
+Kd 0.8652 0.8736 0.8609
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M54
+Kd 0.8652 0.8736 0.8609
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M55
+Kd 0.8652 0.8736 0.8609
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M56
+Kd 0.8602 0.8701 0.8567
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M57
+Kd 0.8581 0.8673 0.8588
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M58
+Kd 0.9725 0.9608 0.9098
+d 1
+map_Kd ../CampusSurvey/Finishes/Paint.png
+newmtl M59
+Kd 0.6824 0.6824 0.6431
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M60
+Kd 0.8275 0.8392 0.8392
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M61
+Kd 0.6784 0.702 0.702
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M62
+Kd 0.7176 0.7412 0.7373
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M63
+Kd 0.7647 0.7725 0.7412
+d 1
+map_Kd ../CampusSurvey/Finishes/CoatedMetal.png
+newmtl M64
+Kd 0.851 0.8353 0.7882
+d 1
+map_Kd ../CampusSurvey/Finishes/Plaster.png
+newmtl M65
+Kd 0.8706 0.8471 0.7961
+d 1
+map_Kd ../CampusSurvey/Finishes/Plaster.png
+newmtl M66
+Kd 0.8471 0.8549 0.8275
+d 1
+map_Kd ../CampusSurvey/Finishes/Paint.png
+newmtl M67
+Kd 0.2706 0.3059 0.3137
+d 1
+map_Kd ../CampusSurvey/Finishes/Paint.png
+newmtl M68
+Kd 0.3922 0.4118 0.3882
+d 1
+map_Kd ../CampusSurvey/Finishes/Paint.png
+newmtl M69
+Kd 0.2706 0.3137 0.3059
+d 1
+map_Kd ../CampusSurvey/Finishes/Paint.png

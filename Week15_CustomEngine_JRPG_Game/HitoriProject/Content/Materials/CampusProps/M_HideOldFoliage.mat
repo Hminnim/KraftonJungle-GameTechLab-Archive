@@ -1,0 +1,36 @@
+{
+  "Properties": {
+    "bRenderBeforeDOF": false,
+    "bTwoSided": false
+  },
+  "MaterialDomain": "Surface",
+  "BlendMode": "Translucent",
+  "ShadingModel": "DefaultLit",
+  "BaseColor": {
+    "X": 0,
+    "Y": 0,
+    "Z": 0,
+    "W": 0
+  },
+  "SpecularColor": {
+    "X": 1,
+    "Y": 1,
+    "Z": 1
+  },
+  "Shininess": 1,
+  "UVScrollSpeed": {
+    "X": 0,
+    "Y": 0
+  },
+  "FlipNormalY": false,
+  "Metallic": 0.0,
+  "Roughness": 1.0,
+  "EmissiveIntensity": 0.0,
+  "SamplerState": "LinearWrap",
+  "BlendState": "AlphaBlend",
+  "PSOType": 1,
+  "Textures": [
+    "Content/Models/CampusProps/Textures/T_Transparent_Zero.png",
+    ""
+  ]
+}

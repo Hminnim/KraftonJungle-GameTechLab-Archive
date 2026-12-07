@@ -1,0 +1,3 @@
+# build outputs (rebuild with build.bat)
+*.exe
+*.obj

@@ -1,0 +1,5 @@
+newmtl M1
+Kd 1.0 1.0 1.0
+d 1
+map_Kd ../../Terrain/wild-meadow-grass_1k_color.jpg
+map_bump ../../Terrain/wild-meadow-grass_1k_normaldx.jpg

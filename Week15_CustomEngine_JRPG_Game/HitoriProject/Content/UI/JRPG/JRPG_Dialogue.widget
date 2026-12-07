@@ -1,0 +1,539 @@
+{
+    "Version": 2,
+    "ParentClass": "UUserWidget",
+    "DesignSize": [
+        1920,
+        1080
+    ],
+    "Root": {
+        "Class": "UCanvasPanel",
+        "Children": [
+            {
+                "Class": "UImage",
+                "Properties": {
+                    "AlignmentX": 0.0,
+                    "AlignmentY": 0.0,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 1.0,
+                        "W": 1.0
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 1,
+                    "WidgetName": "IntroComic",
+                    "ZOrder": 0,
+                    "bAutoSize": false,
+                    "ColorAndOpacity": {
+                        "R": 1.0,
+                        "G": 1.0,
+                        "B": 1.0,
+                        "A": 1.0
+                    },
+                    "TexturePath": ""
+                }
+            },
+            {
+                "Class": "UBorder",
+                "Children": [
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.02,
+                                "Y": 0.5,
+                                "Z": 0.02,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 1100.0,
+                                "W": 48.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "SceneBanner",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.95,
+                                "G": 0.87,
+                                "B": 0.69,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/Pretendard.json",
+                            "FontSize": 28.0,
+                            "Justification": 0,
+                            "Text": "OPENING  |  1주차 엔진 속 7팀"
+                        }
+                    },
+                    {
+                        "Class": "UButton",
+                        "Children": [
+                            {
+                                "Class": "UTextBlock",
+                                "Properties": {
+                                    "AlignmentX": 0.0,
+                                    "AlignmentY": 0.0,
+                                    "Anchors": {
+                                        "X": 0.0,
+                                        "Y": 0.0,
+                                        "Z": 1.0,
+                                        "W": 1.0
+                                    },
+                                    "Offsets": {
+                                        "X": 12.0,
+                                        "Y": 0.0,
+                                        "Z": 12.0,
+                                        "W": 0.0
+                                    },
+                                    "RenderOpacity": 1.0,
+                                    "Visibility": 3,
+                                    "WidgetName": "LblSkip",
+                                    "ZOrder": 1,
+                                    "bAutoSize": false,
+                                    "ColorAndOpacity": {
+                                        "R": 0.98,
+                                        "G": 0.98,
+                                        "B": 1.0,
+                                        "A": 1.0
+                                    },
+                                    "FontPath": "Engine/Fonts/Pretendard.json",
+                                    "FontSize": 22.0,
+                                    "Justification": 1,
+                                    "Text": "컷씬 스킵  [Tab]"
+                                }
+                            }
+                        ],
+                        "Properties": {
+                            "AlignmentX": 1.0,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.98,
+                                "Y": 0.5,
+                                "Z": 0.98,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 260.0,
+                                "W": 52.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 0,
+                            "WidgetName": "BtnSkip",
+                            "ZOrder": 6,
+                            "bAutoSize": false,
+                            "NormalColor": {
+                                "R": 0.08,
+                                "G": 0.1,
+                                "B": 0.15,
+                                "A": 0.9
+                            },
+                            "HoveredColor": {
+                                "R": 0.24,
+                                "G": 0.2,
+                                "B": 0.14,
+                                "A": 0.96
+                            },
+                            "PressedColor": {
+                                "R": 0.32,
+                                "G": 0.27,
+                                "B": 0.18,
+                                "A": 0.98
+                            }
+                        }
+                    }
+                ],
+                "Properties": {
+                    "AlignmentX": 0.0,
+                    "AlignmentY": 0.0,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 1.0,
+                        "W": 0.0
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 86.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 0,
+                    "WidgetName": "CinemaTopBar",
+                    "ZOrder": 2,
+                    "bAutoSize": false,
+                    "BrushColor": {
+                        "R": 0.04,
+                        "G": 0.055,
+                        "B": 0.08,
+                        "A": 0.84
+                    },
+                    "Padding": {
+                        "X": 24.0,
+                        "Y": 12.0,
+                        "Z": 24.0,
+                        "W": 12.0
+                    },
+                    "TexturePath": ""
+                }
+            },
+            {
+                "Class": "UBorder",
+                "Children": [
+                    {
+                        "Class": "UImage",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.0,
+                            "Anchors": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 1.0,
+                                "W": 0.0
+                            },
+                            "Offsets": {
+                                "X": 0,
+                                "Y": 0,
+                                "Z": 0,
+                                "W": 2
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "DialogueTopLine",
+                            "ZOrder": 1,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.85,
+                                "G": 0.73,
+                                "B": 0.47,
+                                "A": 1.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UBorder",
+                        "Children": [
+                            {
+                                "Class": "UTextBlock",
+                                "Properties": {
+                                    "AlignmentX": 0.0,
+                                    "AlignmentY": 0.0,
+                                    "Anchors": {
+                                        "X": 0.0,
+                                        "Y": 0.0,
+                                        "Z": 1.0,
+                                        "W": 1.0
+                                    },
+                                    "Offsets": {
+                                        "X": 0.0,
+                                        "Y": 0.0,
+                                        "Z": 0.0,
+                                        "W": 0.0
+                                    },
+                                    "RenderOpacity": 1.0,
+                                    "Visibility": 3,
+                                    "WidgetName": "SpeakerName",
+                                    "ZOrder": 2,
+                                    "bAutoSize": false,
+                                    "ColorAndOpacity": {
+                                        "R": 0.95,
+                                        "G": 0.87,
+                                        "B": 0.69,
+                                        "A": 1.0
+                                    },
+                                    "FontPath": "Engine/Fonts/Pretendard.json",
+                                    "FontSize": 28.0,
+                                    "Justification": 1,
+                                    "Text": "고준원 (바바리안)"
+                                }
+                            }
+                        ],
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.0,
+                            "Anchors": {
+                                "X": 0.02,
+                                "Y": 0.0,
+                                "Z": 0.02,
+                                "W": 0.0
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": -34.0,
+                                "Z": 380.0,
+                                "W": 56.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 0,
+                            "WidgetName": "NamePlate",
+                            "ZOrder": 4,
+                            "bAutoSize": false,
+                            "BrushColor": {
+                                "R": 0.04,
+                                "G": 0.055,
+                                "B": 0.08,
+                                "A": 0.9
+                            },
+                            "Padding": {
+                                "X": 10.0,
+                                "Y": 6.0,
+                                "Z": 10.0,
+                                "W": 6.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.03,
+                                "Y": 0.28,
+                                "Z": 0.97,
+                                "W": 0.28
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 48.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "DialogueLine1",
+                            "ZOrder": 3,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.96,
+                                "G": 0.94,
+                                "B": 0.9,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/Pretendard.json",
+                            "FontSize": 32.0,
+                            "Justification": 0,
+                            "Text": "우리가 만든 1주차 엔진 안에 갇혀 버렸어..."
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.03,
+                                "Y": 0.58,
+                                "Z": 0.97,
+                                "W": 0.58
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 48.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "DialogueLine2",
+                            "ZOrder": 3,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.88,
+                                "G": 0.87,
+                                "B": 0.84,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/Pretendard.json",
+                            "FontSize": 32.0,
+                            "Justification": 0,
+                            "Text": "엔진 기능을 하나씩 되찾아 수료까지 돌파하자!"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 1.0,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.97,
+                                "Y": 0.88,
+                                "Z": 0.97,
+                                "W": 0.88
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 480.0,
+                                "W": 38.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "NextPrompt",
+                            "ZOrder": 3,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.85,
+                                "G": 0.73,
+                                "B": 0.47,
+                                "A": 1.0
+                            },
+                            "FontPath": "Engine/Fonts/Pretendard.json",
+                            "FontSize": 22.0,
+                            "Justification": 2,
+                            "Text": "[Space / Enter / 클릭] 다음 >"
+                        }
+                    },
+                    {
+                        "Class": "UButton",
+                        "Children": [
+                            {
+                                "Class": "UTextBlock",
+                                "Properties": {
+                                    "AlignmentX": 0.0,
+                                    "AlignmentY": 0.0,
+                                    "Anchors": {
+                                        "X": 0.0,
+                                        "Y": 0.0,
+                                        "Z": 1.0,
+                                        "W": 1.0
+                                    },
+                                    "Offsets": {
+                                        "X": 12.0,
+                                        "Y": 0.0,
+                                        "Z": 12.0,
+                                        "W": 0.0
+                                    },
+                                    "RenderOpacity": 1.0,
+                                    "Visibility": 3,
+                                    "WidgetName": "LblAdvance",
+                                    "ZOrder": 1,
+                                    "bAutoSize": false,
+                                    "ColorAndOpacity": {
+                                        "R": 0.98,
+                                        "G": 0.98,
+                                        "B": 1.0,
+                                        "A": 1.0
+                                    },
+                                    "FontPath": "Engine/Fonts/Pretendard.json",
+                                    "FontSize": 30.0,
+                                    "Justification": 1,
+                                    "Text": ""
+                                }
+                            }
+                        ],
+                        "Properties": {
+                            "AlignmentX": 0.0,
+                            "AlignmentY": 0.0,
+                            "Anchors": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 1.0,
+                                "W": 1.0
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 0.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 0,
+                            "WidgetName": "BtnAdvance",
+                            "ZOrder": 5,
+                            "bAutoSize": false,
+                            "NormalColor": {
+                                "R": 0.0,
+                                "G": 0.0,
+                                "B": 0.0,
+                                "A": 0.0
+                            },
+                            "HoveredColor": {
+                                "R": 1.0,
+                                "G": 1.0,
+                                "B": 1.0,
+                                "A": 0.03
+                            },
+                            "PressedColor": {
+                                "R": 1.0,
+                                "G": 1.0,
+                                "B": 1.0,
+                                "A": 0.06
+                            }
+                        }
+                    }
+                ],
+                "Properties": {
+                    "AlignmentX": 0.0,
+                    "AlignmentY": 1.0,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.69,
+                        "Z": 1.0,
+                        "W": 1.0
+                    },
+                    "Offsets": {
+                        "X": 0,
+                        "Y": 0,
+                        "Z": 0,
+                        "W": 0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 0,
+                    "WidgetName": "DialogueBox",
+                    "ZOrder": 3,
+                    "bAutoSize": false,
+                    "BrushColor": {
+                        "R": 1.0,
+                        "G": 1.0,
+                        "B": 1.0,
+                        "A": 0.96
+                    },
+                    "Padding": {
+                        "X": 24.0,
+                        "Y": 20.0,
+                        "Z": 24.0,
+                        "W": 16.0
+                    },
+                    "TexturePath": "Content/UI/JRPG/Textures/T_UI_OverlayScrim.png"
+                }
+            }
+        ],
+        "Properties": {
+            "AlignmentX": 0.0,
+            "AlignmentY": 0.0,
+            "Anchors": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 1.0,
+                "W": 1.0
+            },
+            "Offsets": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 0.0
+            },
+            "RenderOpacity": 1.0,
+            "Visibility": 0,
+            "WidgetName": "Root",
+            "ZOrder": 0,
+            "bAutoSize": false
+        }
+    }
+}

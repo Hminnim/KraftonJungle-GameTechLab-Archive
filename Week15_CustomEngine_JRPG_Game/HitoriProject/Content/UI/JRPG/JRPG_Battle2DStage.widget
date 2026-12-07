@@ -1,0 +1,2052 @@
+{
+    "Version": 2,
+    "ParentClass": "UUserWidget",
+    "DesignSize": [
+        1920,
+        1080
+    ],
+    "Root": {
+        "Class": "UCanvasPanel",
+        "Children": [
+            {
+                "Class": "UBorder",
+                "Children": [],
+                "Properties": {
+                    "AlignmentX": 0.0,
+                    "AlignmentY": 0.0,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 1.0,
+                        "W": 0.46
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "Stage2D_Sky",
+                    "ZOrder": 1,
+                    "bAutoSize": false,
+                    "BrushColor": {
+                        "R": 0.05,
+                        "G": 0.06,
+                        "B": 0.09,
+                        "A": 1.0
+                    },
+                    "Padding": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "TexturePath": ""
+                }
+            },
+            {
+                "Class": "UBorder",
+                "Children": [],
+                "Properties": {
+                    "AlignmentX": 0.0,
+                    "AlignmentY": 0.0,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.455,
+                        "Z": 1.0,
+                        "W": 0.475
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "Stage2D_Horizon",
+                    "ZOrder": 2,
+                    "bAutoSize": false,
+                    "BrushColor": {
+                        "R": 0.28,
+                        "G": 0.32,
+                        "B": 0.42,
+                        "A": 1.0
+                    },
+                    "Padding": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "TexturePath": ""
+                }
+            },
+            {
+                "Class": "UBorder",
+                "Children": [],
+                "Properties": {
+                    "AlignmentX": 0.0,
+                    "AlignmentY": 0.0,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.475,
+                        "Z": 1.0,
+                        "W": 1.0
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "Stage2D_Floor",
+                    "ZOrder": 1,
+                    "bAutoSize": false,
+                    "BrushColor": {
+                        "R": 0.08,
+                        "G": 0.09,
+                        "B": 0.12,
+                        "A": 1.0
+                    },
+                    "Padding": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "TexturePath": ""
+                }
+            },
+            {
+                "Class": "UBorder",
+                "Children": [],
+                "Properties": {
+                    "AlignmentX": 0.0,
+                    "AlignmentY": 0.0,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.55,
+                        "Z": 1.0,
+                        "W": 0.553
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "Stage2D_GridH1",
+                    "ZOrder": 2,
+                    "bAutoSize": false,
+                    "BrushColor": {
+                        "R": 0.18,
+                        "G": 0.21,
+                        "B": 0.28,
+                        "A": 0.55
+                    },
+                    "Padding": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "TexturePath": ""
+                }
+            },
+            {
+                "Class": "UBorder",
+                "Children": [],
+                "Properties": {
+                    "AlignmentX": 0.0,
+                    "AlignmentY": 0.0,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.65,
+                        "Z": 1.0,
+                        "W": 0.653
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "Stage2D_GridH2",
+                    "ZOrder": 2,
+                    "bAutoSize": false,
+                    "BrushColor": {
+                        "R": 0.18,
+                        "G": 0.21,
+                        "B": 0.28,
+                        "A": 0.55
+                    },
+                    "Padding": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "TexturePath": ""
+                }
+            },
+            {
+                "Class": "UBorder",
+                "Children": [],
+                "Properties": {
+                    "AlignmentX": 0.0,
+                    "AlignmentY": 0.0,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.77,
+                        "Z": 1.0,
+                        "W": 0.773
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "Stage2D_GridH3",
+                    "ZOrder": 2,
+                    "bAutoSize": false,
+                    "BrushColor": {
+                        "R": 0.18,
+                        "G": 0.21,
+                        "B": 0.28,
+                        "A": 0.55
+                    },
+                    "Padding": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "TexturePath": ""
+                }
+            },
+            {
+                "Class": "UBorder",
+                "Children": [],
+                "Properties": {
+                    "AlignmentX": 0.0,
+                    "AlignmentY": 0.0,
+                    "Anchors": {
+                        "X": 0.499,
+                        "Y": 0.475,
+                        "Z": 0.501,
+                        "W": 0.8
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "Stage2D_CenterLine",
+                    "ZOrder": 2,
+                    "bAutoSize": false,
+                    "BrushColor": {
+                        "R": 0.24,
+                        "G": 0.28,
+                        "B": 0.38,
+                        "A": 0.45
+                    },
+                    "Padding": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "TexturePath": ""
+                }
+            },
+            {
+                "Class": "UCanvasPanel",
+                "Children": [
+                    {
+                        "Class": "UBorder",
+                        "Children": [],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 56.0,
+                                "Z": 108.0,
+                                "W": 16.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Hero2D_Shadow_1",
+                            "ZOrder": 1,
+                            "bAutoSize": false,
+                            "BrushColor": {
+                                "R": 0.0,
+                                "G": 0.0,
+                                "B": 0.0,
+                                "A": 0.55
+                            },
+                            "Padding": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 0.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UBorder",
+                        "Children": [],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 114.0,
+                                "W": 114.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Hero2D_Frame_1",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "BrushColor": {
+                                "R": 0.85,
+                                "G": 0.88,
+                                "B": 0.95,
+                                "A": 1.0
+                            },
+                            "Padding": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 0.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UBorder",
+                        "Children": [],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 98.0,
+                                "W": 98.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Hero2D_Body_1",
+                            "ZOrder": 3,
+                            "bAutoSize": false,
+                            "BrushColor": {
+                                "R": 0.22,
+                                "G": 0.34,
+                                "B": 0.58,
+                                "A": 1.0
+                            },
+                            "Padding": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 0.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UImage",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 98.0,
+                                "W": 98.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 1,
+                            "WidgetName": "Hero2D_Portrait_1",
+                            "ZOrder": 4,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 1.0,
+                                "G": 1.0,
+                                "B": 1.0,
+                                "A": 1.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 96.0,
+                                "W": 30.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Hero2D_ShapeTag_1",
+                            "ZOrder": 5,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.96,
+                                "G": 0.98,
+                                "B": 1.0,
+                                "A": 1.0
+                            },
+                            "FontPath": "Content/Fonts/Galmuri11.json",
+                            "FontSize": 18.0,
+                            "Justification": 1,
+                            "Text": "HERO"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 74.0,
+                                "Z": 150.0,
+                                "W": 26.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Hero2D_Name_1",
+                            "ZOrder": 6,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.92,
+                                "G": 0.94,
+                                "B": 0.98,
+                                "A": 1.0
+                            },
+                            "FontPath": "Content/Fonts/Galmuri11.json",
+                            "FontSize": 16.0,
+                            "Justification": 1,
+                            "Text": "Hero1"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": -76.0,
+                                "Z": 100.0,
+                                "W": 26.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 1,
+                            "WidgetName": "Hero2D_TurnArrow_1",
+                            "ZOrder": 7,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 1.0,
+                                "G": 0.92,
+                                "B": 0.35,
+                                "A": 1.0
+                            },
+                            "FontPath": "Content/Fonts/Galmuri11.json",
+                            "FontSize": 15.0,
+                            "Justification": 1,
+                            "Text": "TURN"
+                        }
+                    }
+                ],
+                "Properties": {
+                    "AlignmentX": 0.5,
+                    "AlignmentY": 0.5,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "Offsets": {
+                        "X": 320.0,
+                        "Y": 355.0,
+                        "Z": 160.0,
+                        "W": 180.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "Hero2D_1",
+                    "ZOrder": 11,
+                    "bAutoSize": false
+                }
+            },
+            {
+                "Class": "UCanvasPanel",
+                "Children": [
+                    {
+                        "Class": "UBorder",
+                        "Children": [],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 56.0,
+                                "Z": 108.0,
+                                "W": 16.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Hero2D_Shadow_2",
+                            "ZOrder": 1,
+                            "bAutoSize": false,
+                            "BrushColor": {
+                                "R": 0.0,
+                                "G": 0.0,
+                                "B": 0.0,
+                                "A": 0.55
+                            },
+                            "Padding": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 0.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UBorder",
+                        "Children": [],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 114.0,
+                                "W": 114.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Hero2D_Frame_2",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "BrushColor": {
+                                "R": 0.85,
+                                "G": 0.88,
+                                "B": 0.95,
+                                "A": 1.0
+                            },
+                            "Padding": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 0.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UBorder",
+                        "Children": [],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 98.0,
+                                "W": 98.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Hero2D_Body_2",
+                            "ZOrder": 3,
+                            "bAutoSize": false,
+                            "BrushColor": {
+                                "R": 0.22,
+                                "G": 0.34,
+                                "B": 0.58,
+                                "A": 1.0
+                            },
+                            "Padding": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 0.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UImage",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 98.0,
+                                "W": 98.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 1,
+                            "WidgetName": "Hero2D_Portrait_2",
+                            "ZOrder": 4,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 1.0,
+                                "G": 1.0,
+                                "B": 1.0,
+                                "A": 1.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 96.0,
+                                "W": 30.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Hero2D_ShapeTag_2",
+                            "ZOrder": 5,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.96,
+                                "G": 0.98,
+                                "B": 1.0,
+                                "A": 1.0
+                            },
+                            "FontPath": "Content/Fonts/Galmuri11.json",
+                            "FontSize": 18.0,
+                            "Justification": 1,
+                            "Text": "HERO"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 74.0,
+                                "Z": 150.0,
+                                "W": 26.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Hero2D_Name_2",
+                            "ZOrder": 6,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.92,
+                                "G": 0.94,
+                                "B": 0.98,
+                                "A": 1.0
+                            },
+                            "FontPath": "Content/Fonts/Galmuri11.json",
+                            "FontSize": 16.0,
+                            "Justification": 1,
+                            "Text": "Hero2"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": -76.0,
+                                "Z": 100.0,
+                                "W": 26.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 1,
+                            "WidgetName": "Hero2D_TurnArrow_2",
+                            "ZOrder": 7,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 1.0,
+                                "G": 0.92,
+                                "B": 0.35,
+                                "A": 1.0
+                            },
+                            "FontPath": "Content/Fonts/Galmuri11.json",
+                            "FontSize": 15.0,
+                            "Justification": 1,
+                            "Text": "TURN"
+                        }
+                    }
+                ],
+                "Properties": {
+                    "AlignmentX": 0.5,
+                    "AlignmentY": 0.5,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "Offsets": {
+                        "X": 400.0,
+                        "Y": 495.0,
+                        "Z": 160.0,
+                        "W": 180.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "Hero2D_2",
+                    "ZOrder": 12,
+                    "bAutoSize": false
+                }
+            },
+            {
+                "Class": "UCanvasPanel",
+                "Children": [
+                    {
+                        "Class": "UBorder",
+                        "Children": [],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 56.0,
+                                "Z": 108.0,
+                                "W": 16.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Hero2D_Shadow_3",
+                            "ZOrder": 1,
+                            "bAutoSize": false,
+                            "BrushColor": {
+                                "R": 0.0,
+                                "G": 0.0,
+                                "B": 0.0,
+                                "A": 0.55
+                            },
+                            "Padding": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 0.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UBorder",
+                        "Children": [],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 114.0,
+                                "W": 114.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Hero2D_Frame_3",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "BrushColor": {
+                                "R": 0.85,
+                                "G": 0.88,
+                                "B": 0.95,
+                                "A": 1.0
+                            },
+                            "Padding": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 0.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UBorder",
+                        "Children": [],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 98.0,
+                                "W": 98.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Hero2D_Body_3",
+                            "ZOrder": 3,
+                            "bAutoSize": false,
+                            "BrushColor": {
+                                "R": 0.22,
+                                "G": 0.34,
+                                "B": 0.58,
+                                "A": 1.0
+                            },
+                            "Padding": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 0.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UImage",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 98.0,
+                                "W": 98.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 1,
+                            "WidgetName": "Hero2D_Portrait_3",
+                            "ZOrder": 4,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 1.0,
+                                "G": 1.0,
+                                "B": 1.0,
+                                "A": 1.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 96.0,
+                                "W": 30.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Hero2D_ShapeTag_3",
+                            "ZOrder": 5,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.96,
+                                "G": 0.98,
+                                "B": 1.0,
+                                "A": 1.0
+                            },
+                            "FontPath": "Content/Fonts/Galmuri11.json",
+                            "FontSize": 18.0,
+                            "Justification": 1,
+                            "Text": "HERO"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 74.0,
+                                "Z": 150.0,
+                                "W": 26.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Hero2D_Name_3",
+                            "ZOrder": 6,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 0.92,
+                                "G": 0.94,
+                                "B": 0.98,
+                                "A": 1.0
+                            },
+                            "FontPath": "Content/Fonts/Galmuri11.json",
+                            "FontSize": 16.0,
+                            "Justification": 1,
+                            "Text": "Hero3"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": -76.0,
+                                "Z": 100.0,
+                                "W": 26.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 1,
+                            "WidgetName": "Hero2D_TurnArrow_3",
+                            "ZOrder": 7,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 1.0,
+                                "G": 0.92,
+                                "B": 0.35,
+                                "A": 1.0
+                            },
+                            "FontPath": "Content/Fonts/Galmuri11.json",
+                            "FontSize": 15.0,
+                            "Justification": 1,
+                            "Text": "TURN"
+                        }
+                    }
+                ],
+                "Properties": {
+                    "AlignmentX": 0.5,
+                    "AlignmentY": 0.5,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "Offsets": {
+                        "X": 320.0,
+                        "Y": 635.0,
+                        "Z": 160.0,
+                        "W": 180.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "Hero2D_3",
+                    "ZOrder": 13,
+                    "bAutoSize": false
+                }
+            },
+            {
+                "Class": "UCanvasPanel",
+                "Children": [
+                    {
+                        "Class": "UBorder",
+                        "Children": [],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 68.0,
+                                "Z": 130.0,
+                                "W": 18.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Enemy2D_Shadow_1",
+                            "ZOrder": 1,
+                            "bAutoSize": false,
+                            "BrushColor": {
+                                "R": 0.0,
+                                "G": 0.0,
+                                "B": 0.0,
+                                "A": 0.55
+                            },
+                            "Padding": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 0.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UBorder",
+                        "Children": [],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 128.0,
+                                "W": 128.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Enemy2D_Frame_1",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "BrushColor": {
+                                "R": 0.92,
+                                "G": 0.32,
+                                "B": 0.32,
+                                "A": 1.0
+                            },
+                            "Padding": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 0.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UBorder",
+                        "Children": [],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 112.0,
+                                "W": 112.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Enemy2D_Body_1",
+                            "ZOrder": 3,
+                            "bAutoSize": false,
+                            "BrushColor": {
+                                "R": 0.34,
+                                "G": 0.12,
+                                "B": 0.16,
+                                "A": 1.0
+                            },
+                            "Padding": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 0.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UImage",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 92.0,
+                                "W": 92.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 1,
+                            "WidgetName": "Enemy2D_Emblem_1",
+                            "ZOrder": 4,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 1.0,
+                                "G": 0.55,
+                                "B": 0.55,
+                                "A": 1.0
+                            },
+                            "TexturePath": "Content/UI/JRPG/Textures/T_UI_ApDiamond.png"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 110.0,
+                                "W": 34.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Enemy2D_Glyph_1",
+                            "ZOrder": 5,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 1.0,
+                                "G": 0.9,
+                                "B": 0.9,
+                                "A": 1.0
+                            },
+                            "FontPath": "Content/Fonts/Galmuri11.json",
+                            "FontSize": 18.0,
+                            "Justification": 1,
+                            "Text": "ENEMY"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 86.0,
+                                "Z": 220.0,
+                                "W": 26.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Enemy2D_Name_1",
+                            "ZOrder": 6,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 1.0,
+                                "G": 0.86,
+                                "B": 0.86,
+                                "A": 1.0
+                            },
+                            "FontPath": "Content/Fonts/Galmuri11.json",
+                            "FontSize": 16.0,
+                            "Justification": 1,
+                            "Text": "Enemy1"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": -96.0,
+                                "Y": 0.0,
+                                "Z": 44.0,
+                                "W": 30.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 1,
+                            "WidgetName": "Enemy2D_TargetArrow_1",
+                            "ZOrder": 7,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 1.0,
+                                "G": 0.92,
+                                "B": 0.32,
+                                "A": 1.0
+                            },
+                            "FontPath": "Content/Fonts/Galmuri11.json",
+                            "FontSize": 22.0,
+                            "Justification": 1,
+                            "Text": ">"
+                        }
+                    }
+                ],
+                "Properties": {
+                    "AlignmentX": 0.5,
+                    "AlignmentY": 0.5,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "Offsets": {
+                        "X": 1540.0,
+                        "Y": 355.0,
+                        "Z": 220.0,
+                        "W": 200.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "Enemy2D_1",
+                    "ZOrder": 11,
+                    "bAutoSize": false
+                }
+            },
+            {
+                "Class": "UCanvasPanel",
+                "Children": [
+                    {
+                        "Class": "UBorder",
+                        "Children": [],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 68.0,
+                                "Z": 130.0,
+                                "W": 18.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Enemy2D_Shadow_2",
+                            "ZOrder": 1,
+                            "bAutoSize": false,
+                            "BrushColor": {
+                                "R": 0.0,
+                                "G": 0.0,
+                                "B": 0.0,
+                                "A": 0.55
+                            },
+                            "Padding": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 0.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UBorder",
+                        "Children": [],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 128.0,
+                                "W": 128.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Enemy2D_Frame_2",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "BrushColor": {
+                                "R": 0.92,
+                                "G": 0.32,
+                                "B": 0.32,
+                                "A": 1.0
+                            },
+                            "Padding": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 0.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UBorder",
+                        "Children": [],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 112.0,
+                                "W": 112.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Enemy2D_Body_2",
+                            "ZOrder": 3,
+                            "bAutoSize": false,
+                            "BrushColor": {
+                                "R": 0.34,
+                                "G": 0.12,
+                                "B": 0.16,
+                                "A": 1.0
+                            },
+                            "Padding": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 0.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UImage",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 92.0,
+                                "W": 92.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 1,
+                            "WidgetName": "Enemy2D_Emblem_2",
+                            "ZOrder": 4,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 1.0,
+                                "G": 0.55,
+                                "B": 0.55,
+                                "A": 1.0
+                            },
+                            "TexturePath": "Content/UI/JRPG/Textures/T_UI_ApDiamond.png"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 110.0,
+                                "W": 34.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Enemy2D_Glyph_2",
+                            "ZOrder": 5,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 1.0,
+                                "G": 0.9,
+                                "B": 0.9,
+                                "A": 1.0
+                            },
+                            "FontPath": "Content/Fonts/Galmuri11.json",
+                            "FontSize": 18.0,
+                            "Justification": 1,
+                            "Text": "ENEMY"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 86.0,
+                                "Z": 220.0,
+                                "W": 26.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Enemy2D_Name_2",
+                            "ZOrder": 6,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 1.0,
+                                "G": 0.86,
+                                "B": 0.86,
+                                "A": 1.0
+                            },
+                            "FontPath": "Content/Fonts/Galmuri11.json",
+                            "FontSize": 16.0,
+                            "Justification": 1,
+                            "Text": "Enemy2"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": -96.0,
+                                "Y": 0.0,
+                                "Z": 44.0,
+                                "W": 30.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 1,
+                            "WidgetName": "Enemy2D_TargetArrow_2",
+                            "ZOrder": 7,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 1.0,
+                                "G": 0.92,
+                                "B": 0.32,
+                                "A": 1.0
+                            },
+                            "FontPath": "Content/Fonts/Galmuri11.json",
+                            "FontSize": 22.0,
+                            "Justification": 1,
+                            "Text": ">"
+                        }
+                    }
+                ],
+                "Properties": {
+                    "AlignmentX": 0.5,
+                    "AlignmentY": 0.5,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "Offsets": {
+                        "X": 1440.0,
+                        "Y": 495.0,
+                        "Z": 220.0,
+                        "W": 200.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "Enemy2D_2",
+                    "ZOrder": 12,
+                    "bAutoSize": false
+                }
+            },
+            {
+                "Class": "UCanvasPanel",
+                "Children": [
+                    {
+                        "Class": "UBorder",
+                        "Children": [],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 68.0,
+                                "Z": 130.0,
+                                "W": 18.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Enemy2D_Shadow_3",
+                            "ZOrder": 1,
+                            "bAutoSize": false,
+                            "BrushColor": {
+                                "R": 0.0,
+                                "G": 0.0,
+                                "B": 0.0,
+                                "A": 0.55
+                            },
+                            "Padding": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 0.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UBorder",
+                        "Children": [],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 128.0,
+                                "W": 128.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Enemy2D_Frame_3",
+                            "ZOrder": 2,
+                            "bAutoSize": false,
+                            "BrushColor": {
+                                "R": 0.92,
+                                "G": 0.32,
+                                "B": 0.32,
+                                "A": 1.0
+                            },
+                            "Padding": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 0.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UBorder",
+                        "Children": [],
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 112.0,
+                                "W": 112.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Enemy2D_Body_3",
+                            "ZOrder": 3,
+                            "bAutoSize": false,
+                            "BrushColor": {
+                                "R": 0.34,
+                                "G": 0.12,
+                                "B": 0.16,
+                                "A": 1.0
+                            },
+                            "Padding": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 0.0,
+                                "W": 0.0
+                            },
+                            "TexturePath": ""
+                        }
+                    },
+                    {
+                        "Class": "UImage",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 92.0,
+                                "W": 92.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 1,
+                            "WidgetName": "Enemy2D_Emblem_3",
+                            "ZOrder": 4,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 1.0,
+                                "G": 0.55,
+                                "B": 0.55,
+                                "A": 1.0
+                            },
+                            "TexturePath": "Content/UI/JRPG/Textures/T_UI_ApDiamond.png"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 0.0,
+                                "Z": 110.0,
+                                "W": 34.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Enemy2D_Glyph_3",
+                            "ZOrder": 5,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 1.0,
+                                "G": 0.9,
+                                "B": 0.9,
+                                "A": 1.0
+                            },
+                            "FontPath": "Content/Fonts/Galmuri11.json",
+                            "FontSize": 18.0,
+                            "Justification": 1,
+                            "Text": "ENEMY"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": 0.0,
+                                "Y": 86.0,
+                                "Z": 220.0,
+                                "W": 26.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 3,
+                            "WidgetName": "Enemy2D_Name_3",
+                            "ZOrder": 6,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 1.0,
+                                "G": 0.86,
+                                "B": 0.86,
+                                "A": 1.0
+                            },
+                            "FontPath": "Content/Fonts/Galmuri11.json",
+                            "FontSize": 16.0,
+                            "Justification": 1,
+                            "Text": "Enemy3"
+                        }
+                    },
+                    {
+                        "Class": "UTextBlock",
+                        "Properties": {
+                            "AlignmentX": 0.5,
+                            "AlignmentY": 0.5,
+                            "Anchors": {
+                                "X": 0.5,
+                                "Y": 0.5,
+                                "Z": 0.5,
+                                "W": 0.5
+                            },
+                            "Offsets": {
+                                "X": -96.0,
+                                "Y": 0.0,
+                                "Z": 44.0,
+                                "W": 30.0
+                            },
+                            "RenderOpacity": 1.0,
+                            "Visibility": 1,
+                            "WidgetName": "Enemy2D_TargetArrow_3",
+                            "ZOrder": 7,
+                            "bAutoSize": false,
+                            "ColorAndOpacity": {
+                                "R": 1.0,
+                                "G": 0.92,
+                                "B": 0.32,
+                                "A": 1.0
+                            },
+                            "FontPath": "Content/Fonts/Galmuri11.json",
+                            "FontSize": 22.0,
+                            "Justification": 1,
+                            "Text": ">"
+                        }
+                    }
+                ],
+                "Properties": {
+                    "AlignmentX": 0.5,
+                    "AlignmentY": 0.5,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "Offsets": {
+                        "X": 1540.0,
+                        "Y": 635.0,
+                        "Z": 220.0,
+                        "W": 200.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "Enemy2D_3",
+                    "ZOrder": 13,
+                    "bAutoSize": false
+                }
+            },
+            {
+                "Class": "UBorder",
+                "Children": [],
+                "Properties": {
+                    "AlignmentX": 0.5,
+                    "AlignmentY": 0.5,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "Offsets": {
+                        "X": 960.0,
+                        "Y": 495.0,
+                        "Z": 220.0,
+                        "W": 14.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 1,
+                    "WidgetName": "Stage2D_SlashFx",
+                    "ZOrder": 20,
+                    "bAutoSize": false,
+                    "BrushColor": {
+                        "R": 0.95,
+                        "G": 0.98,
+                        "B": 1.0,
+                        "A": 0.95
+                    },
+                    "Padding": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "TexturePath": ""
+                }
+            },
+            {
+                "Class": "UBorder",
+                "Children": [],
+                "Properties": {
+                    "AlignmentX": 0.5,
+                    "AlignmentY": 0.5,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "Offsets": {
+                        "X": 480.0,
+                        "Y": 495.0,
+                        "Z": 22.0,
+                        "W": 130.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 1,
+                    "WidgetName": "Stage2D_GuardFx",
+                    "ZOrder": 20,
+                    "bAutoSize": false,
+                    "BrushColor": {
+                        "R": 1.0,
+                        "G": 0.92,
+                        "B": 0.42,
+                        "A": 0.95
+                    },
+                    "Padding": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "TexturePath": ""
+                }
+            },
+            {
+                "Class": "UBorder",
+                "Children": [],
+                "Properties": {
+                    "AlignmentX": 0.0,
+                    "AlignmentY": 0.0,
+                    "Anchors": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 1.0,
+                        "W": 1.0
+                    },
+                    "Offsets": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "RenderOpacity": 1.0,
+                    "Visibility": 3,
+                    "WidgetName": "Stage2D_HitFlash",
+                    "ZOrder": 25,
+                    "bAutoSize": false,
+                    "BrushColor": {
+                        "R": 1.0,
+                        "G": 1.0,
+                        "B": 1.0,
+                        "A": 0.0
+                    },
+                    "Padding": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0,
+                        "W": 0.0
+                    },
+                    "TexturePath": ""
+                }
+            }
+        ],
+        "Properties": {
+            "AlignmentX": 0.0,
+            "AlignmentY": 0.0,
+            "Anchors": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 1.0,
+                "W": 1.0
+            },
+            "Offsets": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 0.0
+            },
+            "RenderOpacity": 1.0,
+            "Visibility": 3,
+            "WidgetName": "Battle2DStageRoot",
+            "ZOrder": 0,
+            "bAutoSize": false
+        }
+    }
+}

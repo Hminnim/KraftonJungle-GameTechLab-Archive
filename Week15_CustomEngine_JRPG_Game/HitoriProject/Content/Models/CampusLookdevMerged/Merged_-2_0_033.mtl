@@ -1,0 +1,82 @@
+newmtl M1
+Kd 1.0 1.0 1.0
+d 1.0
+map_Kd ../CampusSurvey/B1_Coursed_Stone.png
+newmtl M2
+Kd 1.0 1.0 1.0
+d 1.0
+map_Kd ../CampusSurvey/B1_Square_Paving.png
+newmtl M3
+Kd 0.892 0.9082 0.8701
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M4
+Kd 0.9111 0.923 0.8793
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M5
+Kd 0.8842 0.9019 0.868
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M6
+Kd 0.8708 0.8934 0.8652
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M7
+Kd 0.9033 0.9118 0.8729
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M8
+Kd 0.892 0.9104 0.8793
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M9
+Kd 0.3216 0.3569 0.349
+d 1
+map_Kd ../CampusSurvey/Finishes/Metal.png
+newmtl M10
+Kd 1.0 1.0 1.0
+d 1.0
+map_Kd ../CampusSurvey/Upper_Court_Stone.png
+newmtl M11
+Kd 0.7255 0.4157 0.2392
+d 1
+map_Kd ../CampusSurvey/Finishes/Metal.png
+newmtl M12
+Kd 0.2549 0.2941 0.3137
+d 1
+map_Kd ../CampusSurvey/Finishes/Metal.png
+newmtl M13
+Kd 0.7608 0.7608 0.7255
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M14
+Kd 0.5961 0.5961 0.5961
+d 1
+map_Kd ../CampusSurvey/Finishes/Metal.png
+newmtl M15
+Kd 0.349 0.3804 0.3804
+d 1
+map_Kd ../CampusSurvey/Finishes/CoatedMetal.png
+newmtl M16
+Kd 0.8353 0.8157 0.7608
+d 1
+map_Kd ../CampusSurvey/Finishes/Plaster.png
+newmtl M17
+Kd 0.3373 0.3882 0.4275
+d 1
+map_Kd ../CampusSurvey/Finishes/Metal.png
+newmtl M18
+Kd 0.8745 0.8706 0.8392
+d 1
+map_Kd ../CampusSurvey/Finishes/Plaster.png
+newmtl M19
+Kd 0.8588 0.8667 0.8392
+d 1
+map_Kd ../CampusSurvey/Finishes/Plaster.png

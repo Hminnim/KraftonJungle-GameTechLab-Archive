@@ -1,0 +1,171 @@
+newmtl M1
+Kd 0.7529 0.7137 0.6314
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M2
+Kd 1.0 1.0 1.0
+d 1
+map_Kd ../../Terrain/wild-meadow-grass_1k_color.jpg
+map_bump ../../Terrain/wild-meadow-grass_1k_normaldx.jpg
+newmtl M3
+Kd 1.0 1.0 1.0
+d 1.0
+map_Kd ../CampusSurvey/Arrival_Apron_Granite.png
+newmtl M4
+Kd 0.2039 0.2196 0.2353
+d 1
+map_Kd ../CampusSurvey/Finishes/Metal.png
+newmtl M5
+Kd 0.2941 0.3098 0.3333
+d 1
+map_Kd ../CampusSurvey/Finishes/Metal.png
+newmtl M6
+Kd 0.892 0.9082 0.8701
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M7
+Kd 0.8842 0.9019 0.868
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M8
+Kd 0.8708 0.8934 0.8652
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M9
+Kd 0.9033 0.9118 0.8729
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M10
+Kd 0.892 0.9104 0.8793
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M11
+Kd 0.892 0.9082 0.8701
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M12
+Kd 0.8892 0.8807 0.8701
+d 1
+map_Kd ../../Materials/oak-bark_1k_color.jpg
+map_bump ../../Materials/oak-bark_1k_normaldx.jpg
+newmtl M13
+Kd 0.8941 0.8856 0.8751
+d 1
+map_Kd ../../Materials/oak-bark_1k_color.jpg
+map_bump ../../Materials/oak-bark_1k_normaldx.jpg
+newmtl M14
+Kd 0.9111 0.923 0.8793
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M15
+Kd 0.8708 0.8934 0.8652
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M16
+Kd 0.9033 0.9118 0.8729
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M17
+Kd 0.892 0.9104 0.8793
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M18
+Kd 0.892 0.9082 0.8701
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M19
+Kd 0.9111 0.923 0.8793
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M20
+Kd 0.8842 0.9019 0.868
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M21
+Kd 0.9033 0.9118 0.8729
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M22
+Kd 0.892 0.9104 0.8793
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M23
+Kd 0.892 0.9082 0.8701
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M24
+Kd 0.9111 0.923 0.8793
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M25
+Kd 0.8842 0.9019 0.868
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M26
+Kd 0.9111 0.923 0.8793
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M27
+Kd 0.8708 0.8934 0.8652
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M28
+Kd 0.9033 0.9118 0.8729
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M29
+Kd 0.892 0.9082 0.8701
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M30
+Kd 0.9111 0.923 0.8793
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M31
+Kd 0.892 0.9104 0.8793
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M32
+Kd 0.9111 0.923 0.8793
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M33
+Kd 0.8842 0.9019 0.868
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M34
+Kd 0.9033 0.9118 0.8729
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg
+newmtl M35
+Kd 0.892 0.9104 0.8793
+d 1
+map_Kd ../../Materials/green-tree-leaves_1k_color.jpg
+map_bump ../../Materials/green-tree-leaves_1k_normaldx.jpg

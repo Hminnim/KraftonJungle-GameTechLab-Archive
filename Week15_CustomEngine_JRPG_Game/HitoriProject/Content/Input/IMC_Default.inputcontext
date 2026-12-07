@@ -1,0 +1,18 @@
+{
+    "Mappings": [
+        { "Action": "Content/Input/IA_Move.inputaction", "Key": "W", "Modifiers": [ { "Type": "SwizzleAxis", "Order": "YXZ" } ] },
+        { "Action": "Content/Input/IA_Move.inputaction", "Key": "S", "Modifiers": [ { "Type": "SwizzleAxis", "Order": "YXZ" }, { "Type": "Negate" } ] },
+        { "Action": "Content/Input/IA_Move.inputaction", "Key": "D" },
+        { "Action": "Content/Input/IA_Move.inputaction", "Key": "A", "Modifiers": [ { "Type": "Negate" } ] },
+        { "Action": "Content/Input/IA_Move.inputaction", "Key": "Gamepad_LeftY", "Modifiers": [ { "Type": "SwizzleAxis", "Order": "YXZ" } ] },
+        { "Action": "Content/Input/IA_Move.inputaction", "Key": "Gamepad_LeftX" },
+        { "Action": "Content/Input/IA_Move.inputaction", "Key": "Gamepad_DPad_Up", "Modifiers": [ { "Type": "SwizzleAxis", "Order": "YXZ" } ] },
+        { "Action": "Content/Input/IA_Move.inputaction", "Key": "Gamepad_DPad_Down", "Modifiers": [ { "Type": "SwizzleAxis", "Order": "YXZ" }, { "Type": "Negate" } ] },
+        { "Action": "Content/Input/IA_Move.inputaction", "Key": "Gamepad_DPad_Right" },
+        { "Action": "Content/Input/IA_Move.inputaction", "Key": "Gamepad_DPad_Left", "Modifiers": [ { "Type": "Negate" } ] },
+        { "Action": "Content/Input/IA_Look.inputaction", "Key": "MouseX", "Modifiers": [ { "Type": "Scale", "Scalar": 0.1 } ] },
+        { "Action": "Content/Input/IA_Look.inputaction", "Key": "MouseY", "Modifiers": [ { "Type": "SwizzleAxis", "Order": "YXZ" }, { "Type": "Scale", "Scalar": 0.1 } ] },
+        { "Action": "Content/Input/IA_Look.inputaction", "Key": "Gamepad_RightX", "Modifiers": [ { "Type": "Scale", "Scalar": 2.5 } ] },
+        { "Action": "Content/Input/IA_Look.inputaction", "Key": "Gamepad_RightY", "Modifiers": [ { "Type": "SwizzleAxis", "Order": "YXZ" }, { "Type": "Scale", "Scalar": -2.0 } ] }
+    ]
+}

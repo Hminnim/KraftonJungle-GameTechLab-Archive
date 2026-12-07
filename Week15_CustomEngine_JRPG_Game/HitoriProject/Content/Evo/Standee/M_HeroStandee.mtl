@@ -1,0 +1,4 @@
+newmtl M_HeroStandee
+Kd 1.0 1.0 1.0
+d 0.99
+map_Kd ../../UI/JRPG/Sprites/T_Sprite2D_junwon_idle1.png

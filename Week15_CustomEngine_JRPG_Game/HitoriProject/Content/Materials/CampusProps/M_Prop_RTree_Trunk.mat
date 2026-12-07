@@ -1,0 +1,36 @@
+{
+  "Properties": {
+    "bRenderBeforeDOF": false,
+    "bTwoSided": false
+  },
+  "MaterialDomain": "Surface",
+  "BlendMode": "Opaque",
+  "ShadingModel": "DefaultLit",
+  "BaseColor": {
+    "X": 1,
+    "Y": 1,
+    "Z": 1,
+    "W": 1
+  },
+  "SpecularColor": {
+    "X": 1,
+    "Y": 1,
+    "Z": 1
+  },
+  "Shininess": 12,
+  "UVScrollSpeed": {
+    "X": 0,
+    "Y": 0
+  },
+  "FlipNormalY": true,
+  "Metallic": 0.0,
+  "Roughness": 0.88,
+  "EmissiveIntensity": 0.0,
+  "SamplerState": "LinearWrap",
+  "BlendState": "Opaque",
+  "PSOType": 0,
+  "Textures": [
+    "Content/Models/CampusProps/Textures/T_Prop_RTree_Trunk_BC.jpg",
+    "Content/Models/CampusProps/Textures/T_Prop_RTree_Trunk_N.jpg"
+  ]
+}

@@ -1,0 +1,148 @@
+newmtl M1
+Kd 0.7373 0.7216 0.6824
+d 1
+map_Kd ../CampusSurvey/Finishes/Stone.png
+newmtl M2
+Kd 0.851 0.8392 0.7882
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M3
+Kd 0.8588 0.8549 0.8157
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M4
+Kd 0.8471 0.8627 0.8784
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M5
+Kd 0.7608 0.7608 0.7255
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M6
+Kd 0.7255 0.7059 0.6549
+d 1
+map_Kd ../CampusSurvey/Finishes/Stone.png
+newmtl M7
+Kd 0.8196 0.7098 0.5647
+d 1
+map_Kd ../CampusSurvey/Finishes/Wood.png
+newmtl M8
+Kd 0.6824 0.5333 0.3922
+d 1
+map_Kd ../CampusSurvey/Finishes/Wood.png
+newmtl M9
+Kd 0.7255 0.7059 0.6549
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M10
+Kd 0.7216 0.5961 0.451
+d 1
+map_Kd ../CampusSurvey/Finishes/Wood.png
+newmtl M11
+Kd 0.851 0.8353 0.7922
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M12
+Kd 0.2 0.2353 0.251
+d 1
+map_Kd ../CampusSurvey/Finishes/Metal.png
+newmtl M13
+Kd 0.2549 0.2941 0.3137
+d 1
+map_Kd ../CampusSurvey/Finishes/Metal.png
+newmtl M14
+Kd 0.8 0.8196 0.8314
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M15
+Kd 0.7451 0.6431 0.502
+d 1
+map_Kd ../CampusSurvey/Finishes/Wood.png
+newmtl M16
+Kd 0.9373 0.8941 0.7882
+d 1
+map_Kd ../CampusSurvey/Finishes/Paint.png
+newmtl M17
+Kd 0.498 0.4235 0.3373
+d 1
+map_Kd ../CampusSurvey/Finishes/Paint.png
+newmtl M18
+Kd 0.7843 0.4824 0.2863
+d 1
+map_Kd ../CampusSurvey/Finishes/CoatedMetal.png
+newmtl M19
+Kd 0.6235 0.349 0.2078
+d 1
+map_Kd ../CampusSurvey/Finishes/CoatedMetal.png
+newmtl M20
+Kd 0.5961 0.5961 0.5961
+d 1
+map_Kd ../CampusSurvey/Finishes/Metal.png
+newmtl M21
+Kd 0.8588 0.8549 0.8157
+d 1
+map_Kd ../../Materials/tile.jpg
+newmtl M22
+Kd 0.8 0.8196 0.8314
+d 1
+map_Kd ../CampusSurvey/Finishes/CoatedMetal.png
+newmtl M23
+Kd 0.349 0.3804 0.3804
+d 1
+map_Kd ../CampusSurvey/Finishes/CoatedMetal.png
+newmtl M24
+Kd 0.7255 0.7451 0.7059
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M25
+Kd 0.8078 0.7333 0.6431
+d 1
+map_Kd ../CampusSurvey/Finishes/Plaster.png
+newmtl M26
+Kd 0.6706 0.6824 0.651
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M27
+Kd 0.3412 0.3608 0.3451
+d 1
+map_Kd ../CampusSurvey/Finishes/Metal.png
+newmtl M28
+Kd 0.6667 0.6549 0.6118
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M29
+Kd 0.6627 0.6667 0.6353
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M30
+Kd 0.2235 0.2471 0.2353
+d 1
+map_Kd ../CampusSurvey/Finishes/Metal.png
+newmtl M31
+Kd 0.8353 0.8157 0.7608
+d 1
+map_Kd ../CampusSurvey/Finishes/Plaster.png
+newmtl M32
+Kd 0.3294 0.3804 0.4196
+d 1
+map_Kd ../CampusSurvey/Finishes/Metal.png
+newmtl M33
+Kd 0.2706 0.3098 0.3529
+d 1
+map_Kd ../CampusSurvey/Finishes/Metal.png
+newmtl M34
+Kd 0.8745 0.8706 0.8392
+d 1
+map_Kd ../CampusSurvey/Finishes/Plaster.png
+newmtl M35
+Kd 0.3373 0.3882 0.4275
+d 1
+map_Kd ../CampusSurvey/Finishes/Metal.png
+newmtl M36
+Kd 0.8588 0.8667 0.8392
+d 1
+map_Kd ../CampusSurvey/Finishes/Plaster.png
+newmtl M37
+Kd 0.651 0.6667 0.6314
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg

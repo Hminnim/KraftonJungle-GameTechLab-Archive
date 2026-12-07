@@ -1,0 +1,1522 @@
+{
+    "Properties": {},
+    "Version": 1,
+    "Emitters": [
+        {
+            "Properties": {
+                "EmitterName": "EclipseOuterHalo"
+            },
+            "LODLevels": [
+                {
+                    "Properties": {},
+                    "Level": 0,
+                    "Enabled": true,
+                    "Required": {
+                        "Class": "UParticleModuleRequired",
+                        "Object": {
+                            "Properties": {
+                                "bEnabled": true,
+                                "SubImagesVertical": 1,
+                                "SubImagesHorizontal": 1,
+                                "bAdditive": true,
+                                "bUseLocalSpace": true,
+                                "EmitterLoops": 0,
+                                "EmitterDuration": 4.0,
+                                "SortMode": 2,
+                                "ScreenAlignment": 0,
+                                "Texture": "Evo/Effects/LightningMagic/T_SoftGlow.png"
+                            },
+                            "Curves": {}
+                        }
+                    },
+                    "TypeData": {
+                        "Class": ""
+                    },
+                    "Modules": [
+                        {
+                            "Class": "UParticleModuleSpawn",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Rate": 2.0
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLifetime",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Lifetime": {
+                                        "Type": "Uniform",
+                                        "Min": 2.4,
+                                        "Max": 3.0
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLocation",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartLocation": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": -0.1,
+                                            "Y": -0.1,
+                                            "Z": -0.1
+                                        },
+                                        "Max": {
+                                            "X": 0.1,
+                                            "Y": 0.1,
+                                            "Z": 0.1
+                                        },
+                                        "LockedAxes": "EDVLF_None"
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleVelocity",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartVelocity": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": 0,
+                                            "Y": 0,
+                                            "Z": 0
+                                        },
+                                        "Max": {
+                                            "X": 0,
+                                            "Y": 0,
+                                            "Z": 0
+                                        },
+                                        "LockedAxes": "EDVLF_None"
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleSize",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartSize": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": 22.0,
+                                            "Y": 22.0,
+                                            "Z": 22.0
+                                        },
+                                        "Max": {
+                                            "X": 26.0,
+                                            "Y": 26.0,
+                                            "Z": 26.0
+                                        },
+                                        "LockedAxes": "EDVLF_XYZ"
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleSizeByLife",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "LifeMultiplier": {
+                                        "Type": "Curve"
+                                    }
+                                },
+                                "Curves": {
+                                    "LifeMultiplier": {
+                                        "X": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 0.94,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 1.06,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 0.96,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ],
+                                        "Y": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 0.94,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 1.06,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 0.96,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ],
+                                        "Z": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 0.94,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 1.06,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 0.96,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ]
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleRotation",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartRotation": {
+                                        "Type": "Uniform",
+                                        "Min": 0,
+                                        "Max": 1
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleRotationRate",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartRotationRate": {
+                                        "Type": "Uniform",
+                                        "Min": -0.05,
+                                        "Max": 0.05
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleColorOverLife",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "ColorOverLife": {
+                                        "Type": "Curve"
+                                    },
+                                    "AlphaOverLife": {
+                                        "Type": "Curve"
+                                    }
+                                },
+                                "Curves": {
+                                    "ColorOverLife": {
+                                        "X": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 1.0,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 1.0,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 1.0,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ],
+                                        "Y": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 0.86,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 0.78,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 0.84,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ],
+                                        "Z": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 0.45,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 0.32,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 0.4,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ]
+                                    },
+                                    "AlphaOverLife": [
+                                        {
+                                            "T": 0.0,
+                                            "V": 0.0,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 0.35,
+                                            "V": 0.3,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 0.7,
+                                            "V": 0.26,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 1.0,
+                                            "V": 0.0,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "Properties": {
+                "EmitterName": "EclipseCoronaRing"
+            },
+            "LODLevels": [
+                {
+                    "Properties": {},
+                    "Level": 0,
+                    "Enabled": true,
+                    "Required": {
+                        "Class": "UParticleModuleRequired",
+                        "Object": {
+                            "Properties": {
+                                "bEnabled": true,
+                                "SubImagesVertical": 1,
+                                "SubImagesHorizontal": 1,
+                                "bAdditive": true,
+                                "bUseLocalSpace": true,
+                                "EmitterLoops": 0,
+                                "EmitterDuration": 4.0,
+                                "SortMode": 2,
+                                "ScreenAlignment": 0,
+                                "Texture": "Evo/Effects/Evolution/T_EvoRing.png"
+                            },
+                            "Curves": {}
+                        }
+                    },
+                    "TypeData": {
+                        "Class": ""
+                    },
+                    "Modules": [
+                        {
+                            "Class": "UParticleModuleSpawn",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Rate": 3.0
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLifetime",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Lifetime": {
+                                        "Type": "Uniform",
+                                        "Min": 1.8,
+                                        "Max": 2.2
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLocation",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartLocation": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": -0.05,
+                                            "Y": -0.05,
+                                            "Z": -0.05
+                                        },
+                                        "Max": {
+                                            "X": 0.05,
+                                            "Y": 0.05,
+                                            "Z": 0.05
+                                        },
+                                        "LockedAxes": "EDVLF_None"
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleVelocity",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartVelocity": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": 0,
+                                            "Y": 0,
+                                            "Z": 0
+                                        },
+                                        "Max": {
+                                            "X": 0,
+                                            "Y": 0,
+                                            "Z": 0
+                                        },
+                                        "LockedAxes": "EDVLF_None"
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleSize",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartSize": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": 10.2,
+                                            "Y": 10.2,
+                                            "Z": 10.2
+                                        },
+                                        "Max": {
+                                            "X": 10.8,
+                                            "Y": 10.8,
+                                            "Z": 10.8
+                                        },
+                                        "LockedAxes": "EDVLF_XYZ"
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleSizeByLife",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "LifeMultiplier": {
+                                        "Type": "Curve"
+                                    }
+                                },
+                                "Curves": {
+                                    "LifeMultiplier": {
+                                        "X": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 0.98,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 1.02,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 0.99,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ],
+                                        "Y": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 0.98,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 1.02,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 0.99,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ],
+                                        "Z": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 0.98,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 1.02,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 0.99,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ]
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleRotation",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartRotation": {
+                                        "Type": "Uniform",
+                                        "Min": 0,
+                                        "Max": 1
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleRotationRate",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartRotationRate": {
+                                        "Type": "Uniform",
+                                        "Min": -0.12,
+                                        "Max": 0.12
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleColorOverLife",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "ColorOverLife": {
+                                        "Type": "Curve"
+                                    },
+                                    "AlphaOverLife": {
+                                        "Type": "Curve"
+                                    }
+                                },
+                                "Curves": {
+                                    "ColorOverLife": {
+                                        "X": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 1.0,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 1.0,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 1.0,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ],
+                                        "Y": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 0.98,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 0.9,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 0.96,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ],
+                                        "Z": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 0.86,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 0.58,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 0.8,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ]
+                                    },
+                                    "AlphaOverLife": [
+                                        {
+                                            "T": 0.0,
+                                            "V": 0.0,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 0.25,
+                                            "V": 0.92,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 0.75,
+                                            "V": 0.88,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 1.0,
+                                            "V": 0.0,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "Properties": {
+                "EmitterName": "EclipseMidBloom"
+            },
+            "LODLevels": [
+                {
+                    "Properties": {},
+                    "Level": 0,
+                    "Enabled": true,
+                    "Required": {
+                        "Class": "UParticleModuleRequired",
+                        "Object": {
+                            "Properties": {
+                                "bEnabled": true,
+                                "SubImagesVertical": 1,
+                                "SubImagesHorizontal": 1,
+                                "bAdditive": true,
+                                "bUseLocalSpace": true,
+                                "EmitterLoops": 0,
+                                "EmitterDuration": 4.0,
+                                "SortMode": 2,
+                                "ScreenAlignment": 0,
+                                "Texture": "Evo/Effects/Common/T_VFX_Glow.png"
+                            },
+                            "Curves": {}
+                        }
+                    },
+                    "TypeData": {
+                        "Class": ""
+                    },
+                    "Modules": [
+                        {
+                            "Class": "UParticleModuleSpawn",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Rate": 2.5
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLifetime",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Lifetime": {
+                                        "Type": "Uniform",
+                                        "Min": 2.0,
+                                        "Max": 2.5
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLocation",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartLocation": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": -0.15,
+                                            "Y": -0.15,
+                                            "Z": -0.15
+                                        },
+                                        "Max": {
+                                            "X": 0.15,
+                                            "Y": 0.15,
+                                            "Z": 0.15
+                                        },
+                                        "LockedAxes": "EDVLF_None"
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleVelocity",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartVelocity": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": 0,
+                                            "Y": 0,
+                                            "Z": 0
+                                        },
+                                        "Max": {
+                                            "X": 0,
+                                            "Y": 0,
+                                            "Z": 0
+                                        },
+                                        "LockedAxes": "EDVLF_None"
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleSize",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartSize": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": 14.5,
+                                            "Y": 14.5,
+                                            "Z": 14.5
+                                        },
+                                        "Max": {
+                                            "X": 16.5,
+                                            "Y": 16.5,
+                                            "Z": 16.5
+                                        },
+                                        "LockedAxes": "EDVLF_XYZ"
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleSizeByLife",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "LifeMultiplier": {
+                                        "Type": "Curve"
+                                    }
+                                },
+                                "Curves": {
+                                    "LifeMultiplier": {
+                                        "X": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 0.95,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 1.05,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 0.95,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ],
+                                        "Y": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 0.95,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 1.05,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 0.95,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ],
+                                        "Z": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 0.95,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 1.05,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 0.95,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ]
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleRotation",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartRotation": {
+                                        "Type": "Uniform",
+                                        "Min": 0,
+                                        "Max": 1
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleRotationRate",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartRotationRate": {
+                                        "Type": "Uniform",
+                                        "Min": -0.08,
+                                        "Max": 0.08
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleColorOverLife",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "ColorOverLife": {
+                                        "Type": "Curve"
+                                    },
+                                    "AlphaOverLife": {
+                                        "Type": "Curve"
+                                    }
+                                },
+                                "Curves": {
+                                    "ColorOverLife": {
+                                        "X": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 1.0,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 1.0,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 1.0,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ],
+                                        "Y": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 0.94,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 0.84,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 0.9,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ],
+                                        "Z": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 0.7,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 0.44,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 0.6,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ]
+                                    },
+                                    "AlphaOverLife": [
+                                        {
+                                            "T": 0.0,
+                                            "V": 0.0,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 0.3,
+                                            "V": 0.36,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 0.7,
+                                            "V": 0.32,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 1.0,
+                                            "V": 0.0,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "Properties": {
+                "EmitterName": "EclipseDiamondFlare"
+            },
+            "LODLevels": [
+                {
+                    "Properties": {},
+                    "Level": 0,
+                    "Enabled": true,
+                    "Required": {
+                        "Class": "UParticleModuleRequired",
+                        "Object": {
+                            "Properties": {
+                                "bEnabled": true,
+                                "SubImagesVertical": 1,
+                                "SubImagesHorizontal": 1,
+                                "bAdditive": true,
+                                "bUseLocalSpace": true,
+                                "EmitterLoops": 0,
+                                "EmitterDuration": 4.0,
+                                "SortMode": 2,
+                                "ScreenAlignment": 0,
+                                "Texture": "Evo/Effects/Evolution/T_EvoStar.png"
+                            },
+                            "Curves": {}
+                        }
+                    },
+                    "TypeData": {
+                        "Class": ""
+                    },
+                    "Modules": [
+                        {
+                            "Class": "UParticleModuleSpawn",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Rate": 2.2
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLifetime",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "Lifetime": {
+                                        "Type": "Uniform",
+                                        "Min": 1.6,
+                                        "Max": 2.2
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleLocation",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartLocation": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": -0.2,
+                                            "Y": 2.4,
+                                            "Z": 2.2
+                                        },
+                                        "Max": {
+                                            "X": 0.2,
+                                            "Y": 2.8,
+                                            "Z": 2.6
+                                        },
+                                        "LockedAxes": "EDVLF_None"
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleVelocity",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartVelocity": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": 0,
+                                            "Y": 0,
+                                            "Z": 0
+                                        },
+                                        "Max": {
+                                            "X": 0,
+                                            "Y": 0,
+                                            "Z": 0
+                                        },
+                                        "LockedAxes": "EDVLF_None"
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleSize",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartSize": {
+                                        "Type": "Uniform",
+                                        "Min": {
+                                            "X": 6.5,
+                                            "Y": 6.5,
+                                            "Z": 6.5
+                                        },
+                                        "Max": {
+                                            "X": 8.5,
+                                            "Y": 8.5,
+                                            "Z": 8.5
+                                        },
+                                        "LockedAxes": "EDVLF_XYZ"
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleSizeByLife",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "LifeMultiplier": {
+                                        "Type": "Curve"
+                                    }
+                                },
+                                "Curves": {
+                                    "LifeMultiplier": {
+                                        "X": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 0.85,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 1.15,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 0.9,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ],
+                                        "Y": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 0.85,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 1.15,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 0.9,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ],
+                                        "Z": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 0.85,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 1.15,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 0.9,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ]
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleRotation",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartRotation": {
+                                        "Type": "Uniform",
+                                        "Min": 0,
+                                        "Max": 1
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleRotationRate",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "StartRotationRate": {
+                                        "Type": "Uniform",
+                                        "Min": -0.18,
+                                        "Max": 0.18
+                                    }
+                                },
+                                "Curves": {}
+                            }
+                        },
+                        {
+                            "Class": "UParticleModuleColorOverLife",
+                            "Object": {
+                                "Properties": {
+                                    "bEnabled": true,
+                                    "ColorOverLife": {
+                                        "Type": "Curve"
+                                    },
+                                    "AlphaOverLife": {
+                                        "Type": "Curve"
+                                    }
+                                },
+                                "Curves": {
+                                    "ColorOverLife": {
+                                        "X": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 1.0,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 1.0,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 1.0,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ],
+                                        "Y": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 1.0,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 0.94,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 0.98,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ],
+                                        "Z": [
+                                            {
+                                                "T": 0.0,
+                                                "V": 0.94,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 0.5,
+                                                "V": 0.72,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            },
+                                            {
+                                                "T": 1.0,
+                                                "V": 0.88,
+                                                "Mode": 0,
+                                                "Auto": true,
+                                                "Arrive": 0,
+                                                "Leave": 0
+                                            }
+                                        ]
+                                    },
+                                    "AlphaOverLife": [
+                                        {
+                                            "T": 0.0,
+                                            "V": 0.0,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 0.3,
+                                            "V": 0.82,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 0.7,
+                                            "V": 0.72,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        },
+                                        {
+                                            "T": 1.0,
+                                            "V": 0.0,
+                                            "Mode": 0,
+                                            "Auto": true,
+                                            "Arrive": 0,
+                                            "Leave": 0
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

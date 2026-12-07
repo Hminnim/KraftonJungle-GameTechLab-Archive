@@ -1,0 +1,9 @@
+newmtl light_
+Kd 1 1 1
+d 1
+map_Kd Textures/T_Prop_Lamp_BC.jpg
+map_Bump Textures/T_Prop_Lamp_N.jpg
+
+newmtl lambert2
+Kd 1 0.92 0.72
+d 1

@@ -1,0 +1,36 @@
+{
+  "Properties": {
+    "bRenderBeforeDOF": false,
+    "bTwoSided": false
+  },
+  "MaterialDomain": "Surface",
+  "BlendMode": "Opaque",
+  "ShadingModel": "DefaultLit",
+  "BaseColor": {
+    "X": 0.8824,
+    "Y": 0.8745,
+    "Z": 0.8392,
+    "W": 1.0
+  },
+  "SpecularColor": {
+    "X": 0.6,
+    "Y": 0.6,
+    "Z": 0.6
+  },
+  "Shininess": 16,
+  "UVScrollSpeed": {
+    "X": 0,
+    "Y": 0
+  },
+  "FlipNormalY": false,
+  "Metallic": 0.0,
+  "Roughness": 0.8,
+  "EmissiveIntensity": 0,
+  "SamplerState": "LinearWrap",
+  "BlendState": "Opaque",
+  "PSOType": 0,
+  "Textures": [
+    "Content/Materials/light-grey-marble-1k.jpg",
+    ""
+  ]
+}

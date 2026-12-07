@@ -1,0 +1,44 @@
+newmtl M1
+Kd 0.9333 0.9176 0.8941
+d 1
+map_Kd ../CampusSurvey/Finishes/Paint.png
+newmtl M2
+Kd 0.6863 0.3686 0.2549
+d 1
+map_Kd ../CampusSurvey/Finishes/Metal.png
+newmtl M3
+Kd 0.8708 0.8934 0.8652
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M4
+Kd 0.892 0.9104 0.8793
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M5
+Kd 0.8708 0.8934 0.8652
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M6
+Kd 0.892 0.9104 0.8793
+d 1
+map_Kd ../../Materials/ivy-ground-cover_1k_color.jpg
+map_bump ../../Materials/ivy-ground-cover_1k_normaldx.jpg
+newmtl M7
+Kd 0.6824 0.6824 0.6431
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M8
+Kd 0.7647 0.7725 0.7412
+d 1
+map_Kd ../CampusSurvey/Finishes/CoatedMetal.png
+newmtl M9
+Kd 0.6627 0.6784 0.6824
+d 1
+map_Kd ../../Materials/light-grey-marble-1k.jpg
+newmtl M10
+Kd 0.1882 0.2314 0.2471
+d 1
+map_Kd ../CampusSurvey/Finishes/Metal.png

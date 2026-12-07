@@ -1,0 +1,36 @@
+{
+  "Properties": {
+    "bRenderBeforeDOF": false,
+    "bTwoSided": false
+  },
+  "MaterialDomain": "Surface",
+  "BlendMode": "Opaque",
+  "ShadingModel": "DefaultLit",
+  "BaseColor": {
+    "X": 1,
+    "Y": 1,
+    "Z": 1,
+    "W": 1
+  },
+  "SpecularColor": {
+    "X": 1,
+    "Y": 1,
+    "Z": 1
+  },
+  "Shininess": 24,
+  "UVScrollSpeed": {
+    "X": 0,
+    "Y": 0
+  },
+  "FlipNormalY": false,
+  "Metallic": 0,
+  "Roughness": 0.68,
+  "EmissiveIntensity": 0,
+  "SamplerState": "LinearWrap",
+  "BlendState": "Opaque",
+  "PSOType": 0,
+  "Textures": [
+    "Content/Materials/CampusLookdev/Textures/PavingStones152_1K-JPG_Color.jpg",
+    "Content/Materials/CampusLookdev/Textures/PavingStones152_1K-JPG_NormalDX.jpg"
+  ]
+}
