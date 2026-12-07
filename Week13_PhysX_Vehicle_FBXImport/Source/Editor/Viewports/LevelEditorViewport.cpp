@@ -9,6 +9,7 @@
 #include "Components/PointLightComponent.h"
 #include "Components/SpotLightComponent.h"
 #include "Components/RectLightComponent.h"
+#include "Components/WheeledVehicleMovementComponent.h"
 #include "GameFramework/SpringArmComponent.h"
 #include "GameFramework/Actor/DecalActor.h"
 #include "GameFramework/Actor/PointLightActor.h"
@@ -18,6 +19,7 @@
 #include "Engine/Level.h"
 #include "GameFramework/Actor.h"
 #include "Asset/AssetManager.h"
+#include "Physics/PhysicsAssetDebugDraw.h"
 
 FLevelEditorViewportClient* GCurrentLevelEditingViewportClient = nullptr;
 
@@ -54,23 +56,27 @@ void FLevelEditorViewportClient::Draw(FViewport* InViewport, FUIRenderer* Canvas
 		// 쇼 플래그는 뷰포트마다 따로 갖는다 (UE5 뷰포트 Show 메뉴).
 		// 설정 창은 "모든 뷰포트에 한꺼번에 적용"으로 쓰여서, 설정 값이 바뀐 플래그만 옮긴다.
 		FEngineShowFlags SettingsFlags = LastSettingsShowFlags;
+		SettingsFlags.DepthOfField = S.bEnableDepthOfField;
 		SettingsFlags.AntiAliasing = S.bEnableFXAA;
 		SettingsFlags.Vignette = S.bShowVignette;
 		SettingsFlags.CameraOverlay = S.bShowCameraOverlay;
 		SettingsFlags.SkeletalMeshes = S.bShowSkeletalMesh;
 		SettingsFlags.Rendering = S.bDrawPrimitives;
 		SettingsFlags.Decals = S.bDrawDecals;
+		SettingsFlags.VehicleDebug = S.bShowVehicleDebug;
 		auto SyncFlag = [this, &SettingsFlags](bool FEngineShowFlags::* Flag)
 		{
 			if (!bSettingsShowFlagsSynced || SettingsFlags.*Flag != LastSettingsShowFlags.*Flag)
 				EngineShowFlags.*Flag = SettingsFlags.*Flag;
 		};
+		SyncFlag(&FEngineShowFlags::DepthOfField);
 		SyncFlag(&FEngineShowFlags::AntiAliasing);
 		SyncFlag(&FEngineShowFlags::Vignette);
 		SyncFlag(&FEngineShowFlags::CameraOverlay);
 		SyncFlag(&FEngineShowFlags::SkeletalMeshes);
 		SyncFlag(&FEngineShowFlags::Rendering);
 		SyncFlag(&FEngineShowFlags::Decals);
+		SyncFlag(&FEngineShowFlags::VehicleDebug);
 		LastSettingsShowFlags = SettingsFlags;
 		bSettingsShowFlagsSynced = true;
 
@@ -92,6 +98,8 @@ void FLevelEditorViewportClient::Draw(FViewport* InViewport, FUIRenderer* Canvas
 
 		// 이 뷰포트의 뷰 모드에서 나오는 설정 (안개는 Lit일 때만 FEditorViewportClient::Draw가 켜 둔다)
 		RenderOptions.SceneDepthRange = MaxRange;
+		DepthOfField.FocusDistanceMeters = S.DOFFocusDistanceMeters;
+		DepthOfField.FStop = S.DOFFStop;
 	}
 
 	FEditorViewportClient::Draw(InViewport, Canvas);
@@ -114,9 +122,9 @@ void FLevelEditorViewportClient::Draw(const FSceneView* View, FScenePassCallback
 	// 뷰 모드가 Scene Depth, Cascade일 때 깊이를 색으로 바꿔 보여 준다.
 	FTexture2D* ColorTarget = Viewport->GetViewTargets().SceneColor.get();
 	FTexture2D* DepthTarget = Viewport->GetViewTargets().Depth.get();
-	Callbacks.DepthVisualization = [this, &SceneView, DepthTarget, ColorTarget]
+	Callbacks.DepthVisualization = [this, &SceneView, DepthTarget]
 		{
-			SceneDepthRenderer.OnRender(SceneView, DepthTarget, ColorTarget, MaxRange);
+			SceneDepthRenderer.OnRender(SceneView, DepthTarget, MaxRange);
 		};
 	if (IsCascade())
 		Callbacks.CascadeVisualization = [this, &SceneView, DepthTarget, ColorTarget]
@@ -188,6 +196,19 @@ void FLevelEditorViewportClient::Draw(const FSceneView* View, FScenePassCallback
 				DrawSpringArms(GetWorld(), LineBatcher, SelectedActor);
 
 				LineBatcher->OnRender(SceneView.ViewProjectionMatrix);
+
+				// Show > Physics / Vehicle Debug: 메시 안에 있어 가려지므로 깊이 테스트 없이 따로 그린다
+				if (EngineShowFlags.Physics || EngineShowFlags.VehicleDebug)
+				{
+					LineBatcher->BeginFrame();
+					if (EngineShowFlags.Physics)
+						DrawSkeletalPhysicsDebug(GetWorld(), LineBatcher);
+					if (EngineShowFlags.VehicleDebug)
+						DrawVehicleDebug(GetWorld(), LineBatcher);
+					LineBatcher->SetDepthTest(false);
+					LineBatcher->OnRender(SceneView.ViewProjectionMatrix);
+					LineBatcher->SetDepthTest(true);
+				}
 			};
 	}
 	if (Settings.bDrawBatchLine)

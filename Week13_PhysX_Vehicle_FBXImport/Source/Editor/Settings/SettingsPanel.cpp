@@ -11,6 +11,7 @@
 #include "GameFramework/DefaultPawn.h"
 #include "Components/StaticMeshComponent.h"
 #include "UObject/UObjectIterator.h"
+#include "Physics/NvClothManager.h"
 
 // 종료 시 렌더·에디터·뷰포트 설정을 함께 저장한다.
 FSettingsPanel::~FSettingsPanel()
@@ -89,6 +90,7 @@ void FSettingsPanel::OnRender()
 	ImGui::SeparatorText("Debug Draw (PIE)");
 	ImGui::Checkbox("Show Collision", &Settings.bShowCollision);
 	ImGui::Checkbox("Show Root", &Settings.bShowRootDebug);
+	ImGui::Checkbox("Show Vehicle", &Settings.bShowVehicleDebug);
 	ImGui::TextDisabled("PIE only.");
 	// 저장하지 않는 디버그 토글. root 고정을 끄면 루트 모션 이동량이 캡슐 + 메시에 두 번 들어간다
 	ImGui::Checkbox("Skip Root Lock (2x move)", &GDebugSkipRootLock);
@@ -100,6 +102,10 @@ void FSettingsPanel::OnRender()
 		0.1f, 10000.0f, "%.1f", ImGuiSliderFlags_AlwaysClamp))
 		ApplySceneDepthRange();
 	ImGui::TextDisabled("White represents this distance from the camera.");
+	ImGui::SeparatorText("Depth of Field");
+	ImGui::Checkbox("Enable Depth of Field", &Settings.bEnableDepthOfField);
+	ImGui::DragFloat("Focus distance (m)", &Settings.DOFFocusDistanceMeters, 0.05f, 0.1f, 10000.0f, "%.2f", ImGuiSliderFlags_AlwaysClamp);
+	ImGui::DragFloat("F-stop", &Settings.DOFFStop, 0.1f, 1.0f, 32.0f, "%.1f", ImGuiSliderFlags_AlwaysClamp);
 
 	//////////////////////////////////////////////////////////
 
@@ -164,6 +170,8 @@ void FSettingsPanel::OnRender()
 	//////////////////////////////////////////////////////////
 	DrawShadowMapSettings();
 	//////////////////////////////////////////////////////////
+	DrawPhysicsSettings();
+	//////////////////////////////////////////////////////////
 
 	//////////////////////////////////////////////////////////
 	DrawDefaultPawnSettings();
@@ -216,6 +224,7 @@ bool FSettingsPanel::SaveSettings() const
 	File << "ShowUUID=" << Settings.bShowUUID << "\n";
 	File << "ShowCollision=" << Settings.bShowCollision << "\n";
 	File << "ShowRootDebug=" << Settings.bShowRootDebug << "\n";
+	File << "ShowVehicleDebug=" << Settings.bShowVehicleDebug << "\n";
 	File << "DrawDecals=" << Settings.bDrawDecals << "\n";
 	File << "DecalCulling=" << Settings.bDecalCulling << "\n";
 	File << "DecalNarrowCulling=" << Settings.bDecalNarrowCulling << "\n";
@@ -225,6 +234,9 @@ bool FSettingsPanel::SaveSettings() const
 	File << "DrawCascadeBounds=" << Settings.bDrawCascadeBounds << "\n";
 	File << "DrawPSGrid=" << Settings.bDrawPSGrid << "\n";
 	File << "SceneDepthMaxRange=" << Settings.SceneDepthMaxRange << "\n";
+	File << "DepthOfField=" << Settings.bEnableDepthOfField << "\n";
+	File << "DOFFocusDistanceMeters=" << Settings.DOFFocusDistanceMeters << "\n";
+	File << "DOFFStop=" << Settings.DOFFStop << "\n";
 	File << "EnableFXAA=" << Settings.bEnableFXAA << "\n";
 
 	File << "GammaCorrection=" << Settings.bGammaCorrection << "\n";
@@ -232,6 +244,7 @@ bool FSettingsPanel::SaveSettings() const
 	File << "ShowVignette=" << Settings.bShowVignette << "\n";
 	File << "ShowCameraOverlay=" << Settings.bShowCameraOverlay << "\n";
 	File << "ShowSkeletalMesh=" << Settings.bShowSkeletalMesh << "\n";
+	File << "ClothUseCUDA=" << Settings.bClothUseCUDA << "\n";
 
 	File << "LightCullingMode=" << (Settings.LightCullingMode == ELightCullingMode::Off ? "Off" : Settings.LightCullingMode == ELightCullingMode::Tiled ? "Tiled" : Settings.LightCullingMode == ELightCullingMode::Tiled25D ? "Tiled25D" : "Clustered") << "\n";
 	File << "RenderingPath=" << (Settings.RenderingPath == ERenderingPath::Forward ? "Forward" : "Deferred") << "\n";
@@ -377,6 +390,7 @@ bool FSettingsPanel::LoadSettings()
 				else if (Key == "ShowUUID") Settings.bShowUUID = std::stoi(ValueStr);
 				else if (Key == "ShowCollision") Settings.bShowCollision = std::stoi(ValueStr);
 				else if (Key == "ShowRootDebug") Settings.bShowRootDebug = std::stoi(ValueStr);
+				else if (Key == "ShowVehicleDebug") Settings.bShowVehicleDebug = std::stoi(ValueStr);
 				else if (Key == "DrawDecals") Settings.bDrawDecals = std::stoi(ValueStr);
 				else if (Key == "DecalCulling") Settings.bDecalCulling = std::stoi(ValueStr);
 				else if (Key == "DecalNarrowCulling") Settings.bDecalNarrowCulling = std::stoi(ValueStr);
@@ -386,6 +400,9 @@ bool FSettingsPanel::LoadSettings()
 				else if (Key == "DrawCascadeBounds") Settings.bDrawCascadeBounds = std::stoi(ValueStr);
 				else if (Key == "DrawPSGrid") Settings.bDrawPSGrid = std::stoi(ValueStr);
 				else if (Key == "SceneDepthMaxRange") Settings.SceneDepthMaxRange = std::stof(ValueStr);
+				else if (Key == "DepthOfField") Settings.bEnableDepthOfField = std::stoi(ValueStr);
+				else if (Key == "DOFFocusDistanceMeters") Settings.DOFFocusDistanceMeters = std::clamp(std::stof(ValueStr), 0.1f, 10000.0f);
+				else if (Key == "DOFFStop") Settings.DOFFStop = std::clamp(std::stof(ValueStr), 1.0f, 32.0f);
 				else if (Key == "EnableFXAA") Settings.bEnableFXAA = std::stoi(ValueStr);
 
 				else if (Key == "GammaCorrection")   Settings.bGammaCorrection = std::stoi(ValueStr);
@@ -393,6 +410,7 @@ bool FSettingsPanel::LoadSettings()
 				else if (Key == "ShowVignette")      Settings.bShowVignette = std::stoi(ValueStr);
 				else if (Key == "ShowCameraOverlay") Settings.bShowCameraOverlay = std::stoi(ValueStr);
 				else if (Key == "ShowSkeletalMesh")  Settings.bShowSkeletalMesh = std::stoi(ValueStr);
+				else if (Key == "ClothUseCUDA")      Settings.bClothUseCUDA = std::stoi(ValueStr);
 
 				else if (Key == "LightCullingMode")
 				{
@@ -471,6 +489,7 @@ bool FSettingsPanel::LoadSettings()
 	Settings.PointShadowMapSizeLevel = FMath::Clamp(Settings.PointShadowMapSizeLevel, 0, 4);
 	Settings.SpotShadowMapSizeLevel = FMath::Clamp(Settings.SpotShadowMapSizeLevel, 0, 4);
 	ApplyViewportSettings();
+	FNvClothManager::Get().SetUseCUDA(Settings.bClothUseCUDA);	// 저장된 천 솔버 선택을 전역에 반영 (천 컴포넌트가 다음 Tick에 따른다)
 	return true;
 }
 
@@ -639,5 +658,31 @@ void FSettingsPanel::DrawShadowMapSettings()
 	ImGui::SetNextItemWidth(200.0f);
 	if (ImGui::Combo("Shadow Filter", &PcfModeIndex, PcfModes, IM_ARRAYSIZE(PcfModes)))
 		Settings.PcfMode = static_cast<EPcfMode>(PcfModeIndex);
+}
+
+void FSettingsPanel::DrawPhysicsSettings()
+{
+	ImGui::Dummy(ImVec2(0.0f, SectionGap));
+	ImGui::SeparatorText("Physics");
+
+	FNvClothManager& ClothManager = FNvClothManager::Get();
+	const bool bCUDAAvailable = ClothManager.IsCUDAAvailable();
+
+	// CUDA가 없으면 체크해도 CPU로 대체되므로 비활성화해서 보여 준다 (저장된 값은 유지)
+	ImGui::BeginDisabled(!bCUDAAvailable);
+	if (ImGui::Checkbox("Cloth: Use CUDA Solver", &Settings.bClothUseCUDA))
+	{
+		ClothManager.SetUseCUDA(Settings.bClothUseCUDA);	// 모든 천 컴포넌트가 다음 Tick에 새 솔버로 다시 만든다 (천은 처음 모양으로 리셋)
+	}
+	ImGui::EndDisabled();
+
+	if (bCUDAAvailable)
+	{
+		ImGui::TextDisabled("Current: %s. Switching resets all cloths.", (ClothManager.GetUseCUDA() ? "CUDA (GPU)" : "CPU"));
+	}
+	else
+	{
+		ImGui::TextDisabled("CUDA unavailable (CPU-only build or no NVIDIA driver). Using CPU.");
+	}
 }
 

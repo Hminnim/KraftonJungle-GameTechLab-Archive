@@ -51,8 +51,11 @@
 
 #include "Components/ShapeComponent.h"
 #include "Components/SkeletalMeshComponent.h"
+#include "Components/WheeledVehicleMovementComponent.h"
 
 #include "Physics/Collision.h"
+#include "Physics/PhysicsAssetDebugDraw.h"
+#include "Editor/Viewports/LevelEditorViewport.h"
 
 #include "Audio/AudioDevice.h"
 
@@ -690,6 +693,7 @@ void UEditorEngine::Tick(const float DeltaTime)
 					const FEditorSettings& S = SettingsPanel->GetSettings();
 					FEngineShowFlags& ShowFlags = Context->GameViewport->EngineShowFlags;
 					FSceneRenderOptions& Options = Context->GameViewport->RenderOptions;
+					ShowFlags.DepthOfField = S.bEnableDepthOfField;
 					ShowFlags.AntiAliasing = S.bEnableFXAA;
 					Options.bCacheShadows = S.bCacheShadows;
 					Options.PcfMode = S.PcfMode;
@@ -704,6 +708,18 @@ void UEditorEngine::Tick(const float DeltaTime)
 					ShowFlags.Vignette = S.bShowVignette;
 					ShowFlags.CameraOverlay = S.bShowCameraOverlay;
 					ShowFlags.SkeletalMeshes = S.bShowSkeletalMesh;
+				}
+
+				// Show > Physics / Vehicle Debug는 PIE를 시작한 레벨 뷰포트의 Show 메뉴 값을 따른다
+				// (새 창 PIE면 지금 활성 뷰포트)
+				if (ViewportsPanel)
+				{
+					const int32 SourceView = PIEStartEditorViewIndex >= 0 ? PIEStartEditorViewIndex : ViewportsPanel->GetActiveViewIndex();
+					if (FLevelEditorViewportClient* SourceClient = ViewportsPanel->GetViewportClient(SourceView))
+					{
+						Context->GameViewport->EngineShowFlags.Physics = SourceClient->GetEngineShowFlags().Physics;
+						Context->GameViewport->EngineShowFlags.VehicleDebug = SourceClient->GetEngineShowFlags().VehicleDebug;
+					}
 				}
 			}
 		}
@@ -1170,11 +1186,12 @@ void UEditorEngine::SaveSceneAs()
 	FEditorFileUtils::SaveSceneAs(EditorWorld);
 }
 
-// PIE 디버그 표시 (Settings > Debug Draw (PIE))
-void UEditorEngine::DrawPIEDebug(UWorld* World, const FMatrix& ViewProjection)
+// PIE 디버그 표시 (Settings > Debug Draw (PIE) + Viewport Show Flags)
+void UEditorEngine::DrawPIEDebug(UWorld* World, const FMatrix& ViewProjection, const FEngineShowFlags& ShowFlags)
 {
 	const FEditorSettings& Settings = SettingsPanel->GetSettings();
 	GShowSkeletalRootDebug = Settings.bShowRootDebug;  // 런타임 "root" 라벨 표시용
+	GShowVehicleDebug = ShowFlags.VehicleDebug;
 
 	FLineBatcher* LineBatcher = World->LineBatcher.get();
 	LineBatcher->BeginFrame();
@@ -1182,11 +1199,17 @@ void UEditorEngine::DrawPIEDebug(UWorld* World, const FMatrix& ViewProjection)
 		DrawCollisionShapes(World, LineBatcher, nullptr);
 	LineBatcher->OnRender(ViewProjection);
 
-	// root는 바닥 높이라 가려지기 쉬우므로 깊이 테스트 없이 따로 그린다 (항상 위에 보임)
-	if (Settings.bShowRootDebug)
+	// root 및 차량 디버그(휠/서스펜션/COM)는 메시에 가려지기 쉬우므로 깊이 테스트 없이 따로 그린다 (항상 위에 보임)
+	// Show > Physics 래그돌 바디도 메시 안에 있어 같은 패스로 그린다
+	if (Settings.bShowRootDebug || ShowFlags.VehicleDebug || ShowFlags.Physics)
 	{
 		LineBatcher->BeginFrame();
-		DrawSkeletalRootDebug(World, LineBatcher);
+		if (Settings.bShowRootDebug)
+			DrawSkeletalRootDebug(World, LineBatcher);
+		if (ShowFlags.VehicleDebug)
+			DrawVehicleDebug(World, LineBatcher);
+		if (ShowFlags.Physics)
+			DrawSkeletalPhysicsDebug(World, LineBatcher);
 		LineBatcher->SetDepthTest(false);
 		LineBatcher->OnRender(ViewProjection);
 		LineBatcher->SetDepthTest(true);

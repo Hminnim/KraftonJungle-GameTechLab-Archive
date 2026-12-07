@@ -20,8 +20,11 @@ namespace
 		&FCollisionResponseContainer::Camera,
 		&FCollisionResponseContainer::PhysicsBody,
 		&FCollisionResponseContainer::Vehicle,
-		&FCollisionResponseContainer::Destructible
+		&FCollisionResponseContainer::Destructible,
+		&FCollisionResponseContainer::Cloth		// ECollisionChannel::ECC_Cloth와 같은 번호(맨 끝)여야 한다
 	};
+	// 채널을 추가할 때 응답 필드 목록과 개수가 어긋나면 컴파일 단계에서 잡는다
+	static_assert(std::size(ResponseFields) == static_cast<size_t>(ECollisionChannel::ECC_Cloth) + 1, "ResponseFields must list one entry per ECollisionChannel");
 }
 
 ECollisionResponse FCollisionResponseContainer::GetResponse(ECollisionChannel Channel) const
@@ -103,8 +106,18 @@ bool FBodyInstance::UpdateMassProperties() const
 	const float Density = std::max(0.09f, Material->Density * 1000.f);
 	if (!physx::PxRigidBodyExt::updateMassAndInertia(*Dynamic, Density, nullptr, true))
 		return false;
+	// 도형으로 구한 무게중심을 옮긴다. 관성 축 방향은 그대로 두고 위치만 바꾼다
+	if (COMNudge.X != 0.f || COMNudge.Y != 0.f || COMNudge.Z != 0.f)
+	{
+		physx::PxTransform MassPose = Dynamic->getCMassLocalPose();
+		MassPose.p += physx::PxVec3(COMNudge.X, COMNudge.Y, COMNudge.Z);
+		Dynamic->setCMassLocalPose(MassPose);
+	}
 	const float BaseMass = Dynamic->getMass();
-	const float Mass = std::pow(BaseMass, std::clamp(Material->RaiseMassToPower, KINDA_SMALL_NUMBER, 1.f));
+	// 질량 지정이면 관성 텐서도 같은 비율로 늘려 모양에 맞는 회전 특성을 유지한다
+	const float Mass = (bOverrideMass && MassInKg > 0.f)
+		? MassInKg
+		: std::pow(BaseMass, std::clamp(Material->RaiseMassToPower, KINDA_SMALL_NUMBER, 1.f));
 	Dynamic->setMassSpaceInertiaTensor(Dynamic->getMassSpaceInertiaTensor() * (Mass / BaseMass));
 	Dynamic->setMass(Mass);
 	return true;
@@ -168,6 +181,9 @@ void FBodyInstance::InitBody(UBodySetup* Setup, const FTransform& Transform, UPr
 		return;
 	if (!Params.bStatic)
 		FPhysicsInterface::SetIsKinematic_AssumesLocked(ActorHandle, !bSimulatePhysics);
+	// 아직 씬에 넣기 전이라 잠금 없이 플래그를 바꿀 수 있다
+	if (!bEnableGravity)
+		ActorHandle.SyncActor->setActorFlag(physx::PxActorFlag::eDISABLE_GRAVITY, true);
 
 	OwnerComponent = PrimComp;
 	BodySetup = Setup;
@@ -221,7 +237,8 @@ void FBodyInstance::SetInstanceSimulatePhysics(bool bSimulate)
 	PhysicsScene->WaitPhysScenes();
 	if (!bSimulate)
 		SyncComponentToRBPhysics();
-	if (bSimulate && OwnerComponent->GetAttachParent())
+	// 컴포넌트를 대표하는 단일 바디만 컴포넌트를 떼어 낸다. 래그돌 바디(스켈레탈 메시의 본 바디)는 컴포넌트를 건드리지 않는다
+	if (bSimulate && OwnerComponent->GetBodyInstance() == this && OwnerComponent->GetAttachParent())
 		OwnerComponent->DetachFromParent(EAttachmentRule::KeepWorld);
 
 	bSimulatePhysics = bSimulate;
@@ -261,6 +278,15 @@ void FBodyInstance::SetBodyTransform(const FTransform& Transform)
 	}
 	else
 		Actor->setGlobalPose(Pose);
+}
+
+// PhysX 바디의 월드 위치·회전. PhysX에는 스케일이 없으므로 Scale은 1이다
+FTransform FBodyInstance::GetUnrealWorldTransform() const
+{
+	if (!IsValidBodyInstance())
+		return FTransform();
+	const physx::PxTransform Pose = ActorHandle.SyncActor->getGlobalPose();
+	return FTransform(FQuat(Pose.q.x, Pose.q.y, Pose.q.z, Pose.q.w), FVector(Pose.p.x, Pose.p.y, Pose.p.z));
 }
 
 void FBodyInstance::SyncComponentToRBPhysics()

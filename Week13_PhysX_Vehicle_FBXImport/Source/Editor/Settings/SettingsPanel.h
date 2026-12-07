@@ -26,6 +26,7 @@ struct FEditorSettings
 	// Debug Draw (UE show 플래그): PIE에서만 적용된다
 	bool bShowCollision = true;   // show Collision
 	bool bShowRootDebug = false;  // root 본 구체 + 액터→root 선
+	bool bShowVehicleDebug = false; // 차량 휠/서스펜션/접지점/COM 디버그 표시
 	bool bDrawBatchLine = true;
 	bool bDrawCascadeBounds = false;
 	bool bDrawPSGrid = false;
@@ -41,6 +42,9 @@ struct FEditorSettings
 
 	// Values
 	float SceneDepthMaxRange = 50.0f;
+	bool bEnableDepthOfField = true;
+	float DOFFocusDistanceMeters = 5.0f;
+	float DOFFStop = 2.8f;
 	float CameraSpeed = 1.0f;
 	float MouseSensitivity = 1.0f;
 	int32 GridSpacing = 1;
@@ -75,6 +79,9 @@ struct FEditorSettings
 	bool bShowVignette = true;
 	bool bShowCameraOverlay = true;
 	bool bShowSkeletalMesh = true;
+
+	// Physics: 천 솔버를 CUDA(GPU)로. CUDA가 없으면 CPU로 대체된다 (FNvClothManager::SetUseCUDA)
+	bool bClothUseCUDA = false;
 
 	inline uint32 GetDirectionalShadowMapSize() const { return DirectionalShadowMapSizePerLevels[DirectionalShadowMapSizeLevel]; }
 	inline uint32 GetPointShadowMapSize() const { return PointShadowMapSizePerLevels[PointShadowMapSizeLevel]; }
@@ -117,6 +124,7 @@ private:
 	void ApplySceneDepthRange();
 	void DrawDefaultPawnSettings();
 	void DrawShadowMapSettings();
+	void DrawPhysicsSettings();
 
 	UWorld* World = nullptr;
 	FViewportsPanel* ViewportsPanel = nullptr;

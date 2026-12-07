@@ -2,9 +2,11 @@
 
 #include "SkinnedMeshComponent.h"
 #include "Animation/AnimInstance.h"
+#include <functional>
 #include "SkeletalMeshComponent.generated.h"
 
 class UAnimInstance;
+class USkeletalBodySetup;
 class UAnimSequence;
 class UBlendSpace1D;
 class UWorld;
@@ -17,6 +19,14 @@ extern bool GShowSkeletalRootDebug;
 class UAnimationAsset;
 class UAnimSingleNodeInstance;
 class UAnimGraphInstance;
+class USkeletalMeshComponent;
+
+// 물리 결과(fetchResults) 이후에 BlendInPhysics를 부르는 두 번째 틱. 기본 틱은 애니메이션 때문에 PrePhysics에 있다
+struct FSkeletalMeshPostPhysicsTickFunction : public FTickFunction
+{
+	USkeletalMeshComponent* Target = nullptr;
+	void ExecuteTick(float DeltaTime) override;
+};
 
 
 UCLASS()
@@ -78,13 +88,38 @@ public:
 
 	void SetSkeletalMesh(USkeletalMesh* InMesh) override;
 
+	// Ragdoll ON/OFF. ON이면 모든 본 바디를 시뮬레이션하고 PostPhysics에서 바디 → 본으로 되돌린다.
+	// Unreal처럼 요청값은 컴포넌트 BodyInstance.bSimulatePhysics (Details의 Simulate Physics)에 둔다.
+	// 관절 모드에서는 이 BodyInstance로 PhysX 바디를 만들지 않으므로 이 값은 "래그돌 요청"으로만 쓰인다
+	void SetSimulatePhysics(bool bSimulate);
+	bool IsSimulatingRagdoll() const { return bRagdollActive; }
+
+	// Show Flag "Physics": 래그돌 바디를 실제 PhysX 위치로 그린다 (시뮬레이션 = 주황, Kinematic = 하늘색)
+	void DrawPhysicsDebug(FLineBatcher& LineBatcher);
+	// stat physics: 만들어진 바디 수 (OutSimulating = 그중 시뮬레이션 중인 수)와 관절 수
+	int32 GetNumPhysicsBodies(int32& OutSimulating) const;
+	int32 GetNumPhysicsConstraints() const;
+
+	// Physics Asset 바디마다 (바디 설정, 스케일 없는 월드 포즈, 본 월드 스케일)을 넘긴다. 천 충돌체 수집이 쓴다.
+	// 포즈 규칙은 DrawPhysicsDebug와 같다: PhysX 바디가 있으면 PhysX 위치·회전, 없으면(에디터 월드) 본 월드 행렬.
+	// 도형(AggGeom)은 본 공간 값이라 받는 쪽이 Scale을 도형에 먼저 곱하고 Pose로 옮겨야 한다
+	using FBodyShapeCallback = std::function<void(const USkeletalBodySetup& Setup, const FTransform& Pose, const FVector& Scale)>;
+	void ForEachBodyShape(const FBodyShapeCallback& Callback) const;
+
+	void PostEditChangeProperty(const FProperty& Property) override;
+
 	UPROPERTY(EditAnywhere)
 	bool bUseArticulatedPhysics = true;
+
+	// Unreal PhysicsTransformUpdateMode::SimulationUpatesComponentTransform.
+	// 켜면 루트 바디(보통 pelvis)가 시뮬레이션될 때 컴포넌트 Transform이 그 바디를 따라간다.
+	// 끄면(ComponentTransformIsKinematic) 컴포넌트는 제자리에 있고 본만 날아간다
+	UPROPERTY(EditAnywhere)
+	bool bSimulationUpdatesComponentTransform = true;
 
 	void SetUseArticulatedPhysics(bool bInUse);
 	void SetSingleBodySetupOverride(UBodySetup* InBodySetup);
 	UBodySetup* GetBodySetup() override;
-	void PostEditChangeProperty(const FProperty& Property) override;
 
 protected:
 	// 단일 애니메이션 에셋 경로/루프/재생 속도를 씬에 저장·복원한다 (Serialize에서 부른다)
@@ -118,9 +153,24 @@ private:
 
 	TArray<struct FBodyInstance*>       Bodies;
 	TArray<struct FConstraintInstance*> Constraints;
+	TArray<int32> BoneToBody;                    // 본 인덱스 → Bodies 인덱스 (바디 없으면 -1)
+	bool bRagdollActive = false;                 // 실제로 시뮬레이션 중인지 (BodyInstance.bSimulatePhysics는 요청값)
+	bool bAnyBodySimulating = false;             // 시뮬레이션 중인 바디가 하나라도 있는지 (Ragdoll OFF여도 Simulated 바디면 true)
+	FSkeletalMeshPostPhysicsTickFunction PostPhysicsTick;
+	friend struct FSkeletalMeshPostPhysicsTickFunction;
+
+	// 루트 바디: 본 순서상 처음으로 바디가 있는 본의 바디 (Unreal RootBodyData.BodyIndex)
+	int32 RootBodyIndex = -1;
+	// 루트 바디 기준 컴포넌트 위치 = CompWorld × RootBodyWorld⁻¹ (Unreal RootBodyData.TransformToRoot)
+	FMatrix ComponentToRootBody = FMatrix::Identity;
+
 	UBodySetup* SingleBodySetupOverride = nullptr;
 	void InitArticulated(FPhysScene* Scene);
 	void TermArticulated();
-	void SetSimulatePhysics(bool bSimulate);     // Ragdoll ON/OFF
-	void BlendInPhysics();                       // PostPhysics에서 호출
+	void UpdateKinematicBodies();                // Ragdoll OFF: 본 → 바디 (PrePhysics, 애니메이션 직후)
+	void BlendInPhysics();                       // Ragdoll ON: 바디 → 본 (PostPhysics)
+	int32 FindRootBodyIndex() const;
+	void CacheRootBodyOffset();                  // 시뮬레이션을 켤 때 ComponentToRootBody를 저장 (Unreal SetRootBodyIndex)
+	bool IsRootBodySimulating() const;
+	void SyncComponentToRBPhysics();             // 루트 바디 위치로 컴포넌트를 옮긴다 (BlendInPhysics 직전)
 };

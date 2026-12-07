@@ -27,6 +27,22 @@
 #include "Physics/PhysicsConstraintTemplate.h"
 #include "Engine/World.h"
 #include "ActorComponent.h"
+#include "Physics/PhysicsInterface.h"
+#include "Physics/PhysicsAssetDebugDraw.h"
+#include "Physics/PhysicsStats.h"
+
+namespace
+{
+	// 래그돌 바디 솔버/감쇠 설정 (UE 래그돌도 위치 반복 8회 정도를 쓴다)
+	constexpr uint32 RagdollPositionIterations = 8;
+	constexpr uint32 RagdollVelocityIterations = 1;
+	// 감쇠는 바디마다 USkeletalBodySetup::LinearDamping / AngularDamping (기본 0.05 / 0.1)
+	// 질량으로 나눈 운동에너지(≈ 0.5·v²) 기준. PhysX 기본값(0.00005 × 속도 스케일²)은 끝 바디의 미세 떨림 때문에
+	// 래그돌 덩어리(island)가 영원히 깨어 있다. 대략 0.1~0.15 m/s 이하로 느려지면 잠들게 한다
+	constexpr float RagdollSleepThreshold = 0.01f;
+	// Stabilization은 씬에 PxSceneFlag::eENABLE_STABILIZATION이 켜져 있을 때만 동작한다 (현재 꺼져 있음 → Sleep만 효과)
+	constexpr float RagdollStabilizationThreshold = 0.005f;
+}
 
 void USkeletalMeshComponent::SetAnimInstance(UAnimInstance* InInstance)
 {
@@ -110,7 +126,13 @@ void USkeletalMeshComponent::TickComponent(float DeltaTime)
 		}
         bUpdatingAnimation = false;
 	}
-	Super::TickComponent(DeltaTime);
+
+
+
+	Super::TickComponent(DeltaTime);   // 여기서 CS가 갱신된다
+
+	// 시뮬레이션하지 않는 바디를 애니메이션 포즈로 끌고 간다 (시뮬레이션 중인 바디는 건너뜀)
+	UpdateKinematicBodies();
 }
 
 const TArray<FBoneInfo>& USkeletalMeshComponent::GetBones() const
@@ -339,6 +361,10 @@ void USkeletalMeshComponent::PostEditChangeProperty(const FProperty& Property)
 	Super::PostEditChangeProperty(Property);
 	if (Property.Name == "bUseArticulatedPhysics")
 		RecreatePhysicsState();
+	// Details는 BodyInstance 멤버가 바뀌면 구조체 프로퍼티 이름("BodyInstance")으로 알린다.
+	// Simulate Physics 체크가 지금 래그돌 상태와 다를 때만 적용한다 (충돌 설정 등 다른 멤버 변경은 무시)
+	else if (Property.Name == "BodyInstance" && bUseArticulatedPhysics && BodyInstance.bSimulatePhysics != bRagdollActive)
+		SetSimulatePhysics(BodyInstance.bSimulatePhysics);
 }
 
 bool USkeletalMeshComponent::ShouldCreatePhysicsState()
@@ -367,16 +393,199 @@ void USkeletalMeshComponent::OnCreatePhysicsState()
 	FPhysScene* PhysScene = GetWorld() ? GetWorld()->GetPhysicsScene() : nullptr;
 	InitArticulated(PhysScene);
 
+	// 바디 → 본 동기화는 fetchResults 이후여야 하므로 PostPhysics 틱을 따로 건다
+	PostPhysicsTick.Target = this;
+	PostPhysicsTick.bCanEverTick = true;
+	PostPhysicsTick.TickGroup = ETickingGroup::PostPhysics;
+	PostPhysicsTick.RegisterTickFunction(GetWorld()->GetTickTaskManager());
+
+	// 바디마다 시뮬레이션 여부를 정한다. Ragdoll OFF여도 PhysicsType = Simulated 바디는 여기서 켜진다
+	// (씬에 Simulate Physics ON으로 저장돼 있었으면 모든 Default 바디도 켜진다)
+	SetSimulatePhysics(BodyInstance.bSimulatePhysics);
+
 	UActorComponent::OnCreatePhysicsState();
 }
 
 void USkeletalMeshComponent::OnDestroyPhysicsState()
 {
+	// Articulated(Ragdoll) 모드와 단일 바디 모드(bUseArticulatedPhysics = false) 중 만들어진 쪽만 정리한다
+	PostPhysicsTick.UnRegisterTickFunction();
+	bRagdollActive = false;
+	bAnyBodySimulating = false;
 	if (!Bodies.IsEmpty() || !Constraints.IsEmpty())
 		TermArticulated();
 	if (BodyInstance.IsValidBodyInstance())
 		BodyInstance.TermBody();
 	UActorComponent::OnDestroyPhysicsState();
+}
+
+void FSkeletalMeshPostPhysicsTickFunction::ExecuteTick(float DeltaTime)
+{
+	if (Target)
+		Target->BlendInPhysics();
+}
+
+void USkeletalMeshComponent::SetSimulatePhysics(bool bSimulate)
+{
+	// 단일 바디 모드(차량 등)에서는 본 바디가 없으므로 컴포넌트 BodyInstance 하나만 켜고 끈다
+	if (!bUseArticulatedPhysics)
+	{
+		UPrimitiveComponent::SetSimulatePhysics(bSimulate);
+		return;
+	}
+
+	// 관절 모드의 컴포넌트 BodyInstance는 PhysX 바디가 없으므로 값만 저장된다 (래그돌 요청값)
+	BodyInstance.bSimulatePhysics = bSimulate;
+	if (Bodies.IsEmpty())
+	{
+		// 아직 물리 상태가 없다. OnCreatePhysicsState가 BodyInstance.bSimulatePhysics를 보고 적용한다
+		bRagdollActive = false;
+		bAnyBodySimulating = false;
+		return;
+	}
+
+	// eKINEMATIC 플래그를 끄면 PhysX가 중력·관절을 적용하기 시작한다. 켜면 다시 애니메이션이 끌고 다닌다.
+	// 바디마다 PhysicsType으로 정한다:
+	//   Default   → Ragdoll 요청을 따른다
+	//   Kinematic → 항상 애니메이션 (Ragdoll ON이어도)
+	//   Simulated → 항상 시뮬레이션 (Ragdoll OFF여도). 관절로 이어진 Kinematic 부모에 매달려 흔들린다
+	const UPhysicsAsset* PA = GetSkeletalMesh() ? GetSkeletalMesh()->GetPhysicsAsset() : nullptr;
+	bAnyBodySimulating = false;
+	for (FBodyInstance* Body : Bodies)
+	{
+		if (!Body || !Body->IsValidBodyInstance())
+			continue;
+		const USkeletalBodySetup* Setup = PA && PA->SkeletalBodySetups.IsValidIndex(Body->InstanceBodyIndex)
+			? PA->SkeletalBodySetups[Body->InstanceBodyIndex] : nullptr;
+		const EPhysicsType Type = Setup ? Setup->PhysicsType : EPhysicsType::Default;
+		const bool bSimulateBody = Type == EPhysicsType::Simulated || (Type == EPhysicsType::Default && bSimulate);
+		Body->SetInstanceSimulatePhysics(bSimulateBody);
+		bAnyBodySimulating |= bSimulateBody;
+	}
+	bRagdollActive = bSimulate;
+
+	// 루트 바디가 이제 시뮬레이션되면, 지금 이 순간의 "루트 바디 → 컴포넌트" 오프셋을 저장한다.
+	// SetInstanceSimulatePhysics가 대기 중이던 Kinematic 목표로 바디를 옮긴 뒤라야 오프셋이 맞다
+	if (IsRootBodySimulating())
+		CacheRootBodyOffset();
+}
+
+int32 USkeletalMeshComponent::FindRootBodyIndex() const
+{
+	// 부모가 항상 앞 인덱스이므로 0번부터 처음 만나는 바디가 계층상 가장 위(보통 pelvis)다
+	for (int32 BoneIndex = 0; BoneIndex < BoneToBody.Num(); ++BoneIndex)
+	{
+		if (BoneToBody[BoneIndex] != -1)
+			return BoneToBody[BoneIndex];
+	}
+	return -1;
+}
+
+bool USkeletalMeshComponent::IsRootBodySimulating() const
+{
+	return Bodies.IsValidIndex(RootBodyIndex) && Bodies[RootBodyIndex] &&
+		Bodies[RootBodyIndex]->IsValidBodyInstance() && Bodies[RootBodyIndex]->bSimulatePhysics;
+}
+
+void USkeletalMeshComponent::CacheRootBodyOffset()
+{
+	if (!Bodies.IsValidIndex(RootBodyIndex) || !Bodies[RootBodyIndex] || !Bodies[RootBodyIndex]->IsValidBodyInstance())
+	{
+		ComponentToRootBody = FMatrix::Identity;
+		return;
+	}
+	// 행 벡터 규약: CompWorld = ComponentToRootBody × RootBodyWorld  →  ComponentToRootBody = CompWorld × RootBodyWorld⁻¹
+	// 예) 컴포넌트 (0,0,0), pelvis (0,0,90) → 오프셋 (0,0,-90). 컴포넌트 스케일은 오프셋 쪽에 남는다
+	const FMatrix RootBodyWorld = Bodies[RootBodyIndex]->GetUnrealWorldTransform().GetLocalMatrix();
+	ComponentToRootBody = GetWorldMatrix() * RootBodyWorld.Inverse();
+}
+
+void USkeletalMeshComponent::SyncComponentToRBPhysics()
+{
+	if (!bSimulationUpdatesComponentTransform || !IsRootBodySimulating())
+		return;
+
+	// 예) 시뮬레이션 후 pelvis (50,0,20) → 컴포넌트 = (0,0,-90) × (50,0,20) = (50,0,-70). pelvis가 돌면 오프셋도 같이 돈다
+	const FMatrix RootBodyWorld = Bodies[RootBodyIndex]->GetUnrealWorldTransform().GetLocalMatrix();
+	const FMatrix NewWorld = ComponentToRootBody * RootBodyWorld;
+
+	// 바디가 잠들어 거의 그대로면 Transform을 건드리지 않는다 (자식 · 렌더 dirty 방지)
+	const FTransform Current(GetWorldMatrix());
+	const FTransform Target(NewWorld);
+	const FQuat& A = Current.Rotation;
+	const FQuat& B = Target.Rotation;
+	const float QuatDot = std::abs(A.X * B.X + A.Y * B.Y + A.Z * B.Z + A.W * B.W);
+	if ((Target.Location - Current.Location).SizeSquared() < 1e-6f && QuatDot > 1.0f - 1e-6f)
+		return;
+
+	// 컴포넌트 단일 BodyInstance는 Articulated 모드에서 없으므로 OnUpdateTransform이 바디를 되밀지 않는다.
+	// 부모(캡슐 등)에 붙어 있으면 상대 Transform이 바뀐다 (Unreal도 래그돌은 부착을 유지한 채 메시만 따라간다)
+	SetWorldTransform(NewWorld, false);
+}
+
+// 애니메이션 포즈의 본 월드 위치로 Kinematic 바디를 끌고 간다 (StartFrame이 서브스텝마다 보간)
+// 시뮬레이션하지 않는 바디만 해당된다 (Ragdoll OFF면 Simulated 외 전부, ON이면 Kinematic 바디)
+void USkeletalMeshComponent::UpdateKinematicBodies()
+{
+	SCOPE_CYCLE_COUNTER(PhysicsStats::STAT_PhysicsUpdateKinematic);   // stat physics
+	for (FBodyInstance* Body : Bodies)
+	{
+		// 시뮬레이션 중인 바디에 SetBodyTransform을 하면 setGlobalPose로 순간이동하니 건너뛴다
+		if (!Body || !Body->IsValidBodyInstance() || Body->bSimulatePhysics)
+			continue;
+		Body->SetBodyTransform(FTransform(GetBoneWorldMatrix(Body->InstanceBoneIndex)));
+	}
+}
+
+// 시뮬레이션 중인 바디(Ragdoll ON의 Default 바디, 항상 Simulated 바디)의 PhysX 월드 →
+// 컴포넌트 공간(CS) → 부모 기준 Local 로 되돌려 BoneSpaceTransforms에 넣는다
+void USkeletalMeshComponent::BlendInPhysics()
+{
+	SCOPE_CYCLE_COUNTER(PhysicsStats::STAT_PhysicsBlendIn);   // stat physics
+	// Ragdoll OFF여도 Simulated 바디가 있으면 그 본은 물리 결과로 덮어써야 한다
+	if (!bAnyBodySimulating)
+		return;
+	const TArray<FBoneInfo>& Bones = GetBones();
+	const int32 NumBones = Bones.Num();
+	if (BoneSpaceTransforms.Num() != NumBones || BoneToBody.Num() != NumBones)
+		return;
+
+	// 컴포넌트를 먼저 루트 바디 위치로 옮긴다. 아래 WorldToComponent가 옮겨진 새 Transform을 기준으로 해야
+	// 본 CS 값이 작게 유지된다 (Unreal EndPhysicsTickComponent: SyncComponentToRBPhysics → BlendInPhysicsInternal)
+	SyncComponentToRBPhysics();
+
+	const FMatrix WorldToComponent = GetWorldMatrix().Inverse();
+	const FVector ComponentScale = GetWorldScale3D();
+
+	TArray<FMatrix> CS;
+	CS.SetNum(NumBones);
+	// 부모가 항상 앞 인덱스라 0번부터 돌면 부모 CS가 먼저 확정된다
+	for (int32 i = 0; i < NumBones; ++i)
+	{
+		const int32 Parent = Bones[i].ParentIndex;
+		const int32 BodyIndex = BoneToBody[i];
+
+		// Kinematic 바디(시뮬레이션 안 함)의 본은 애니메이션 값을 그대로 둔다
+		if (BodyIndex != -1 && Bodies[BodyIndex]->bSimulatePhysics)
+		{
+			// 1단계: 월드 → 컴포넌트 공간.
+			FTransform BodyWorld = Bodies[BodyIndex]->GetUnrealWorldTransform();
+			BodyWorld.Scale = ComponentScale;
+			const FMatrix BodyCS = BodyWorld.GetLocalMatrix() * WorldToComponent;
+
+			// 2단계: 컴포넌트 공간 → 부모 기준 Local. 스케일은 애니메이션 값을 유지한다
+			FTransform Local(Parent >= 0 ? BodyCS * CS[Parent].Inverse() : BodyCS);
+			Local.Scale = BoneSpaceTransforms[i].Scale;
+			BoneSpaceTransforms[i] = Local;
+		}
+
+		// RefreshBoneTransforms와 같은 식으로 CS를 다시 만들어 자식 계산에 쓴다 (바디 없는 본은 부모를 따라감)
+		const FMatrix LocalMatrix = BoneSpaceTransforms[i].GetLocalMatrix();
+		CS[i] = Parent >= 0 ? LocalMatrix * CS[Parent] : LocalMatrix;
+	}
+
+	// 3단계: CS 재계산 + 스키닝 데이터 전송
+	RefreshBoneTransformsNow();
 }
 
 //BodyInstance와 ConstraintInstance 생성, 추가
@@ -395,17 +604,36 @@ void USkeletalMeshComponent::InitArticulated(FPhysScene* Scene)
 		FMatrix WorldBoneMatrix = GetBoneWorldMatrix(BoneIdx);
 		FTransform TM(WorldBoneMatrix);
 
-		//캡슐 크기를 컴포넌트 크기로
-		TM.Scale = GetWorldScale3D();
+		// TM.Scale = 본의 월드 스케일(본 CS 스케일 × 컴포넌트 스케일). 캡슐 크기는 본 공간 값이라 이 스케일을 곱해야 맞다
+		// (예: Armature 본 스케일 100 × 액터 스케일 0.01 = 1). 컴포넌트 스케일만 쓰면 캡슐이 1/100이 되어 관성이 극소 → 폭발
 
 		auto* Body = new FBodyInstance();
-		Body->bSimulatePhysics = true;
+		Body->bSimulatePhysics = false;
 		Body->ObjectType = ECollisionChannel::ECC_PhysicsBody;
+		// Physics Asset 에디터에서 정한 바디 설정 (InitBody 전에 넣어야 질량 · 중력 · 필터에 반영된다)
+		Body->CollisionEnabled = Setup->CollisionEnabled;
+		Body->bOverrideMass = Setup->bOverrideMass;
+		Body->MassInKg = Setup->MassInKg;
+		Body->bEnableGravity = Setup->bEnableGravity;
+		Body->bUseCCD = Setup->bUseCCD;
+		// 무게중심 이동은 본 공간 값이라 캡슐 크기처럼 본 월드 스케일을 곱해 PhysX(미터) 단위로 바꾼다
+		Body->COMNudge = FVector(Setup->COMNudge.X * TM.Scale.X, Setup->COMNudge.Y * TM.Scale.Y, Setup->COMNudge.Z * TM.Scale.Z);
+		// Character 캡슐(Pawn) 안에서 시작하므로 Pawn과 충돌하면 켜는 순간 밀려 튕겨 나간다
+		Body->CollisionResponses.SetResponse(ECollisionChannel::ECC_Pawn, ECollisionResponse::ECR_Ignore);
 		Body->InstanceBodyIndex = i;
 		Body->InstanceBoneIndex = BoneIdx;
 
-		//강체 생성
+		//강체 생성 (필터 데이터는 InitBody에서 CollisionResponses로 만들어진다)
 		Body->InitBody(Setup, TM, this, Scene);
+		if (Body->IsValidBodyInstance())
+		{
+			// 관절이 많은 사슬은 기본 반복(4회)으로는 오차가 남아 쌓인다. 감쇠로 쌓이는 에너지도 조금씩 뺀다 (InitBody가 이미 WaitPhysScenes 함)
+			FPhysicsInterface::SetSolverIterationCounts(Body->ActorHandle, RagdollPositionIterations, RagdollVelocityIterations);
+			FPhysicsInterface::SetDamping(Body->ActorHandle, Setup->LinearDamping, Setup->AngularDamping);
+			FPhysicsInterface::SetSleepThresholds(Body->ActorHandle, RagdollSleepThreshold, RagdollStabilizationThreshold);
+			if (Setup->bOverrideMaxAngularVelocity)
+				FPhysicsInterface::SetMaxAngularVelocity(Body->ActorHandle, FMath::DegreesToRadians(Setup->MaxAngularVelocity));
+		}
 		Bodies.Add(Body);
 	}
 	for (UPhysicsConstraintTemplate* T : PA->ConstraintSetup)
@@ -422,6 +650,16 @@ void USkeletalMeshComponent::InitArticulated(FPhysScene* Scene)
 		C->InitConstraint(Bodies[Child], Bodies[Parent], Scene);
 		Constraints.Add(C);
 	}
+
+	// 본 → 바디 표. BlendInPhysics가 본마다 바디를 찾지 않게 한 번 만들어 둔다
+	BoneToBody.Init(-1, GetBones().Num());
+	for (int32 i = 0; i < Bodies.Num(); ++i)
+	{
+		if (Bodies[i] && Bodies[i]->IsValidBodyInstance() && BoneToBody.IsValidIndex(Bodies[i]->InstanceBoneIndex))
+			BoneToBody[Bodies[i]->InstanceBoneIndex] = i;
+	}
+	RootBodyIndex = FindRootBodyIndex();
+	ComponentToRootBody = FMatrix::Identity;
 }
 
 void USkeletalMeshComponent::TermArticulated()
@@ -440,6 +678,9 @@ void USkeletalMeshComponent::TermArticulated()
 		delete(Bodies[i]);
 	}
 	Bodies.Empty();
+	BoneToBody.Empty();
+	RootBodyIndex = -1;
+	ComponentToRootBody = FMatrix::Identity;
 }
 
 UAnimSingleNodeInstance* USkeletalMeshComponent::GetSingleNodeInstance() const
@@ -605,6 +846,127 @@ void DrawSkeletalRootDebug(UWorld* World, FLineBatcher* LineBatcher)
 		if (!Mesh || Mesh->GetWorld() != World || !Mesh->IsRegistered()) continue;
 		Mesh->DrawRootDebug(LineBatcher);
 	}
+}
+
+void USkeletalMeshComponent::DrawPhysicsDebug(FLineBatcher& LineBatcher)
+{
+	USkeletalMesh* SkeletalMesh = GetSkeletalMesh();
+	const UPhysicsAsset* PA = SkeletalMesh ? SkeletalMesh->GetPhysicsAsset() : nullptr;
+	if (!PA)
+		return;
+
+	const FVector4 SimulatedColor(1.0f, 0.55f, 0.1f, 1.0f);   // 시뮬레이션 중 (주황)
+	const FVector4 KinematicColor(0.3f, 0.8f, 1.0f, 1.0f);    // 애니메이션을 따름 (하늘색)
+
+	// PhysX 바디가 없으면 (에디터 월드는 물리 씬이 없다) 에셋 값 × 본 월드 행렬로 그린다.
+	// Physics Asset 에디터와 같은 방식이라 플레이 전에도 바디 배치를 볼 수 있다
+	bool bHasPhysicsBody = false;
+	for (const FBodyInstance* Body : Bodies)
+	{
+		if (Body && Body->IsValidBodyInstance())
+		{
+			bHasPhysicsBody = true;
+			break;
+		}
+	}
+	if (!bHasPhysicsBody)
+	{
+		for (const USkeletalBodySetup* Setup : PA->SkeletalBodySetups)
+		{
+			const int32 BoneIndex = Setup ? FindBoneIndex(Setup->BoneName) : -1;
+			if (BoneIndex < 0)
+				continue;
+			PhysicsDebugDraw::DrawAggGeom(LineBatcher, Setup->AggGeom, GetBoneWorldMatrix(BoneIndex), KinematicColor);
+		}
+		return;
+	}
+
+	for (const FBodyInstance* Body : Bodies)
+	{
+		if (!Body || !Body->IsValidBodyInstance() || !PA->SkeletalBodySetups.IsValidIndex(Body->InstanceBodyIndex))
+			continue;
+		const USkeletalBodySetup* Setup = PA->SkeletalBodySetups[Body->InstanceBodyIndex];
+		if (!Setup)
+			continue;
+
+		// 위치 · 회전은 PhysX가 들고 있는 실제 값, 스케일은 본 월드 스케일 (InitArticulated가 도형에 곱한 값과 같다)
+		const FTransform Pose = Body->GetUnrealWorldTransform();
+		const FVector Scale = FTransform(GetBoneWorldMatrix(Body->InstanceBoneIndex)).Scale;
+		const FMatrix BodyWorld = FTransform(Pose.Rotation, Pose.Location, Scale).GetLocalMatrix();
+		PhysicsDebugDraw::DrawAggGeom(LineBatcher, Setup->AggGeom, BodyWorld, Body->bSimulatePhysics ? SimulatedColor : KinematicColor);
+	}
+}
+
+void USkeletalMeshComponent::ForEachBodyShape(const FBodyShapeCallback& Callback) const
+{
+	USkeletalMesh* SkeletalMesh = GetSkeletalMesh();
+	UPhysicsAsset* PA = SkeletalMesh ? SkeletalMesh->GetPhysicsAsset() : nullptr;
+	if (!PA || !Callback)
+		return;
+
+	bool bHasPhysicsBody = false;
+	for (const FBodyInstance* Body : Bodies)
+	{
+		if (Body && Body->IsValidBodyInstance())
+		{
+			bHasPhysicsBody = true;
+			break;
+		}
+	}
+
+	// PhysX 바디가 없으면 에셋 값 × 본 월드 행렬 (DrawPhysicsDebug와 같은 대체 규칙)
+	if (!bHasPhysicsBody)
+	{
+		for (const USkeletalBodySetup* Setup : PA->SkeletalBodySetups)
+		{
+			const int32 BoneIndex = Setup ? FindBoneIndex(Setup->BoneName) : -1;
+			if (BoneIndex < 0)
+				continue;
+			const FTransform BoneWorld(GetBoneWorldMatrix(BoneIndex));
+			Callback(*Setup, FTransform(BoneWorld.Rotation, BoneWorld.Location), BoneWorld.Scale);
+		}
+		return;
+	}
+
+	for (const FBodyInstance* Body : Bodies)
+	{
+		if (!Body || !Body->IsValidBodyInstance() || !PA->SkeletalBodySetups.IsValidIndex(Body->InstanceBodyIndex))
+			continue;
+		const USkeletalBodySetup* Setup = PA->SkeletalBodySetups[Body->InstanceBodyIndex];
+		if (!Setup)
+			continue;
+
+		// 위치·회전은 PhysX가 들고 있는 실제 값 (래그돌 중에도 맞다), 스케일은 본 월드 스케일 (InitArticulated가 도형에 곱한 값)
+		const FTransform Pose = Body->GetUnrealWorldTransform();
+		const FVector Scale = FTransform(GetBoneWorldMatrix(Body->InstanceBoneIndex)).Scale;
+		Callback(*Setup, FTransform(Pose.Rotation, Pose.Location), Scale);
+	}
+}
+
+int32 USkeletalMeshComponent::GetNumPhysicsBodies(int32& OutSimulating) const
+{
+	int32 Count = 0;
+	OutSimulating = 0;
+	for (const FBodyInstance* Body : Bodies)
+	{
+		if (!Body || !Body->IsValidBodyInstance())
+			continue;
+		++Count;
+		if (Body->bSimulatePhysics)
+			++OutSimulating;
+	}
+	return Count;
+}
+
+int32 USkeletalMeshComponent::GetNumPhysicsConstraints() const
+{
+	int32 Count = 0;
+	for (const FConstraintInstance* Constraint : Constraints)
+	{
+		if (Constraint && Constraint->ConstraintHandle)
+			++Count;
+	}
+	return Count;
 }
 
 USkeletalMeshComponent::USkeletalMeshComponent()

@@ -20,7 +20,7 @@ void FSceneDepthRenderer::Init(FRenderer* InRenderer)
 }
 
 // Depth Buffer에 있는 값을 바탕으로 viewport 전체를 회색값으로 그린다.
-bool FSceneDepthRenderer::OnRender(const FSceneView& View, FTexture2D* DepthTarget, FTexture2D* ColorTarget, float MaxRange)
+bool FSceneDepthRenderer::OnRender(const FSceneView& View, FTexture2D* DepthTarget, float MaxRange)
 {
 	FSceneDepthData Data{};
 	Data.A = View.ProjectionMatrix.M[0][2];

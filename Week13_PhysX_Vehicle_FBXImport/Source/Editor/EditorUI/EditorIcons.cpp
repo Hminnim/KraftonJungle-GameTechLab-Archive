@@ -89,6 +89,8 @@ namespace
 		"Script",
 		"File",
 		"Widget",
+		"PhysicsAsset",
+		"PhysicsBody",
 		"ViewWireframe",
 		"ViewDepth",
 		"ViewNormal",
